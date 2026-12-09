@@ -20,7 +20,7 @@
 * { box-sizing: border-box; }
 body {
   display: grid;
-  grid-template-rows: auto minmax(0, 1fr);
+  grid-template-rows: minmax(0, 1fr);
   height: 100vh;
   height: 100dvh;
   margin: 0;
@@ -29,30 +29,15 @@ body {
 button, select { font: inherit; }
 :is(button, select, a, canvas, .country-profile, .issues-content):focus-visible { outline: 2px dashed var(--paper); outline-offset: 2px; }
 :is(canvas, .country-profile, .issues-content):focus-visible { outline-offset: -4px; }
-.top {
-  display: flex;
-  align-items: center;
-  gap: .65rem;
-  padding: .48rem max(1rem, calc((100% - 78rem) / 2));
-  background: var(--paper);
-  color: var(--ink);
-  border-bottom: 3px double var(--ink);
-  font-size: 1.1rem;
-  font-weight: 700;
-  white-space: nowrap;
-}
-.brand-mark { font-size: 1.7rem; line-height: 1; }
 main {
   width: min(78rem, calc(100% - 2rem));
   min-height: 0;
   margin: 0 auto;
   padding: .65rem 0;
   display: grid;
-  grid-template-rows: auto minmax(0, 1fr) auto;
+  grid-template-rows: minmax(0, 1fr) auto;
   gap: .65rem;
 }
-.intro { display: flex; justify-content: space-between; align-items: center; gap: .6rem; }
-h1 { margin: 0; font-size: clamp(1.45rem, 3.2vw, 2.6rem); letter-spacing: -.045em; }
 label { display: flex; align-items: center; gap: .75rem; color: var(--muted); font-size: .9rem; }
 select { max-width: min(50vw, 16rem); padding: .55rem .75rem; border: 1px solid var(--line); background: var(--panel); color: var(--paper); }
 .layout { display: grid; grid-template-columns: minmax(0, .85fr) minmax(20rem, 1.6fr); gap: .75rem; min-height: 0; }
@@ -110,6 +95,14 @@ footer { text-align: right; }
 .issues-panel { display: flex; flex-direction: column; min-height: 0; }
 .issues-panel > :not(.issues-content) { flex: none; }
 .issues-content { min-height: 0; flex: 1; padding: 0 .3rem .25rem; margin: 0 -.3rem; }
+.issues-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: .4rem .75rem;
+}
+.issues-header select { padding: .28rem .45rem; }
 .issues-title { margin: 0; font-size: clamp(1.15rem, 2.4vw, 1.55rem); }
 #news-summary { font-size: .875rem; line-height: 1.6; }
 #issues { padding: 0; list-style: none; margin: 0; }
@@ -144,6 +137,8 @@ footer { text-align: right; }
   .map-footer { flex-wrap: nowrap; padding: .25rem .45rem; }
   .map-footer p, footer { font-size: .75rem; }
   .panel { padding: .55rem .7rem; }
+  .issues-header label { gap: .35rem; }
+  .issues-header select { max-width: 42vw; }
   .country-profile .country-heading { display: flex; flex-wrap: wrap; align-items: baseline; gap: .3rem .55rem; }
   .facts { font-size: .875rem; }
   .facts div { grid-template-columns: 4rem minmax(0, 1fr); gap: .3rem; }
@@ -151,8 +146,6 @@ footer { text-align: right; }
 
 @media (max-height: 480px) {
   main { padding-block: .25rem; gap: .3rem; }
-  .top { padding-block: .25rem; }
-  .intro h1 { font-size: 1.2rem; }
   .layout { grid-template-columns: minmax(0, 1fr) minmax(0, 1.65fr); grid-template-rows: minmax(0, 1fr); }
   .left-column { gap: .3rem; }
   .map-footer p { position: absolute; clip-path: inset(50%); width: 1px; height: 1px; overflow: hidden; }

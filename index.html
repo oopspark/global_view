@@ -5,17 +5,12 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>글로벌뷰 | 세계 이슈 탐색</title>
   <meta name="description" content="지구본을 돌려 국가별 주요 이슈와 최신 뉴스를 탐색하세요.">
-  <link rel="stylesheet" href="./styles.css?v=monochrome">
+  <link rel="stylesheet" href="./styles.css?v=full-dashboard">
   <script defer src="./assets/d3.min.js"></script>
   <script defer src="./app.js?v=monochrome"></script>
 </head>
 <body>
-  <header class="top"><span class="brand-mark" aria-hidden="true">◎</span><span>글로벌뷰</span></header>
   <main>
-    <div class="intro">
-      <h1>세계 이슈 탐색</h1>
-      <label for="country">국가 선택 <select id="country" disabled></select></label>
-    </div>
     <div class="layout">
       <div class="left-column">
         <section class="map" aria-label="세계 지구본">
@@ -51,7 +46,10 @@
         </section>
       </div>
       <aside class="panel issues-panel" aria-labelledby="issues-title">
-        <h2 id="issues-title" class="issues-title">최근 기사</h2>
+        <div class="issues-header">
+          <h2 id="issues-title" class="issues-title">최근 기사</h2>
+          <label for="country">국가 선택 <select id="country" disabled></select></label>
+        </div>
         <div id="issue-tabs" class="issue-tabs" role="tablist" aria-label="국가 분석" hidden>
           <button type="button" id="description-tab" role="tab" aria-keyshortcuts="1" aria-selected="false" aria-controls="description"><kbd>1</kbd> 국가 설명</button>
           <button type="button" id="risk-tab" role="tab" aria-keyshortcuts="2" aria-selected="false" aria-controls="risk"><kbd>2</kbd> 국가위험</button>
