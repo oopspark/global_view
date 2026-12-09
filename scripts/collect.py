@@ -1,4 +1,5 @@
 """Collect country profiles and recent news into SQLite and export a static snapshot."""
+import argparse
 import concurrent.futures
 from datetime import datetime, timedelta, timezone
 from email.utils import parsedate_to_datetime
@@ -49,14 +50,37 @@ def collect_articles(country):
     return sorted(articles.values(), key=lambda article: article[-1], reverse=True)[:8]
 
 
-def main():
-    countries = [item['properties'] for item in
-                 json.loads((ROOT / 'assets/countries.json').read_text())['features']
-                 if item['properties']['id'] != 'ATA']
+def collect_profiles(countries):
     metadata = {country['cca3']: country for country in json.loads(download(COUNTRIES_URL))}
     _, records = json.loads(download(POPULATION_URL))
     population = {row['countryiso3code']: (row['value'], row['date'])
                   for row in records if row['value'] is not None}
+    profiles = {}
+    for country in countries:
+        country_id = country['id']
+        details = metadata.get(country_id, {})
+        people, year = population.get(country_id, (None, None))
+        profiles[country_id] = dict(
+            capital=', '.join(details.get('capital', [])), population=people,
+            populationYear=year, currencies=', '.join(details.get('currencies', [])),
+        )
+    return profiles
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--refresh-profiles', action='store_true',
+                        help='also fetch fresh country profiles')
+    options = parser.parse_args()
+    countries = [item['properties'] for item in
+                 json.loads((ROOT / 'assets/countries.json').read_text())['features']
+                 if item['properties']['id'] != 'ATA']
+    snapshot = ROOT / 'assets/briefings.json'
+    baseline = json.loads(snapshot.read_text())['countries'] if snapshot.exists() else {}
+    if options.refresh_profiles or not all(country['id'] in baseline for country in countries):
+        profiles = collect_profiles(countries)
+    else:
+        profiles = baseline
 
     data_dir = ROOT / 'data'
     data_dir.mkdir(exist_ok=True)
@@ -73,10 +97,9 @@ def main():
             CREATE TABLE IF NOT EXISTS feeds (country_id TEXT PRIMARY KEY, checked_at TEXT);
         ''')
         previous = {row[0] for row in db.execute('SELECT country_id FROM feeds')}
-        snapshot = ROOT / 'assets/briefings.json'
-        if snapshot.exists() and not previous:
+        if baseline and not previous:
             # Seed scheduled runs from the last published snapshot when available.
-            for country_id, briefing in json.loads(snapshot.read_text())['countries'].items():
+            for country_id, briefing in baseline.items():
                 if briefing['checkedAt']:
                     save_articles(db, country_id, briefing['checkedAt'], [
                         (item['title'], item['source'], item['url'], item['publishedAt'])
@@ -87,11 +110,10 @@ def main():
             successful = 0
             for future in concurrent.futures.as_completed(requests):
                 country_id = requests[future]['id']
-                details = metadata.get(country_id, {})
-                people, year = population.get(country_id, (None, None))
+                profile = profiles[country_id]
                 db.execute('INSERT OR REPLACE INTO countries VALUES (?, ?, ?, ?, ?)', (
-                    country_id, ', '.join(details.get('capital', [])), people, year,
-                    ', '.join(details.get('currencies', [])),
+                    country_id, profile['capital'], profile['population'],
+                    profile['populationYear'], profile['currencies'],
                 ))
                 try:
                     articles = future.result()
