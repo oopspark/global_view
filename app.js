@@ -31,6 +31,7 @@ const grid = d3.geoGraticule10();
 let countries = [];
 let selected;
 let briefings;
+let weekly;
 let briefingError = false;
 const dateFormat = new Intl.DateTimeFormat('ko-KR', {
   dateStyle: 'medium', timeStyle: 'short', timeZone: 'Asia/Seoul',
@@ -112,6 +113,7 @@ function selectCountry(country) {
   document.querySelector('#country-name').textContent = name;
   document.querySelector('#english-name').textContent = english;
   updateBriefing();
+  updateWeekly();
   render();
 }
 
@@ -273,3 +275,34 @@ fetch('./assets/briefings.json')
     briefingError = true;
     updateBriefing();
   });
+
+function updateWeekly() {
+  const section = document.querySelector('#weekly');
+  const item = weekly?.countries[selected?.properties.id];
+  section.hidden = !item;
+  if (!item) return;
+
+  document.querySelector('#weekly-summary').textContent = item.summary;
+  document.querySelector('#weekly-date').textContent =
+    `기사 제목 기반 · ${dateFormat.format(new Date(weekly.generatedAt))} (한국시간)`;
+  const list = document.querySelector('#weekly-sources');
+  list.replaceChildren();
+  for (const article of item.articles) {
+    const row = document.createElement('li');
+    const link = document.createElement('a');
+    link.href = article.url;
+    link.textContent = article.source ? `${article.source} · ${article.title}` : article.title;
+    link.target = '_blank';
+    link.rel = 'noopener noreferrer';
+    row.append(link);
+    list.append(row);
+  }
+}
+
+fetch('./assets/weekly.json')
+  .then((response) => response.ok ? response.json() : null)
+  .then((data) => {
+    weekly = data;
+    updateWeekly();
+  })
+  .catch(() => {});

@@ -70,3 +70,9 @@ footer { margin-top: 1rem; text-align: right; }
 .issue a { color: #eef5f7; font-weight: 650; line-height: 1.55; overflow-wrap: anywhere; text-decoration: none; }
 .issue a:hover { color: var(--accent); text-decoration: underline; }
 .issue p { font-size: .875rem; }
+
+.weekly { margin-top: 1rem; padding: 1rem; border: 1px solid var(--line); border-radius: .65rem; }
+.weekly h3 { margin: 0; }
+.weekly p { margin: .45rem 0; line-height: 1.55; }
+#weekly-date, #weekly-sources { font-size: .875rem; color: var(--muted); }
+#weekly-sources { margin-bottom: 0; padding-left: 1.1rem; overflow-wrap: anywhere; }
