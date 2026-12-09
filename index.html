@@ -17,33 +17,43 @@
       <label for="country">국가 선택 <select id="country" disabled></select></label>
     </div>
     <div class="layout">
-      <section class="map" aria-label="세계 지구본">
-        <div class="stage" id="stage">
-          <canvas id="globe" tabindex="0" aria-label="인터랙티브 지구본" aria-describedby="controls"></canvas>
-          <p id="status" role="status">지구본을 불러오는 중입니다.</p>
-        </div>
-        <div class="map-footer">
-          <p id="controls">지구본 클릭 · 드래그 회전 · 방향키로 국가 이동</p>
-          <div class="arrows" role="group" aria-label="국가 이동">
-            <button type="button" data-direction="ArrowLeft" aria-label="왼쪽 국가">←</button>
-            <button type="button" data-direction="ArrowUp" aria-label="위쪽 국가">↑</button>
-            <button type="button" data-direction="ArrowDown" aria-label="아래쪽 국가">↓</button>
-            <button type="button" data-direction="ArrowRight" aria-label="오른쪽 국가">→</button>
+      <div class="left-column">
+        <section class="map" aria-label="세계 지구본">
+          <div class="stage" id="stage">
+            <canvas id="globe" tabindex="0" aria-label="인터랙티브 지구본" aria-describedby="controls"></canvas>
+            <p id="status" role="status">지구본을 불러오는 중입니다.</p>
           </div>
-        </div>
-      </section>
-      <aside class="panel" aria-label="선택한 국가 정보">
-        <div class="country-heading" aria-live="polite">
-          <p id="region"></p>
-          <h2 id="country-name">대한민국</h2>
-          <p id="english-name">South Korea</p>
-        </div>
-        <h3>주요 이슈</h3>
-        <div id="issues"></div>
+          <div class="map-footer">
+            <p id="controls">지구본 클릭 · 드래그 회전 · 방향키로 국가 이동</p>
+            <div class="arrows" role="group" aria-label="국가 이동">
+              <button type="button" data-direction="ArrowLeft" aria-label="왼쪽 국가">←</button>
+              <button type="button" data-direction="ArrowUp" aria-label="위쪽 국가">↑</button>
+              <button type="button" data-direction="ArrowDown" aria-label="아래쪽 국가">↓</button>
+              <button type="button" data-direction="ArrowRight" aria-label="오른쪽 국가">→</button>
+            </div>
+          </div>
+        </section>
+        <section class="panel country-profile" aria-label="선택한 국가 정보">
+          <div class="country-heading" aria-live="polite">
+            <p id="region"></p>
+            <h2 id="country-name">대한민국</h2>
+            <p id="english-name">South Korea</p>
+          </div>
+          <dl class="facts">
+            <div><dt>수도</dt><dd id="capital">—</dd></div>
+            <div><dt>인구</dt><dd id="population">—</dd></div>
+            <div><dt>통화</dt><dd id="currencies">—</dd></div>
+          </dl>
+        </section>
+      </div>
+      <aside class="panel" aria-label="선택한 국가의 최신 기사">
+        <h2 class="issues-title">최신 이슈</h2>
+        <p id="news-summary" aria-live="polite"></p>
+        <ul id="issues"></ul>
         <a id="news" class="news" href="https://news.google.com/" target="_blank" rel="noopener noreferrer">Google 뉴스에서 최신 기사 보기</a>
       </aside>
     </div>
-    <footer>지도 데이터 <a href="https://www.naturalearthdata.com/">Natural Earth</a></footer>
+    <footer>데이터 <a href="https://www.naturalearthdata.com/">Natural Earth</a> · <a href="https://github.com/mledoze/countries">Countries</a> · <a href="https://data.worldbank.org/indicator/SP.POP.TOTL">세계은행</a> · <a href="https://news.google.com/">Google 뉴스</a></footer>
   </main>
 </body>
 </html>

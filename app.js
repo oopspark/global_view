@@ -1,28 +1,3 @@
-const topics = {
-  KOR: ['저출생과 고령화', '반도체 공급망', '수도권 주거비'],
-  JPN: ['고령화와 인력 부족', '물가와 임금', '에너지 안보'],
-  CHN: ['부동산 시장과 내수', '첨단기술 무역', '재생에너지 산업'],
-  USA: ['물가와 주거비', '이민 정책', 'AI와 반도체 투자'],
-  CAN: ['주택 공급과 임대료', '대미 무역', '산불과 기후 적응'],
-  MEX: ['북미 공급망', '이주와 국경 정책', '물 부족'],
-  BRA: ['아마존 산림 보전', '농산물 수출', '도시 불평등'],
-  ARG: ['물가와 환율', '재정 개혁', '에너지 수출'],
-  GBR: ['주거비와 임대시장', '공공의료', '청정에너지 전환'],
-  FRA: ['연금과 공공재정', '원자력과 에너지 전환', '주택 공급'],
-  DEU: ['제조업 경쟁력', '에너지 전환', '인력 부족'],
-  UKR: ['전쟁과 민간인 보호', '전력 인프라 복구', '재건과 국제 지원'],
-  RUS: ['우크라이나 전쟁', '제재와 무역', '에너지 수출'],
-  IND: ['청년 고용', '대기오염', '디지털 공공 인프라'],
-  IDN: ['니켈 공급망', '산림 보전', '석탄 의존과 에너지 전환'],
-  VNM: ['제조업과 공급망', '메콩델타 기후 적응', '전력 수요'],
-  AUS: ['주거비와 주택 공급', '재생에너지 전환', '산불과 홍수'],
-  NZL: ['주택 구매력', '농업 배출', '기후 적응'],
-  ZAF: ['실업과 청년 고용', '전력 공급과 에너지 전환', '물 인프라'],
-  EGY: ['물가와 외환', '나일강 수자원', '수에즈 운하와 무역'],
-  NGA: ['물가와 생활비', '석유 산업과 재정', '전력 접근성'],
-  KEN: ['공공부채와 재정', '가뭄과 식량 안보', '청년 고용'],
-};
-
 const regions = {
   Asia: '아시아', Europe: '유럽', Africa: '아프리카',
   'North America': '북아메리카', 'South America': '남아메리카',
@@ -43,6 +18,12 @@ const sphere = { type: 'Sphere' };
 const grid = d3.geoGraticule10();
 let countries = [];
 let selected;
+let briefings;
+let briefingError = false;
+const dateFormat = new Intl.DateTimeFormat('ko-KR', {
+  dateStyle: 'medium', timeStyle: 'short', timeZone: 'Asia/Seoul',
+});
+const numberFormat = new Intl.NumberFormat('ko-KR');
 let width;
 let height;
 let drag;
@@ -116,27 +97,53 @@ function selectCountry(country) {
   document.querySelector('#region').textContent = regions[region] || region;
   document.querySelector('#country-name').textContent = name;
   document.querySelector('#english-name').textContent = english;
+  updateBriefing();
+  render();
+}
+
+function updateBriefing() {
+  if (!selected) return;
+  const { id, name } = selected.properties;
+  const info = briefings?.[id];
+  document.querySelector('#capital').textContent = info?.capital || '자료 없음';
+  document.querySelector('#population').textContent = info?.population != null
+    ? `${numberFormat.format(info.population)}명 (${info.populationYear}년)` : '자료 없음';
+  document.querySelector('#currencies').textContent = info?.currencies || '자료 없음';
   document.querySelector('#news').href = newsUrl(name);
+
+  const summary = document.querySelector('#news-summary');
   const list = document.querySelector('#issues');
   list.replaceChildren();
-  const countryTopics = topics[id];
-  if (!countryTopics) {
-    const message = document.createElement('p');
-    message.textContent = '정리된 이슈는 준비 중입니다. 분야별 최신 기사를 찾아볼 수 있습니다.';
-    list.append(message);
+  if (!info?.checkedAt) {
+    summary.textContent = briefingError ? '기사 데이터를 불러오지 못했습니다.'
+      : briefings ? `${name}의 기사 수집 결과가 없습니다.` : '기사를 불러오는 중입니다.';
+    return;
   }
-  for (const topic of countryTopics || ['정치', '경제', '사회', '환경']) {
-    const row = document.createElement('div');
+  const articles = info.articles.filter(({ publishedAt }) =>
+    Date.parse(publishedAt) >= Date.now() - 7 * 86400000);
+  const stamp = dateFormat.format(new Date(info.checkedAt));
+  summary.textContent = articles.length
+    ? `${name} 관련 영문 기사 · 수집 ${stamp} (한국시간)`
+    : `${name}의 최근 7일 기사가 없습니다. 마지막 확인 ${stamp} (한국시간)`;
+
+  for (const article of articles) {
+    const row = document.createElement('li');
     row.className = 'issue';
     const link = document.createElement('a');
-    link.textContent = countryTopics ? topic : `${topic} 뉴스`;
-    link.href = newsUrl(`"${name}" ${topic}`);
+    link.textContent = article.title;
+    link.href = article.url;
     link.target = '_blank';
     link.rel = 'noopener noreferrer';
-    row.append(link);
+    link.lang = 'en';
+    const meta = document.createElement('p');
+    const time = document.createElement('time');
+    time.dateTime = article.publishedAt;
+    time.textContent = dateFormat.format(new Date(article.publishedAt));
+    if (article.source) meta.append(`${article.source} · `);
+    meta.append(time);
+    row.append(link, meta);
     list.append(row);
   }
-  render();
 }
 
 function move(direction) {
@@ -231,3 +238,17 @@ async function load() {
 load().catch(() => {
   status.textContent = '지구본 데이터를 불러오지 못했습니다. 페이지를 새로고침해 주세요.';
 });
+
+fetch('./assets/briefings.json')
+  .then((response) => {
+    if (!response.ok) throw new Error(`HTTP ${response.status}`);
+    return response.json();
+  })
+  .then((data) => {
+    briefings = data.countries;
+    updateBriefing();
+  })
+  .catch(() => {
+    briefingError = true;
+    updateBriefing();
+  });
