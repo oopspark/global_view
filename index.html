@@ -50,17 +50,22 @@
           </dl>
         </section>
       </div>
-      <aside class="panel" aria-label="선택한 국가의 최신 기사">
-        <h2 class="issues-title">최신 이슈</h2>
-        <section id="weekly" class="weekly" hidden aria-label="주간 AI 요약">
-          <h3>주간 AI 요약</h3>
+      <aside class="panel" aria-labelledby="issues-title">
+        <h2 id="issues-title" class="issues-title">최신 기사</h2>
+        <div id="issue-tabs" class="issue-tabs" role="tablist" aria-label="이슈 보기" hidden>
+          <button type="button" id="overview-tab" role="tab" aria-selected="false" aria-controls="weekly">생성형 개요</button>
+          <button type="button" id="articles-tab" role="tab" aria-selected="true" aria-controls="articles">최신 기사</button>
+        </div>
+        <section id="weekly" class="weekly" role="tabpanel" aria-labelledby="overview-tab" hidden>
           <p id="weekly-summary"></p>
           <p id="weekly-date"></p>
           <ul id="weekly-sources"></ul>
         </section>
-        <p id="news-summary" aria-live="polite"></p>
-        <ul id="issues"></ul>
-        <a id="news" class="news" href="https://news.google.com/" target="_blank" rel="noopener noreferrer">Google 뉴스에서 최신 기사 보기</a>
+        <div id="articles">
+          <p id="news-summary" aria-live="polite"></p>
+          <ul id="issues"></ul>
+          <a id="news" class="news" href="https://news.google.com/" target="_blank" rel="noopener noreferrer">Google 뉴스에서 최신 기사 보기</a>
+        </div>
       </aside>
     </div>
     <footer>데이터 <a href="https://www.naturalearthdata.com/">Natural Earth</a> · <a href="https://github.com/mledoze/countries">Countries</a> · <a href="https://data.worldbank.org/indicator/SP.POP.TOTL">세계은행</a> · <a href="https://news.google.com/">Google 뉴스</a></footer>

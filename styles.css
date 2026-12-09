@@ -72,7 +72,14 @@ footer { margin-top: 1rem; text-align: right; }
 .issue p { font-size: .875rem; }
 
 .weekly { margin-top: 1rem; padding: 1rem; border: 1px solid var(--line); border-radius: .65rem; }
-.weekly h3 { margin: 0; }
 .weekly p { margin: .45rem 0; line-height: 1.55; }
 #weekly-date, #weekly-sources { font-size: .875rem; color: var(--muted); }
 #weekly-sources { margin-bottom: 0; padding-left: 1.1rem; overflow-wrap: anywhere; }
+
+.issue-tabs:not([hidden]) { display: flex; gap: .45rem; margin-top: 1rem; }
+.issue-tabs button { width: auto; height: auto; padding: .55rem .85rem; }
+.issue-tabs button[aria-selected="true"] {
+  color: var(--accent);
+  border-color: var(--accent);
+  background: #14372f;
+}

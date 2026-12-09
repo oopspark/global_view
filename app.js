@@ -32,6 +32,12 @@ let countries = [];
 let selected;
 let briefings;
 let weekly;
+let activeIssueTab = 'overview';
+const issueTabs = document.querySelector('#issue-tabs');
+const overviewTab = document.querySelector('#overview-tab');
+const articlesTab = document.querySelector('#articles-tab');
+const overviewPanel = document.querySelector('#weekly');
+const articlesPanel = document.querySelector('#articles');
 let briefingError = false;
 const dateFormat = new Intl.DateTimeFormat('ko-KR', {
   dateStyle: 'medium', timeStyle: 'short', timeZone: 'Asia/Seoul',
@@ -276,11 +282,42 @@ fetch('./assets/briefings.json')
     updateBriefing();
   });
 
+function showIssueTab() {
+  const showOverview = !issueTabs.hidden && activeIssueTab === 'overview';
+  overviewTab.setAttribute('aria-selected', String(showOverview));
+  articlesTab.setAttribute('aria-selected', String(!showOverview));
+  overviewPanel.hidden = !showOverview;
+  articlesPanel.hidden = showOverview;
+}
+
+for (const [tab, name] of [[overviewTab, 'overview'], [articlesTab, 'articles']]) {
+  const activate = () => {
+    activeIssueTab = name;
+    showIssueTab();
+  };
+  tab.addEventListener('focus', activate);
+  tab.addEventListener('click', activate);
+}
+
 function updateWeekly() {
-  const section = document.querySelector('#weekly');
   const item = weekly?.countries[selected?.properties.id];
-  section.hidden = !item;
-  if (!item) return;
+  const focused = document.activeElement;
+  issueTabs.hidden = !item;
+  document.querySelector('#issues-title').textContent = item ? '최신 이슈' : '최신 기사';
+  if (item) {
+    articlesPanel.setAttribute('role', 'tabpanel');
+    articlesPanel.setAttribute('aria-labelledby', 'articles-tab');
+  } else {
+    articlesPanel.removeAttribute('role');
+    articlesPanel.removeAttribute('aria-labelledby');
+  }
+  showIssueTab();
+  if (!item) {
+    if (issueTabs.contains(focused) || overviewPanel.contains(focused)) {
+      document.querySelector('#news').focus();
+    }
+    return;
+  }
 
   document.querySelector('#weekly-summary').textContent = item.summary;
   document.querySelector('#weekly-date').textContent =
