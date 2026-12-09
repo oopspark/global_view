@@ -25,7 +25,6 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Refresh country data and articles
-        if: github.event_name != 'push'
         run: python3 scripts/collect.py
       - name: Prepare static files
         run: |
