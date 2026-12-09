@@ -3,6 +3,18 @@ const regions = {
   'North America': '북아메리카', 'South America': '남아메리카',
   Oceania: '오세아니아', Antarctica: '남극', 'Seven seas (open ocean)': '해외 영토',
 };
+const subregions = {
+  'Central Asia': '중앙아시아', 'Eastern Asia': '동아시아',
+  'South-Eastern Asia': '동남아시아', 'Southern Asia': '남아시아', 'Western Asia': '서아시아',
+  'Eastern Europe': '동유럽', 'Northern Europe': '북유럽',
+  'Southern Europe': '남유럽', 'Western Europe': '서유럽',
+  'Eastern Africa': '동아프리카', 'Middle Africa': '중앙아프리카',
+  'Northern Africa': '북아프리카', 'Southern Africa': '남아프리카', 'Western Africa': '서아프리카',
+  'North America': '북아메리카', 'Central America': '중앙아메리카',
+  Caribbean: '카리브해', 'South America': '남아메리카',
+  'Australia and New Zealand': '호주 및 뉴질랜드',
+  Melanesia: '멜라네시아', Micronesia: '미크로네시아', Polynesia: '폴리네시아',
+};
 const directions = {
   ArrowLeft: [-1, 0], ArrowRight: [1, 0], ArrowUp: [0, -1], ArrowDown: [0, 1],
 };
@@ -24,6 +36,8 @@ const dateFormat = new Intl.DateTimeFormat('ko-KR', {
   dateStyle: 'medium', timeStyle: 'short', timeZone: 'Asia/Seoul',
 });
 const numberFormat = new Intl.NumberFormat('ko-KR');
+const languageNames = new Intl.DisplayNames('ko-KR', { type: 'language' });
+const currencyNames = new Intl.DisplayNames('ko-KR', { type: 'currency' });
 let width;
 let height;
 let drag;
@@ -105,10 +119,17 @@ function updateBriefing() {
   if (!selected) return;
   const { id, name } = selected.properties;
   const info = briefings?.[id];
+  document.querySelector('#subregion').textContent = subregions[info?.subregion] || info?.subregion || '자료 없음';
   document.querySelector('#capital').textContent = info?.capital || '자료 없음';
   document.querySelector('#population').textContent = info?.population != null
     ? `${numberFormat.format(info.population)}명 (${info.populationYear}년)` : '자료 없음';
-  document.querySelector('#currencies').textContent = info?.currencies || '자료 없음';
+  document.querySelector('#area').textContent = info?.area != null
+    ? `${numberFormat.format(info.area)} km²` : '자료 없음';
+  document.querySelector('#languages').textContent = info?.languages
+    ?.map((code) => languageNames.of(code)).join(', ') || '자료 없음';
+  document.querySelector('#calling-codes').textContent = info?.callingCodes?.join(', ') || '자료 없음';
+  document.querySelector('#currencies').textContent = info?.currencies
+    ?.split(', ').filter(Boolean).map((code) => `${currencyNames.of(code)} (${code})`).join(', ') || '자료 없음';
   document.querySelector('#news').href = newsUrl(name);
 
   const summary = document.querySelector('#news-summary');

@@ -61,7 +61,7 @@ footer { margin-top: 1rem; text-align: right; }
 .country-profile .country-heading { padding-bottom: .9rem; }
 .country-profile h2 { font-size: clamp(1.6rem, 4vw, 2.3rem); }
 .facts { display: grid; gap: .55rem; margin: .9rem 0 0; }
-.facts div { display: grid; grid-template-columns: 4rem minmax(0, 1fr); gap: .5rem; }
+.facts div { display: grid; grid-template-columns: 5rem minmax(0, 1fr); gap: .5rem; }
 .facts dt, #news-summary { color: var(--muted); }
 .facts dd { margin: 0; overflow-wrap: anywhere; }
 .issues-title { margin: 0; font-size: 1.7rem; }
