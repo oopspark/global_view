@@ -101,7 +101,7 @@ footer { text-align: right; }
 #weekly-date, #weekly-sources { font-size: .875rem; color: var(--muted); }
 #weekly-sources { margin-bottom: 0; padding-left: 1.1rem; overflow-wrap: anywhere; }
 
-.issue-tabs { display: flex; gap: .35rem; margin-top: .5rem; }
+.issue-tabs:not([hidden]) { display: flex; gap: .35rem; margin-top: .5rem; }
 .issue-tabs button { width: auto; height: auto; padding: .45rem clamp(.3rem, 1.5vw, .85rem); font-size: .875rem; }
 .issue-tabs kbd { color: var(--muted); font-size: .78rem; }
 .issue-tabs button[aria-selected="true"] {

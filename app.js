@@ -33,7 +33,7 @@ let selected;
 let briefings;
 let weekly;
 let countryReference;
-let activeIssueTab = 'description';
+let activeIssueTab = 'articles';
 const issueTabs = document.querySelector('#issue-tabs');
 const issuesContent = document.querySelector('.issues-content');
 const issueViews = {
@@ -304,13 +304,13 @@ for (const [name, [button]] of Object.entries(issueViews)) {
 }
 
 document.addEventListener('keydown', (event) => {
-  const name = issueKeys[event.key];
-  if (!name || event.defaultPrevented || event.altKey || event.ctrlKey || event.metaKey || event.shiftKey) return;
+  if (!Object.hasOwn(issueKeys, event.key) || issueTabs.hidden || event.defaultPrevented || event.altKey || event.ctrlKey || event.metaKey || event.shiftKey) return;
   const target = event.target;
   if (target.closest?.('input, select, textarea, [contenteditable]')) return;
   if (target.closest?.('button') && !issueTabs.contains(target)) return;
 
   event.preventDefault();
+  const name = issueKeys[event.key];
   showIssueTab(name);
   if (issueTabs.contains(target) || target.closest?.('[role="tabpanel"][hidden]')) {
     issueViews[name][0].focus();
@@ -319,8 +319,25 @@ document.addEventListener('keydown', (event) => {
 
 function updateCountryReference() {
   const {id, name} = selected?.properties || {};
-  if (name) document.querySelector('#issues-title').textContent = `${name} 국가 분석`;
   const data = countryReference?.countries[id];
+  const hadTabs = !issueTabs.hidden;
+  issueTabs.hidden = !data;
+  const articles = issueViews.articles[1];
+  document.querySelector('#issues-title').textContent = data ? `${name} 국가 분석` : '최근 기사';
+  if (data) {
+    articles.setAttribute('role', 'tabpanel');
+    articles.setAttribute('aria-labelledby', 'articles-tab');
+    if (!hadTabs) showIssueTab('description');
+  } else {
+    const focused = document.activeElement;
+    const losesFocus = issueTabs.contains(focused) ||
+      issueViews.description[1].contains(focused) || issueViews.risk[1].contains(focused);
+    showIssueTab('articles');
+    articles.removeAttribute('role');
+    articles.removeAttribute('aria-labelledby');
+    if (losesFocus) issuesContent.focus();
+    return;
+  }
   const description = data?.description;
   const missing = countryReference === undefined ? '자료를 불러오는 중입니다.' : '자료 없음';
   for (const [field, target] of [['history', '#country-history'], ['politics', '#country-politics'], ['economy', '#country-economy']]) {

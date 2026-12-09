@@ -6,7 +6,6 @@ layout-preserving text of the OECD prevailing country-risk PDF.
 import argparse
 import concurrent.futures
 from datetime import datetime
-import html
 import json
 from pathlib import Path
 import re
@@ -19,9 +18,6 @@ WORLD_BANK_INDICATORS = {
     'reserves': 'FI.RES.TOTL.MO',
     'externalDebt': 'DT.DOD.DECT.GN.ZS',
 }
-FIPS_OVERRIDES = {'NOR': 'no', 'ISR': 'is', 'SDS': 'od'}
-OECD_OVERRIDES = {'KOS': 'XKV', 'SDS': 'SSD', 'PSX': 'PSE'}
-WB_OVERRIDES = {'KOS': 'XKX', 'SDS': 'SSD', 'PSX': 'PSE'}
 KOREAN_PROFILES = {
     'KOR': (
         '1910년부터 1945년까지 일본의 식민 지배를 받았습니다. 해방 뒤 한반도가 분단됐고 1948년 대한민국 정부가 수립됐습니다. 1950년 발발한 한국전쟁은 1953년 정전협정으로 전투가 중단됐습니다. 1987년 민주화 이후 대통령 직선제가 정착했습니다.',
@@ -43,11 +39,47 @@ KOREAN_PROFILES = {
         '중국공산당이 국가 운영을 주도합니다. 전국인민대표대회는 헌법상 최고 국가권력기관이고, 국무원이 중앙 행정을 담당합니다.',
         '사회주의 시장경제를 표방합니다. 민간 기업이 활동하는 가운데 국유 기업과 국가 산업정책이 주요 부문에서 큰 역할을 합니다. 제조업과 상품 수출이 경제의 주요 기반입니다.',
     ),
+    'GBR': (
+        '1707년 잉글랜드와 스코틀랜드가 그레이트브리튼 왕국을 이뤘습니다. 산업혁명과 제국의 팽창을 거쳤으며, 2020년 유럽연합에서 탈퇴했습니다.',
+        '의원내각제를 채택한 입헌군주국입니다. 총리와 내각이 국정을 운영하며 의회는 하원과 상원으로 구성됩니다. 스코틀랜드·웨일스·북아일랜드에는 위임된 자치 권한이 있습니다.',
+        '민간 기업 중심의 시장경제입니다. 금융·전문 서비스 비중이 크고, 의약품과 항공우주 등 제조업도 발달했습니다. 영란은행이 통화정책을 운영합니다.',
+    ),
+    'DEU': (
+        '1871년 독일제국이 성립했습니다. 제2차 세계대전 이후 동독과 서독으로 분단됐다가 1990년 통일됐습니다. 유럽 통합과 유로화 도입에 참여했습니다.',
+        '의원내각제를 채택한 연방공화국입니다. 연방총리가 행정부를 이끌며, 연방의회와 각 주 정부를 대표하는 연방참사원이 입법에 참여합니다.',
+        '시장 경쟁과 사회보장을 결합한 사회적 시장경제를 지향합니다. 자동차·기계·화학 등 수출 제조업이 발달했고, 유로화 통화정책은 유럽중앙은행 체계를 따릅니다.',
+    ),
+    'FRA': (
+        '1789년 프랑스혁명 이후 공화정과 제정이 교차했습니다. 1958년 제5공화국 헌법이 시행됐고, 프랑스는 유럽 통합의 초기부터 참여했습니다.',
+        '대통령과 총리가 행정부 권한을 나누는 준대통령제 공화국입니다. 의회는 국민의회와 상원으로 구성되며, 정부는 국민의회에 정치적 책임을 집니다.',
+        '민간 부문과 공공 부문이 함께 큰 역할을 하는 시장경제입니다. 서비스업 비중이 높으며 항공우주·농식품·관광 등이 주요 산업입니다. 유로화를 사용합니다.',
+    ),
+    'IND': (
+        '1947년 영국으로부터 독립하는 과정에서 인도와 파키스탄이 분리됐습니다. 1950년 헌법을 시행해 공화국이 됐고, 1991년부터 경제 자유화 개혁을 추진했습니다.',
+        '의원내각제를 채택한 연방공화국입니다. 대통령은 국가원수이며 총리와 내각이 정부를 이끕니다. 연방 의회는 하원과 상원으로 구성됩니다.',
+        '민간 기업과 공기업이 함께 활동하는 혼합경제입니다. 정보기술 서비스와 제조업이 발달했고, 농업도 고용에서 중요한 역할을 합니다.',
+    ),
+    'CAN': (
+        '1867년 연방을 결성했습니다. 1931년 웨스트민스터 헌장을 통해 입법 자율성이 확대됐고, 1982년 자국에서 헌법을 개정할 수 있는 체제를 확립했습니다.',
+        '의원내각제를 채택한 연방 입헌군주국입니다. 총리와 내각이 연방정부를 이끌며, 각 주도 교육 등 여러 분야에서 자체 권한을 행사합니다.',
+        '민간 기업 중심의 시장경제입니다. 서비스업 비중이 높으며 에너지·광물·농산물과 제조업도 중요합니다. 미국과의 교역 비중이 큽니다.',
+    ),
+    'AUS': (
+        '호주에는 영국 식민화 이전부터 원주민 사회가 존재했습니다. 1901년 6개 식민지가 연방을 결성했으며, 1986년 호주법으로 영국 의회가 호주에 입법할 수 있는 권한이 종료됐습니다.',
+        '의원내각제를 채택한 연방 입헌군주국입니다. 총리와 내각이 연방정부를 이끌며, 의회는 하원과 상원으로 구성됩니다.',
+        '민간 기업 중심의 시장경제입니다. 서비스업 비중이 높으며 광업과 농업은 주요 수출 부문입니다. 철광석 등 자원 수출은 아시아 시장과 깊게 연결돼 있습니다.',
+    ),
+    'BRA': (
+        '1822년 포르투갈에서 독립해 제국을 세웠으며, 1889년 공화국으로 전환했습니다. 1964~1985년 군정 이후 민정으로 복귀했고 1988년 새 헌법을 채택했습니다.',
+        '대통령제 연방공화국입니다. 대통령이 행정부를 이끌고, 연방 의회는 하원과 상원으로 구성됩니다. 주와 지방정부가 자체 권한을 가집니다.',
+        '민간 기업과 공기업이 함께 활동하는 혼합경제입니다. 서비스업과 제조업 기반이 있으며 대두·철광석·원유 등은 주요 수출품입니다.',
+    ),
+    'MEX': (
+        '1821년 스페인에서 독립했습니다. 1910년에 시작된 멕시코 혁명 과정에서 1917년 헌법이 제정됐습니다. 1994년 북미자유무역협정에 참여했고, 2020년 미국·멕시코·캐나다 협정이 이를 대체했습니다.',
+        '대통령제 연방공화국입니다. 대통령은 6년 단임이며, 연방 의회는 하원과 상원으로 구성됩니다. 각 주에는 별도의 정부가 있습니다.',
+        '민간 제조업과 공기업이 함께 활동하는 시장경제입니다. 자동차·전자 등 제조업의 북미 공급망 연계가 크며, 미국이 주요 수출 시장입니다.',
+    ),
 }
-
-
-def text(value):
-    return ' '.join(html.unescape(re.sub(r'<[^>]+>', ' ', value)).split())
 
 
 def factbook(path, geography):
@@ -56,18 +88,14 @@ def factbook(path, geography):
     for item in geography['features']:
         props = item['properties']
         code = props['ADM0_A3']
-        fips = FIPS_OVERRIDES.get(code, (props.get('FIPS_10') or '').lower())
+        if code not in KOREAN_PROFILES:
+            continue
+        fips = (props.get('FIPS_10') or '').lower()
         if fips not in records:
             continue
         record = records[fips]
-        data = json.loads(record.read_text(encoding='utf-8'))
         fields = ('history', 'politics', 'economy')
-        values = KOREAN_PROFILES.get(code) or tuple(
-            text(data.get(group, {}).get(key, {}).get('text', ''))
-            for group, key in [('Introduction', 'Background'), ('Government', 'Government type'),
-                               ('Economy', 'Economic overview')]
-        )
-        profiles[code] = dict(zip(fields, values), language='ko' if code in KOREAN_PROFILES else 'en',
+        profiles[code] = dict(zip(fields, KOREAN_PROFILES[code]), language='ko',
                               source=f'https://github.com/factbook/factbook.json/blob/{FACTBOOK_REVISION}/{record.relative_to(path).as_posix()}')
     return profiles
 
@@ -107,18 +135,20 @@ def main():
     args = parser.parse_args()
     geography = json.loads(args.natural_earth_geojson.read_text(encoding='utf-8'))
     profiles = factbook(args.factbook_directory, geography)
+    if profiles.keys() != KOREAN_PROFILES.keys():
+        raise ValueError(f'Missing Factbook sources: {KOREAN_PROFILES.keys() - profiles.keys()}')
     classification_date, grades = oecd(args.oecd_text)
     with concurrent.futures.ThreadPoolExecutor() as pool:
         indicators = dict(zip(WORLD_BANK_INDICATORS, pool.map(world_bank, WORLD_BANK_INDICATORS.values())))
     countries = {}
     for item in geography['features']:
         code = item['properties']['ADM0_A3']
-        if code == 'ATA':
+        if code not in KOREAN_PROFILES:
             continue
         countries[code] = {
             'description': profiles.get(code),
-            'oecd': grades.get(OECD_OVERRIDES.get(code, code)),
-            'indicators': {key: values.get(WB_OVERRIDES.get(code, code))
+            'oecd': grades.get(code),
+            'indicators': {key: values.get(code)
                            for key, values in indicators.items()},
         }
     (ROOT / 'assets/country-reference.json').write_text(
