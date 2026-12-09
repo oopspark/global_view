@@ -34,6 +34,7 @@ let briefings;
 let weekly;
 let activeIssueTab = 'overview';
 const issueTabs = document.querySelector('#issue-tabs');
+const issueShortcut = document.querySelector('#issue-shortcut');
 const overviewTab = document.querySelector('#overview-tab');
 const articlesTab = document.querySelector('#articles-tab');
 const overviewPanel = document.querySelector('#weekly');
@@ -295,14 +296,31 @@ for (const [tab, name] of [[overviewTab, 'overview'], [articlesTab, 'articles']]
     activeIssueTab = name;
     showIssueTab();
   };
-  tab.addEventListener('focus', activate);
   tab.addEventListener('click', activate);
 }
+
+document.addEventListener('keydown', (event) => {
+  if (event.key !== ' ' || issueTabs.hidden || event.defaultPrevented ||
+      event.altKey || event.ctrlKey || event.metaKey || event.shiftKey) return;
+
+  const target = event.target;
+  if (target.closest?.('input, select, textarea, [contenteditable]')) return;
+  if (target.closest?.('button') && !issueTabs.contains(target)) return;
+
+  event.preventDefault();
+  if (event.repeat) return;
+  activeIssueTab = activeIssueTab === 'overview' ? 'articles' : 'overview';
+  showIssueTab();
+  if (issueTabs.contains(target) || target.closest?.('[role="tabpanel"][hidden]')) {
+    (activeIssueTab === 'overview' ? overviewTab : articlesTab).focus();
+  }
+});
 
 function updateWeekly() {
   const item = weekly?.countries[selected?.properties.id];
   const focused = document.activeElement;
   issueTabs.hidden = !item;
+  issueShortcut.hidden = !item;
   document.querySelector('#issues-title').textContent = item ? '최신 이슈' : '최신 기사';
   if (item) {
     articlesPanel.setAttribute('role', 'tabpanel');

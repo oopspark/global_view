@@ -52,10 +52,11 @@
       </div>
       <aside class="panel" aria-labelledby="issues-title">
         <h2 id="issues-title" class="issues-title">최신 기사</h2>
-        <div id="issue-tabs" class="issue-tabs" role="tablist" aria-label="이슈 보기" hidden>
+        <div id="issue-tabs" class="issue-tabs" role="tablist" aria-label="이슈 보기" aria-describedby="issue-shortcut" hidden>
           <button type="button" id="overview-tab" role="tab" aria-selected="false" aria-controls="weekly">생성형 개요</button>
           <button type="button" id="articles-tab" role="tab" aria-selected="true" aria-controls="articles">최신 기사</button>
         </div>
+        <p id="issue-shortcut" hidden><kbd>Space</kbd>로 탭 전환</p>
         <section id="weekly" class="weekly" role="tabpanel" aria-labelledby="overview-tab" hidden>
           <p id="weekly-summary"></p>
           <p id="weekly-date"></p>
