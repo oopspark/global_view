@@ -5,9 +5,9 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>글로벌뷰 | 세계 이슈 탐색</title>
   <meta name="description" content="지구본을 돌려 국가별 주요 이슈와 최신 뉴스를 탐색하세요.">
-  <link rel="stylesheet" href="./styles.css?v=wide-issues">
+  <link rel="stylesheet" href="./styles.css?v=country-risk">
   <script defer src="./assets/d3.min.js"></script>
-  <script defer src="./app.js"></script>
+  <script defer src="./app.js?v=country-risk"></script>
 </head>
 <body>
   <header class="top"><span class="brand-mark" aria-hidden="true">◎</span><span>글로벌뷰</span></header>
@@ -51,23 +51,50 @@
         </section>
       </div>
       <aside class="panel issues-panel" aria-labelledby="issues-title">
-        <h2 id="issues-title" class="issues-title">최신 기사</h2>
-        <div id="issue-tabs" class="issue-tabs" role="tablist" aria-label="이슈 보기" aria-describedby="issue-shortcut" hidden>
-          <button type="button" id="overview-tab" role="tab" aria-keyshortcuts="1" aria-selected="false" aria-controls="weekly">생성형 개요</button>
-          <button type="button" id="articles-tab" role="tab" aria-keyshortcuts="2" aria-selected="true" aria-controls="articles">최신 기사</button>
+        <h2 id="issues-title" class="issues-title">국가 분석</h2>
+        <div id="issue-tabs" class="issue-tabs" role="tablist" aria-label="국가 분석">
+          <button type="button" id="description-tab" role="tab" aria-keyshortcuts="1" aria-selected="true" aria-controls="description"><kbd>1</kbd> 국가 설명</button>
+          <button type="button" id="risk-tab" role="tab" aria-keyshortcuts="2" aria-selected="false" aria-controls="risk"><kbd>2</kbd> 국가위험</button>
+          <button type="button" id="articles-tab" role="tab" aria-keyshortcuts="3" aria-selected="false" aria-controls="articles"><kbd>3</kbd> 최근 기사</button>
         </div>
-        <p id="issue-shortcut" hidden><kbd>1</kbd> 생성형 개요 · <kbd>2</kbd> 최신 기사</p>
         <div class="issues-content" tabindex="0" role="region" aria-labelledby="issues-title">
-          <section id="weekly" class="weekly" role="tabpanel" aria-labelledby="overview-tab" hidden>
-            <p id="weekly-summary"></p>
-            <p id="weekly-date"></p>
-            <ul id="weekly-sources"></ul>
+          <section id="description" class="analysis-content" role="tabpanel" aria-labelledby="description-tab">
+            <h3>주요 역사</h3>
+            <p id="country-history"></p>
+            <h3>정치 제도</h3>
+            <p id="country-politics"></p>
+            <h3>경제 제도와 구조</h3>
+            <p id="country-economy"></p>
+            <a id="description-source" target="_blank" rel="noopener noreferrer" hidden>CIA World Factbook 아카이브</a>
           </section>
-          <div id="articles">
+          <section id="risk" class="analysis-content" role="tabpanel" aria-labelledby="risk-tab" hidden>
+            <h3>OECD 수출신용 국가위험분류</h3>
+            <p id="country-rating" class="risk-rating"></p>
+            <p id="risk-note" class="analysis-note"></p>
+            <a id="oecd-source" href="https://www.oecd.org/content/dam/oecd/en/topics/policy-sub-issues/country-risk-classification/cre-crc-current-english.pdf" target="_blank" rel="noopener noreferrer">OECD 분류표</a>
+            <h3>대외결제·물가 지표</h3>
+            <dl class="risk-indicators">
+              <div><dt><a href="https://data.worldbank.org/indicator/FI.RES.TOTL.MO">총보유액의 수입 충당 기간</a></dt><dd id="risk-reserves"></dd></div>
+              <div><dt><a href="https://data.worldbank.org/indicator/DT.DOD.DECT.GN.ZS">대외채무 / 국민총소득</a></dt><dd id="risk-external-debt"></dd></div>
+              <div><dt><a href="https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG">소비자물가 상승률</a></dt><dd id="risk-inflation"></dd></div>
+            </dl>
+            <p class="analysis-note">공개 지표는 무역보험 사전 검토용입니다. 거래 전에는 국별 인수방침, 송금·환전 제한, 제재 여부와 수입자 신용을 확인하세요.</p>
+            <div class="risk-links">
+              <a href="https://ksight.ksure.or.kr/platform/guide" target="_blank" rel="noopener noreferrer">K-Sight 국가·시장 정보 안내</a>
+              <a href="https://www.ksure.or.kr/rh-kr/cntnts/i-113/web.do" target="_blank" rel="noopener noreferrer">K-SURE 국외기업 신용조사</a>
+            </div>
+          </section>
+          <section id="articles" role="tabpanel" aria-labelledby="articles-tab" hidden>
+            <div id="weekly" class="weekly" hidden>
+              <h3>주간 이슈 요약</h3>
+              <p id="weekly-summary"></p>
+              <p id="weekly-date"></p>
+              <ul id="weekly-sources"></ul>
+            </div>
             <p id="news-summary" aria-live="polite"></p>
             <ul id="issues"></ul>
             <a id="news" class="news" href="https://news.google.com/" target="_blank" rel="noopener noreferrer">Google 뉴스에서 최신 기사 보기</a>
-          </div>
+          </section>
         </div>
       </aside>
     </div>

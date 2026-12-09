@@ -32,13 +32,16 @@ let countries = [];
 let selected;
 let briefings;
 let weekly;
-let activeIssueTab = 'overview';
+let countryReference;
+let activeIssueTab = 'description';
 const issueTabs = document.querySelector('#issue-tabs');
-const issueShortcut = document.querySelector('#issue-shortcut');
-const overviewTab = document.querySelector('#overview-tab');
-const articlesTab = document.querySelector('#articles-tab');
-const overviewPanel = document.querySelector('#weekly');
-const articlesPanel = document.querySelector('#articles');
+const issuesContent = document.querySelector('.issues-content');
+const issueViews = {
+  description: [document.querySelector('#description-tab'), document.querySelector('#description')],
+  risk: [document.querySelector('#risk-tab'), document.querySelector('#risk')],
+  articles: [document.querySelector('#articles-tab'), document.querySelector('#articles')],
+};
+const issueKeys = { '1': 'description', '2': 'risk', '3': 'articles' };
 let briefingError = false;
 const dateFormat = new Intl.DateTimeFormat('ko-KR', {
   dateStyle: 'medium', timeStyle: 'short', timeZone: 'Asia/Seoul',
@@ -121,6 +124,8 @@ function selectCountry(country) {
   document.querySelector('#english-name').textContent = english;
   updateBriefing();
   updateWeekly();
+  updateCountryReference();
+  issuesContent.scrollTop = 0;
   render();
 }
 
@@ -283,58 +288,79 @@ fetch('./assets/briefings.json')
     updateBriefing();
   });
 
-function showIssueTab() {
-  const showOverview = !issueTabs.hidden && activeIssueTab === 'overview';
-  overviewTab.setAttribute('aria-selected', String(showOverview));
-  articlesTab.setAttribute('aria-selected', String(!showOverview));
-  overviewPanel.hidden = !showOverview;
-  articlesPanel.hidden = showOverview;
+function showIssueTab(name) {
+  if (activeIssueTab === name) return;
+  activeIssueTab = name;
+  for (const [view, [button, panel]] of Object.entries(issueViews)) {
+    const active = view === name;
+    button.setAttribute('aria-selected', String(active));
+    panel.hidden = !active;
+  }
+  issuesContent.scrollTop = 0;
 }
 
-for (const [tab, name] of [[overviewTab, 'overview'], [articlesTab, 'articles']]) {
-  const activate = () => {
-    activeIssueTab = name;
-    showIssueTab();
-  };
-  tab.addEventListener('click', activate);
+for (const [name, [button]] of Object.entries(issueViews)) {
+  button.addEventListener('click', () => showIssueTab(name));
 }
 
 document.addEventListener('keydown', (event) => {
-  if ((event.key !== '1' && event.key !== '2') || issueTabs.hidden ||
-      event.defaultPrevented || event.altKey || event.ctrlKey || event.metaKey || event.shiftKey) return;
-
+  const name = issueKeys[event.key];
+  if (!name || event.defaultPrevented || event.altKey || event.ctrlKey || event.metaKey || event.shiftKey) return;
   const target = event.target;
   if (target.closest?.('input, select, textarea, [contenteditable]')) return;
   if (target.closest?.('button') && !issueTabs.contains(target)) return;
 
   event.preventDefault();
-  activeIssueTab = event.key === '1' ? 'overview' : 'articles';
-  showIssueTab();
+  showIssueTab(name);
   if (issueTabs.contains(target) || target.closest?.('[role="tabpanel"][hidden]')) {
-    (activeIssueTab === 'overview' ? overviewTab : articlesTab).focus();
+    issueViews[name][0].focus();
   }
 });
 
+function updateCountryReference() {
+  const {id, name} = selected?.properties || {};
+  if (name) document.querySelector('#issues-title').textContent = `${name} 국가 분석`;
+  const data = countryReference?.countries[id];
+  const description = data?.description;
+  const missing = countryReference === undefined ? '자료를 불러오는 중입니다.' : '자료 없음';
+  for (const [field, target] of [['history', '#country-history'], ['politics', '#country-politics'], ['economy', '#country-economy']]) {
+    const node = document.querySelector(target);
+    node.textContent = description?.[field] || missing;
+    node.lang = description?.[field] ? description.language : 'ko';
+  }
+  const source = document.querySelector('#description-source');
+  source.hidden = !description;
+  if (description) source.href = description.source;
+
+  const rating = document.querySelector('#country-rating');
+  const note = document.querySelector('#risk-note');
+  const grade = data?.oecd;
+  if (grade?.status === 'classified') {
+    rating.textContent = `${grade.grade} / 7`;
+    note.textContent = 'OECD 협약상 수출신용 국가위험 등급입니다. 숫자가 클수록 국가위험이 높습니다.';
+  } else if (grade?.status === 'market') {
+    rating.textContent = '시장 벤치마크 국가';
+    note.textContent = 'OECD 숫자 등급 분류 대상에서 제외되며, 시장 신용등급을 참조하는 별도 최저보험료 규칙이 적용됩니다.';
+  } else {
+    rating.textContent = grade ? '미분류' : missing;
+    note.textContent = grade ? 'OECD 표에 숫자 등급이 없습니다.' : '이 국가·지역에 표시할 OECD 등급이 없습니다.';
+  }
+  if (countryReference?.oecdDate) note.textContent += ` 기준일 ${countryReference.oecdDate}.`;
+
+  for (const [field, target, unit] of [
+    ['reserves', '#risk-reserves', '개월'], ['externalDebt', '#risk-external-debt', '%'],
+    ['inflation', '#risk-inflation', '%'],
+  ]) {
+    const entry = data?.indicators[field];
+    document.querySelector(target).textContent = entry
+      ? `${numberFormat.format(entry[0])}${unit} (${entry[1]}년)` : missing;
+  }
+}
+
 function updateWeekly() {
   const item = weekly?.countries[selected?.properties.id];
-  const focused = document.activeElement;
-  issueTabs.hidden = !item;
-  issueShortcut.hidden = !item;
-  document.querySelector('#issues-title').textContent = item ? '최신 이슈' : '최신 기사';
-  if (item) {
-    articlesPanel.setAttribute('role', 'tabpanel');
-    articlesPanel.setAttribute('aria-labelledby', 'articles-tab');
-  } else {
-    articlesPanel.removeAttribute('role');
-    articlesPanel.removeAttribute('aria-labelledby');
-  }
-  showIssueTab();
-  if (!item) {
-    if (issueTabs.contains(focused) || overviewPanel.contains(focused)) {
-      document.querySelector('#news').focus();
-    }
-    return;
-  }
+  document.querySelector('#weekly').hidden = !item;
+  if (!item) return;
 
   document.querySelector('#weekly-summary').textContent = item.summary;
   document.querySelector('#weekly-date').textContent =
@@ -360,3 +386,17 @@ fetch('./assets/weekly.json')
     updateWeekly();
   })
   .catch(() => {});
+
+fetch('./assets/country-reference.json')
+  .then((response) => {
+    if (!response.ok) throw new Error(`HTTP ${response.status}`);
+    return response.json();
+  })
+  .then((data) => {
+    countryReference = data;
+    updateCountryReference();
+  })
+  .catch(() => {
+    countryReference = null;
+    updateCountryReference();
+  });
