@@ -69,29 +69,22 @@ function paint(shape, fill, stroke) {
 function render() {
   if (!width || !height) return;
   context.clearRect(0, 0, width, height);
-  const radius = projection.scale();
-  const ocean = context.createRadialGradient(
-    width / 2 - radius * .32, height / 2 - radius * .35, 0,
-    width / 2, height / 2, radius,
-  );
-  ocean.addColorStop(0, '#1e455d');
-  ocean.addColorStop(1, '#10263a');
   context.lineWidth = 1;
-  paint(sphere, ocean, '#4d879c');
+  paint(sphere, '#171717', '#b0b0b0');
   context.lineWidth = .65;
-  paint(grid, null, '#5793aa4d');
-  for (const country of countries) paint(country, '#294b57', '#6c929b');
+  for (const country of countries) paint(country, '#363636', '#858585');
+  paint(grid, null, '#adadad52');
   if (!selected) return;
-  paint(selected, '#70e2c4', '#b6ffec');
+  paint(selected, '#ededed', '#ffffff');
   const center = selected.properties.center;
   const facing = projection.invert(projection.translate());
   if (d3.geoDistance(facing, center) < Math.PI / 2) {
     const [x, y] = projection(center);
     context.beginPath();
     context.arc(x, y, 5, 0, Math.PI * 2);
-    context.fillStyle = '#c5fff0';
+    context.fillStyle = '#ffffff';
     context.fill();
-    context.strokeStyle = '#194a4a';
+    context.strokeStyle = '#101010';
     context.stroke();
   }
 }
