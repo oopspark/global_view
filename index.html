@@ -33,7 +33,7 @@
             </div>
           </div>
         </section>
-        <section class="panel country-profile" aria-label="선택한 국가 정보">
+        <section class="panel country-profile" tabindex="0" aria-label="선택한 국가 정보">
           <div class="country-heading" aria-live="polite">
             <p id="region"></p>
             <h2 id="country-name">대한민국</h2>
@@ -50,22 +50,24 @@
           </dl>
         </section>
       </div>
-      <aside class="panel" aria-labelledby="issues-title">
+      <aside class="panel issues-panel" aria-labelledby="issues-title">
         <h2 id="issues-title" class="issues-title">최신 기사</h2>
         <div id="issue-tabs" class="issue-tabs" role="tablist" aria-label="이슈 보기" aria-describedby="issue-shortcut" hidden>
           <button type="button" id="overview-tab" role="tab" aria-keyshortcuts="1" aria-selected="false" aria-controls="weekly">생성형 개요</button>
           <button type="button" id="articles-tab" role="tab" aria-keyshortcuts="2" aria-selected="true" aria-controls="articles">최신 기사</button>
         </div>
         <p id="issue-shortcut" hidden><kbd>1</kbd> 생성형 개요 · <kbd>2</kbd> 최신 기사</p>
-        <section id="weekly" class="weekly" role="tabpanel" aria-labelledby="overview-tab" hidden>
-          <p id="weekly-summary"></p>
-          <p id="weekly-date"></p>
-          <ul id="weekly-sources"></ul>
-        </section>
-        <div id="articles">
-          <p id="news-summary" aria-live="polite"></p>
-          <ul id="issues"></ul>
-          <a id="news" class="news" href="https://news.google.com/" target="_blank" rel="noopener noreferrer">Google 뉴스에서 최신 기사 보기</a>
+        <div class="issues-content" tabindex="0" role="region" aria-labelledby="issues-title">
+          <section id="weekly" class="weekly" role="tabpanel" aria-labelledby="overview-tab" hidden>
+            <p id="weekly-summary"></p>
+            <p id="weekly-date"></p>
+            <ul id="weekly-sources"></ul>
+          </section>
+          <div id="articles">
+            <p id="news-summary" aria-live="polite"></p>
+            <ul id="issues"></ul>
+            <a id="news" class="news" href="https://news.google.com/" target="_blank" rel="noopener noreferrer">Google 뉴스에서 최신 기사 보기</a>
+          </div>
         </div>
       </aside>
     </div>
