@@ -3,47 +3,47 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>글로벌뷰</title>
-  <style>
-    :root {
-      color-scheme: dark;
-      font-family: system-ui, sans-serif;
-      background: #0b1830;
-      color: #f3f8ff;
-    }
-
-    body {
-      display: grid;
-      min-height: 100svh;
-      margin: 0;
-      place-items: center;
-      background: radial-gradient(ellipse at top right, #194859, transparent 65%);
-    }
-
-    main {
-      box-sizing: border-box;
-      width: min(100%, 68rem);
-      padding: clamp(1.5rem, 8vw, 6rem);
-    }
-
-    h1 {
-      margin: 0 0 1rem;
-      font-size: clamp(3rem, 12vw, 8rem);
-      line-height: 1.1;
-      letter-spacing: -.06em;
-    }
-
-    p {
-      margin: 0;
-      color: #bdd6e8;
-      font-size: 1.125rem;
-    }
-  </style>
+  <title>글로벌뷰 | 세계 이슈 탐색</title>
+  <meta name="description" content="지구본을 돌려 국가별 주요 이슈와 최신 뉴스를 탐색하세요.">
+  <link rel="stylesheet" href="./styles.css">
+  <script defer src="./assets/d3.min.js"></script>
+  <script defer src="./app.js"></script>
 </head>
 <body>
+  <header class="top"><span class="brand-mark" aria-hidden="true">◎</span><span>글로벌뷰</span></header>
   <main>
-    <h1>글로벌뷰</h1>
-    <p>사이트를 준비 중입니다.</p>
+    <div class="intro">
+      <h1>세계 이슈 탐색</h1>
+      <label for="country">국가 선택 <select id="country" disabled></select></label>
+    </div>
+    <div class="layout">
+      <section class="map" aria-label="세계 지구본">
+        <div class="stage" id="stage">
+          <canvas id="globe" tabindex="0" aria-label="인터랙티브 지구본" aria-describedby="controls"></canvas>
+          <p id="status" role="status">지구본을 불러오는 중입니다.</p>
+        </div>
+        <div class="map-footer">
+          <p id="controls">지구본 클릭 · 드래그 회전 · 방향키로 국가 이동</p>
+          <div class="arrows" role="group" aria-label="국가 이동">
+            <button type="button" data-direction="ArrowLeft" aria-label="왼쪽 국가">←</button>
+            <button type="button" data-direction="ArrowUp" aria-label="위쪽 국가">↑</button>
+            <button type="button" data-direction="ArrowDown" aria-label="아래쪽 국가">↓</button>
+            <button type="button" data-direction="ArrowRight" aria-label="오른쪽 국가">→</button>
+          </div>
+        </div>
+      </section>
+      <aside class="panel" aria-label="선택한 국가 정보">
+        <div class="country-heading" aria-live="polite">
+          <p id="region"></p>
+          <h2 id="country-name">대한민국</h2>
+          <p id="english-name">South Korea</p>
+        </div>
+        <h3>주요 이슈</h3>
+        <div id="issues"></div>
+        <a id="news" class="news" href="https://news.google.com/" target="_blank" rel="noopener noreferrer">Google 뉴스에서 최신 기사 보기</a>
+      </aside>
+    </div>
+    <footer>지도 데이터 <a href="https://www.naturalearthdata.com/">Natural Earth</a></footer>
   </main>
 </body>
 </html>
