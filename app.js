@@ -300,16 +300,15 @@ for (const [tab, name] of [[overviewTab, 'overview'], [articlesTab, 'articles']]
 }
 
 document.addEventListener('keydown', (event) => {
-  if (event.key !== ' ' || issueTabs.hidden || event.defaultPrevented ||
-      event.altKey || event.ctrlKey || event.metaKey || event.shiftKey) return;
+  if ((event.key !== '1' && event.key !== '2') || issueTabs.hidden ||
+      event.defaultPrevented || event.altKey || event.ctrlKey || event.metaKey || event.shiftKey) return;
 
   const target = event.target;
   if (target.closest?.('input, select, textarea, [contenteditable]')) return;
   if (target.closest?.('button') && !issueTabs.contains(target)) return;
 
   event.preventDefault();
-  if (event.repeat) return;
-  activeIssueTab = activeIssueTab === 'overview' ? 'articles' : 'overview';
+  activeIssueTab = event.key === '1' ? 'overview' : 'articles';
   showIssueTab();
   if (issueTabs.contains(target) || target.closest?.('[role="tabpanel"][hidden]')) {
     (activeIssueTab === 'overview' ? overviewTab : articlesTab).focus();
@@ -339,7 +338,7 @@ function updateWeekly() {
 
   document.querySelector('#weekly-summary').textContent = item.summary;
   document.querySelector('#weekly-date').textContent =
-    `기사 제목 기반 · ${dateFormat.format(new Date(weekly.generatedAt))} (한국시간)`;
+    `요약 업데이트 · ${dateFormat.format(new Date(weekly.generatedAt))} (한국시간)`;
   const list = document.querySelector('#weekly-sources');
   list.replaceChildren();
   for (const article of item.articles) {

@@ -1,1 +1,35 @@
-{"generatedAt":null,"countries":{}}
+{
+  "generatedAt": "2026-12-09T03:13:51.963705+00:00",
+  "countries": {
+    "KOR": {
+      "summary": "아시아개발은행(ADB)이 AI 수요에 따른 반도체 수출 호조와 설비 투자 확대를 반영해 한국의 2026년 성장률 전망을 3.2%에서 3.8%로 올렸습니다. 2027년 성장률은 3.2%로 전망했습니다.",
+      "articles": [
+        {
+          "title": "ADB, 올해 한국 성장률 전망치 3.8%로 상향…내년 3.2% 전망",
+          "source": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261209029200002"
+        },
+        {
+          "title": "ADB, AI 수출 호조에 한국 성장률 전망 상향",
+          "source": "SBS",
+          "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008884521"
+        }
+      ]
+    },
+    "USA": {
+      "summary": "미국 의회에서는 연방정부 예산 시한을 앞두고 상·하원 공화당이 서로 다른 방안을 추진하며 셧다운 우려가 나왔습니다. 물가 압력이 남은 가운데 시장은 연준의 12월 금리 결정을 주시하고 있습니다.",
+      "articles": [
+        {
+          "title": "미 의회 상·하원, 셧다운 방지를 위한 별도 방안 추진",
+          "source": "AP",
+          "url": "https://apnews.com/article/516ec15186510b1d87525d4340ddf67c"
+        },
+        {
+          "title": "미 연준 회의를 앞두고 금리 인상 전망",
+          "source": "Reuters",
+          "url": "https://www.investing.com/news/commodities-news/morning-bid-failure-to-launch-5073221"
+        }
+      ]
+    }
+  }
+}
