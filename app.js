@@ -33,6 +33,7 @@ let countries = [];
 let selected;
 let briefings;
 let weekly;
+let library;
 let countryReference;
 let activeIssueTab = 'articles';
 const issueTabs = document.querySelector('#issue-tabs');
@@ -200,6 +201,7 @@ function switchMode(next) {
   issuesContent.scrollTop = 0;
   updateBriefing();
   updateWeekly();
+  updateLibrary();
   updateCountryReference();
   try { localStorage.setItem('global-view-mode', mode); } catch { /* Storage disabled */ }
 }
@@ -292,6 +294,7 @@ function refreshProfile() {
   renderText(document.querySelector('#english-name'), locale === 'en' ? '' : english);
   updateBriefing();
   updateWeekly();
+  updateLibrary();
   updateCountryReference();
 }
 
@@ -613,3 +616,38 @@ fetch('./assets/country-reference.json')
     countryReference = null;
     updateCountryReference();
   });
+
+
+function updateLibrary() {
+  const panel = document.querySelector('#library');
+  const list = document.querySelector('#library-items');
+  const items = library?.[selected?.properties.id] || [];
+  const matching = items.filter(item => item.mode === mode || item.mode === 'both');
+  panel.hidden = !matching.length;
+  document.querySelector('#library-count').textContent = `(${matching.length})`;
+  list.replaceChildren();
+  for (const item of matching) {
+    const row = document.createElement('li');
+    const link = document.createElement('a');
+    link.href = item.source_url;
+    link.target = '_blank';
+    link.rel = 'noopener noreferrer';
+    link.lang = item.language;
+    link.textContent = item.title;
+    const meta = document.createElement('small');
+    const label = item.publisher === 'World Factbook'
+      ? t('아카이브', 'Archive', '档案') : item.publisher;
+    const pages = item.pages ? t(`${item.pages}쪽`, `${item.pages} pp.`, `${item.pages}页`) : '';
+    renderText(meta, [label, item.published, pages].filter(Boolean).join(' · '));
+    row.append(meta, link);
+    list.append(row);
+  }
+}
+
+fetch('./assets/library.json')
+  .then(response => response.ok ? response.json() : null)
+  .then(data => {
+    library = data;
+    updateLibrary();
+  })
+  .catch(error => console.warn('Research catalog unavailable', error));

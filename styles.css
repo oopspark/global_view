@@ -243,3 +243,12 @@ html:lang(zh) #country { min-width: 0; }
 @media (max-width: 400px) {
   .toolbar button { padding-inline: .25rem; font-size: .75rem; }
 }
+
+#library { border-block: 1px solid var(--line); margin: .4rem 0 .9rem; }
+#library summary { cursor: pointer; padding: .65rem .15rem; font-weight: 650; }
+#library summary:hover { background: var(--hover); }
+#library-items { margin: 0; padding: 0; list-style: none; }
+#library-items li { border-top: 1px dashed var(--line); padding: .65rem .15rem; line-height: 1.6; }
+#library-items small, #library-count { color: var(--muted); font-weight: 400; }
+#library-items small { display: block; }
+#library-items a { color: var(--paper); overflow-wrap: anywhere; text-underline-offset: .2em; }

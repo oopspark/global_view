@@ -1,0 +1,87 @@
+[
+  {
+    "indicator": {
+      "id": "FP.CPI.TOTL.ZG",
+      "value": "Inflation, consumer prices (annual %)"
+    },
+    "country": {
+      "id": "CZ",
+      "value": "Czechia"
+    },
+    "countryiso3code": "CZE",
+    "date": "2025",
+    "value": 2.45996367838864,
+    "obs_status": "",
+    "decimal": 1,
+    "updated": "2026-11-11",
+    "source": "https://api.worldbank.org/v2/country/all/indicator/FP.CPI.TOTL.ZG?format=json&mrnev=1&per_page=400"
+  },
+  {
+    "indicator": {
+      "id": "NE.TRD.GNFS.ZS",
+      "value": "Trade (% of GDP)"
+    },
+    "country": {
+      "id": "CZ",
+      "value": "Czechia"
+    },
+    "countryiso3code": "CZE",
+    "date": "2025",
+    "value": 128.039437374276,
+    "obs_status": "",
+    "decimal": 0,
+    "updated": "2026-11-11",
+    "source": "https://api.worldbank.org/v2/country/all/indicator/NE.TRD.GNFS.ZS?format=json&mrnev=1&per_page=400"
+  },
+  {
+    "indicator": {
+      "id": "NY.GDP.MKTP.CD",
+      "value": "GDP (current US$)"
+    },
+    "country": {
+      "id": "CZ",
+      "value": "Czechia"
+    },
+    "countryiso3code": "CZE",
+    "date": "2025",
+    "value": 391026962800.475,
+    "obs_status": "",
+    "decimal": 0,
+    "updated": "2026-11-11",
+    "source": "https://api.worldbank.org/v2/country/all/indicator/NY.GDP.MKTP.CD?format=json&mrnev=1&per_page=400"
+  },
+  {
+    "indicator": {
+      "id": "NY.GDP.MKTP.KD.ZG",
+      "value": "GDP growth (annual %)"
+    },
+    "country": {
+      "id": "CZ",
+      "value": "Czechia"
+    },
+    "countryiso3code": "CZE",
+    "date": "2025",
+    "value": 2.58046673293437,
+    "obs_status": "",
+    "decimal": 1,
+    "updated": "2026-11-11",
+    "source": "https://api.worldbank.org/v2/country/all/indicator/NY.GDP.MKTP.KD.ZG?format=json&mrnev=1&per_page=400"
+  },
+  {
+    "indicator": {
+      "id": "SP.POP.TOTL",
+      "value": "Population, total"
+    },
+    "country": {
+      "id": "CZ",
+      "value": "Czechia"
+    },
+    "countryiso3code": "CZE",
+    "date": "2025",
+    "value": 10886878,
+    "obs_status": "",
+    "decimal": 0,
+    "updated": "2026-11-11",
+    "source": "https://api.worldbank.org/v2/country/all/indicator/SP.POP.TOTL?format=json&mrnev=1&per_page=400"
+  }
+]

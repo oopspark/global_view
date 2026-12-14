@@ -1,0 +1,87 @@
+[
+  {
+    "indicator": {
+      "id": "FP.CPI.TOTL.ZG",
+      "value": "Inflation, consumer prices (annual %)"
+    },
+    "country": {
+      "id": "CY",
+      "value": "Cyprus"
+    },
+    "countryiso3code": "CYP",
+    "date": "2025",
+    "value": 0.126528851920188,
+    "obs_status": "",
+    "decimal": 1,
+    "updated": "2026-11-11",
+    "source": "https://api.worldbank.org/v2/country/all/indicator/FP.CPI.TOTL.ZG?format=json&mrnev=1&per_page=400"
+  },
+  {
+    "indicator": {
+      "id": "NE.TRD.GNFS.ZS",
+      "value": "Trade (% of GDP)"
+    },
+    "country": {
+      "id": "CY",
+      "value": "Cyprus"
+    },
+    "countryiso3code": "CYP",
+    "date": "2025",
+    "value": 189.496102105437,
+    "obs_status": "",
+    "decimal": 0,
+    "updated": "2026-11-11",
+    "source": "https://api.worldbank.org/v2/country/all/indicator/NE.TRD.GNFS.ZS?format=json&mrnev=1&per_page=400"
+  },
+  {
+    "indicator": {
+      "id": "NY.GDP.MKTP.CD",
+      "value": "GDP (current US$)"
+    },
+    "country": {
+      "id": "CY",
+      "value": "Cyprus"
+    },
+    "countryiso3code": "CYP",
+    "date": "2025",
+    "value": 41225787247.3309,
+    "obs_status": "",
+    "decimal": 0,
+    "updated": "2026-11-11",
+    "source": "https://api.worldbank.org/v2/country/all/indicator/NY.GDP.MKTP.CD?format=json&mrnev=1&per_page=400"
+  },
+  {
+    "indicator": {
+      "id": "NY.GDP.MKTP.KD.ZG",
+      "value": "GDP growth (annual %)"
+    },
+    "country": {
+      "id": "CY",
+      "value": "Cyprus"
+    },
+    "countryiso3code": "CYP",
+    "date": "2025",
+    "value": 3.77325347982725,
+    "obs_status": "",
+    "decimal": 1,
+    "updated": "2026-11-11",
+    "source": "https://api.worldbank.org/v2/country/all/indicator/NY.GDP.MKTP.KD.ZG?format=json&mrnev=1&per_page=400"
+  },
+  {
+    "indicator": {
+      "id": "SP.POP.TOTL",
+      "value": "Population, total"
+    },
+    "country": {
+      "id": "CY",
+      "value": "Cyprus"
+    },
+    "countryiso3code": "CYP",
+    "date": "2025",
+    "value": 1370754,
+    "obs_status": "",
+    "decimal": 0,
+    "updated": "2026-11-11",
+    "source": "https://api.worldbank.org/v2/country/all/indicator/SP.POP.TOTL?format=json&mrnev=1&per_page=400"
+  }
+]

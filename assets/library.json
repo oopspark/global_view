@@ -1,0 +1,4595 @@
+{
+  "USA": [
+    {
+      "publisher": "KIEP",
+      "title": "미국 AI 투자 확대에 따른 재무건전성 우려와 시사점",
+      "published": "2026-12-14",
+      "source_url": "https://www.kiep.go.kr/galleryDownload.es?bid=0004&list_no=12747&seq=1",
+      "mode": "economy",
+      "pages": 13,
+      "language": "ko"
+    },
+    {
+      "publisher": "KIEP",
+      "title": "미국-사우디아라비아 원자력 협력 협정 체결의 주요 내용과 시사점",
+      "published": "2026-09-14",
+      "source_url": "https://www.kiep.go.kr/galleryDownload.es?bid=0004&list_no=12588&seq=1",
+      "mode": "both",
+      "pages": 11,
+      "language": "ko"
+    },
+    {
+      "publisher": "KIEP",
+      "title": "미·중 정상회담의 주요 내용과 시사점",
+      "published": "2026-06-18",
+      "source_url": "https://www.kiep.go.kr/galleryDownload.es?bid=0004&list_no=12481&seq=1",
+      "mode": "both",
+      "pages": 20,
+      "language": "ko"
+    },
+    {
+      "publisher": "KIEP",
+      "title": "2026년 미-일 정상회담 결과와 시사점",
+      "published": "2026-04-03",
+      "source_url": "https://www.kiep.go.kr/galleryDownload.es?bid=0004&list_no=12332&seq=1",
+      "mode": "both",
+      "pages": 15,
+      "language": "ko"
+    },
+    {
+      "publisher": "KIEP",
+      "title": "인도의 미국 관세 협상 현황 및 시사점",
+      "published": "2026-03-03",
+      "source_url": "https://www.kiep.go.kr/galleryDownload.es?bid=0004&list_no=12255&seq=1",
+      "mode": "economy",
+      "pages": 15,
+      "language": "ko"
+    },
+    {
+      "publisher": "KIEP",
+      "title": "베네수엘라 사태: 미국 개입과 라틴아메리카의 대외경제에 대한 시사점",
+      "published": "2026-01-21",
+      "source_url": "https://www.kiep.go.kr/galleryDownload.es?bid=0004&list_no=12202&seq=1",
+      "mode": "both",
+      "pages": 10,
+      "language": "ko"
+    },
+    {
+      "publisher": "KOTRA",
+      "title": "2026 미국 진출전략",
+      "published": "2025-12-22",
+      "source_url": "https://dream.kotra.or.kr/kotranews/cms/news/actionKotraBoardDetail.do?CONTENTS_NO=1&MENU_ID=250&SITE_NO=3&bbsSn=252&pNttSn=237862",
+      "mode": "economy",
+      "pages": 204,
+      "language": "ko"
+    },
+    {
+      "publisher": "KIEP",
+      "title": "미국의 대중국 반도체 수출통제 영향 분석",
+      "published": "2025-12-11",
+      "source_url": "https://www.kiep.go.kr/galleryDownload.es?bid=0004&list_no=12147&seq=1",
+      "mode": "economy",
+      "pages": 18,
+      "language": "ko"
+    },
+    {
+      "publisher": "KIEP",
+      "title": "희토류를 둘러싼 미-중 갈등: 전망과 시사점",
+      "published": "2025-11-04",
+      "source_url": "https://www.kiep.go.kr/galleryDownload.es?bid=0004&list_no=12076&seq=1",
+      "mode": "both",
+      "pages": 20,
+      "language": "ko"
+    },
+    {
+      "publisher": "KIEP",
+      "title": "트럼프 상호관세 이후 인도의 대응과 전망",
+      "published": "2025-09-22",
+      "source_url": "https://www.kiep.go.kr/galleryDownload.es?bid=0004&list_no=12021&seq=1",
+      "mode": "economy",
+      "pages": 12,
+      "language": "ko"
+    },
+    {
+      "publisher": "KIEP",
+      "title": "트럼프 2기 AI 정책 변화와 시사점",
+      "published": "2025-08-28",
+      "source_url": "https://www.kiep.go.kr/galleryDownload.es?bid=0004&list_no=11985&seq=1",
+      "mode": "both",
+      "pages": 15,
+      "language": "ko"
+    },
+    {
+      "publisher": "KIEP",
+      "title": "미·영 무역합의의 주요 내용과 시사점",
+      "published": "2025-06-11",
+      "source_url": "https://www.kiep.go.kr/galleryDownload.es?bid=0004&list_no=11878&seq=1",
+      "mode": "economy",
+      "pages": 10,
+      "language": "ko"
+    },
+    {
+      "publisher": "KIEP",
+      "title": "트럼프 2기 정부의 관세정책과 일본의 대응",
+      "published": "2025-04-24",
+      "source_url": "https://www.kiep.go.kr/galleryDownload.es?bid=0004&list_no=11812&seq=1",
+      "mode": "economy",
+      "pages": 17,
+      "language": "ko"
+    },
+    {
+      "publisher": "World Bank",
+      "title": "World Development Indicators · United States",
+      "published": "2026-11-11",
+      "source_url": "https://github.com/oopspark/global_view/blob/main/library/files/34/34d37c76e4aa6bf6be5b71aaa8cd94df7589a10d3faccfae026765ab5d9a23b3.json",
+      "mode": "economy",
+      "pages": null,
+      "language": "en"
+    },
+    {
+      "publisher": "World Factbook",
+      "title": "World Factbook · United States of America",
+      "published": null,
+      "source_url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/north-america/us.json",
+      "mode": "both",
+      "pages": null,
+      "language": "en"
+    }
+  ],
+  "KOR": [
+    {
+      "publisher": "KIEP",
+      "title": "글로벌 불균형의 구조 변화와 한국의 대응",
+      "published": "2026-11-10",
+      "source_url": "https://www.kiep.go.kr/galleryDownload.es?bid=0004&list_no=12686&seq=1",
+      "mode": "economy",
+      "pages": 14,
+      "language": "ko"
+    },
+    {
+      "publisher": "KIEP",
+      "title": "로비토 회랑 프로젝트로 본 최근 개발금융 동향",
+      "published": "2026-10-27",
+      "source_url": "https://www.kiep.go.kr/galleryDownload.es?bid=0004&list_no=12667&seq=1",
+      "mode": "economy",
+      "pages": 12,
+      "language": "ko"
+    },
+    {
+      "publisher": "KIEP",
+      "title": "제1차 한-중앙아시아 정상회의 성과와 시사점",
+      "published": "2026-09-22",
+      "source_url": "https://www.kiep.go.kr/galleryDownload.es?bid=0004&list_no=12613&seq=1",
+      "mode": "both",
+      "pages": 12,
+      "language": "ko"
+    },
+    {
+      "publisher": "KIEP",
+      "title": "남미 3개국 순방의 주요 성과와 시사점",
+      "published": "2026-08-19",
+      "source_url": "https://www.kiep.go.kr/galleryDownload.es?bid=0004&list_no=12560&seq=1",
+      "mode": "both",
+      "pages": 9,
+      "language": "ko"
+    },
+    {
+      "publisher": "KIEP",
+      "title": "한-몽 정상회담 개최 결과와 정책 시사점",
+      "published": "2026-07-23",
+      "source_url": "https://www.kiep.go.kr/galleryDownload.es?bid=0004&list_no=12530&seq=1",
+      "mode": "both",
+      "pages": 15,
+      "language": "ko"
+    },
+    {
+      "publisher": "KIEP",
+      "title": "2026년 중동 지정학 충격과 한국 공급망 위험의 변화",
+      "published": "2026-06-18",
+      "source_url": "https://www.kiep.go.kr/galleryDownload.es?bid=0004&list_no=12478&seq=1",
+      "mode": "both",
+      "pages": 21,
+      "language": "ko"
+    },
+    {
+      "publisher": "KIEP",
+      "title": "2026년 4월 한-인도 정상회담 성과와 시사점",
+      "published": "2026-05-04",
+      "source_url": "https://www.kiep.go.kr/galleryDownload.es?bid=0004&list_no=12390&seq=1",
+      "mode": "both",
+      "pages": 17,
+      "language": "ko"
+    },
+    {
+      "publisher": "KIEP",
+      "title": "베트남 사회경제개발계획 조정의 의미와 한국-베트남 경제협력에 주는 시사점",
+      "published": "2026-04-21",
+      "source_url": "https://www.kiep.go.kr/galleryDownload.es?bid=0004&list_no=12372&seq=1",
+      "mode": "economy",
+      "pages": 11,
+      "language": "ko"
+    },
+    {
+      "publisher": "KIEP",
+      "title": "우리나라의 중동산 원유 의존 배경과 과제",
+      "published": "2026-04-01",
+      "source_url": "https://www.kiep.go.kr/galleryDownload.es?bid=0004&list_no=12320&seq=1",
+      "mode": "economy",
+      "pages": 12,
+      "language": "ko"
+    },
+    {
+      "publisher": "KIEP",
+      "title": "2026년 한-싱가포르, 한-필리핀 정상회담의 성과와 시사점",
+      "published": "2026-03-16",
+      "source_url": "https://www.kiep.go.kr/galleryDownload.es?bid=0004&list_no=12287&seq=1",
+      "mode": "both",
+      "pages": 12,
+      "language": "ko"
+    },
+    {
+      "publisher": "KIEP",
+      "title": "보이지 않는 공급망 위기: 한국 공급망의 착시와 조기경보",
+      "published": "2026-03-06",
+      "source_url": "https://www.kiep.go.kr/galleryDownload.es?bid=0004&list_no=12269&seq=1",
+      "mode": "economy",
+      "pages": 20,
+      "language": "ko"
+    },
+    {
+      "publisher": "KIEP",
+      "title": "호주의 국가 AI 전략 내용과 한-호주 협력에의 시사점",
+      "published": "2026-02-25",
+      "source_url": "https://www.kiep.go.kr/galleryDownload.es?bid=0004&list_no=12248&seq=1",
+      "mode": "economy",
+      "pages": 12,
+      "language": "ko"
+    },
+    {
+      "publisher": "KIEP",
+      "title": "주요국의 AI 사용 실태와 한국의 현황",
+      "published": "2026-01-29",
+      "source_url": "https://www.kiep.go.kr/galleryDownload.es?bid=0004&list_no=12214&seq=1",
+      "mode": "economy",
+      "pages": 13,
+      "language": "ko"
+    },
+    {
+      "publisher": "KIEP",
+      "title": "최근 중국의 대한국 투자 증가 배경 및 시사점",
+      "published": "2025-08-07",
+      "source_url": "https://www.kiep.go.kr/galleryDownload.es?bid=0004&list_no=11963&seq=1",
+      "mode": "economy",
+      "pages": 20,
+      "language": "ko"
+    },
+    {
+      "publisher": "World Bank",
+      "title": "World Development Indicators · Korea, Rep.",
+      "published": "2026-11-11",
+      "source_url": "https://github.com/oopspark/global_view/blob/main/library/files/bd/bdfa2064b40a038da7d98cc0f6e8ab67235638a077bcce225c0c192b241296b7.json",
+      "mode": "economy",
+      "pages": null,
+      "language": "en"
+    },
+    {
+      "publisher": "World Factbook",
+      "title": "World Factbook · South Korea",
+      "published": null,
+      "source_url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/east-n-southeast-asia/ks.json",
+      "mode": "both",
+      "pages": null,
+      "language": "en"
+    }
+  ],
+  "FRA": [
+    {
+      "publisher": "KIEP",
+      "title": "최근 프랑스 시위의 주요 쟁점과 시사점",
+      "published": "2026-11-05",
+      "source_url": "https://www.kiep.go.kr/galleryDownload.es?bid=0004&list_no=12677&seq=1",
+      "mode": "politics",
+      "pages": 10,
+      "language": "ko"
+    },
+    {
+      "publisher": "KOTRA",
+      "title": "2026 프랑스 진출전략",
+      "published": "2025-12-22",
+      "source_url": "https://dream.kotra.or.kr/kotranews/cms/news/actionKotraBoardDetail.do?CONTENTS_NO=1&MENU_ID=250&SITE_NO=3&bbsSn=252&pNttSn=237850",
+      "mode": "economy",
+      "pages": 60,
+      "language": "ko"
+    },
+    {
+      "publisher": "World Bank",
+      "title": "World Development Indicators · France",
+      "published": "2026-11-11",
+      "source_url": "https://github.com/oopspark/global_view/blob/main/library/files/01/011b36837b826dcccfb0ad5679778e9cc612d273afe2ef13b3653532605a734d.json",
+      "mode": "economy",
+      "pages": null,
+      "language": "en"
+    },
+    {
+      "publisher": "World Factbook",
+      "title": "World Factbook · France",
+      "published": null,
+      "source_url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/europe/fr.json",
+      "mode": "both",
+      "pages": null,
+      "language": "en"
+    }
+  ],
+  "BRA": [
+    {
+      "publisher": "KIEP",
+      "title": "브라질 대선·총선 결과와 룰라 4기 정부의 정책 전망",
+      "published": "2026-11-03",
+      "source_url": "https://www.kiep.go.kr/galleryDownload.es?bid=0004&list_no=12673&seq=1",
+      "mode": "both",
+      "pages": 11,
+      "language": "ko"
+    },
+    {
+      "publisher": "KIEP",
+      "title": "남미 3개국 순방의 주요 성과와 시사점",
+      "published": "2026-08-19",
+      "source_url": "https://www.kiep.go.kr/galleryDownload.es?bid=0004&list_no=12560&seq=1",
+      "mode": "both",
+      "pages": 9,
+      "language": "ko"
+    },
+    {
+      "publisher": "KIEP",
+      "title": "브라질의 무역협정 추진 가속화 배경과 시사점: EU 및 일본을 중심으로",
+      "published": "2026-07-22",
+      "source_url": "https://www.kiep.go.kr/galleryDownload.es?bid=0004&list_no=12528&seq=1",
+      "mode": "economy",
+      "pages": 13,
+      "language": "ko"
+    },
+    {
+      "publisher": "World Bank",
+      "title": "World Development Indicators · Brazil",
+      "published": "2026-11-11",
+      "source_url": "https://github.com/oopspark/global_view/blob/main/library/files/d6/d6bafe6be5a86ab01c1b30417033009d304469fc238243d2d4781b1188a5949c.json",
+      "mode": "economy",
+      "pages": null,
+      "language": "en"
+    },
+    {
+      "publisher": "World Factbook",
+      "title": "World Factbook · Brazil",
+      "published": null,
+      "source_url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/south-america/br.json",
+      "mode": "both",
+      "pages": null,
+      "language": "en"
+    }
+  ],
+  "AGO": [
+    {
+      "publisher": "KIEP",
+      "title": "로비토 회랑 프로젝트로 본 최근 개발금융 동향",
+      "published": "2026-10-27",
+      "source_url": "https://www.kiep.go.kr/galleryDownload.es?bid=0004&list_no=12667&seq=1",
+      "mode": "economy",
+      "pages": 12,
+      "language": "ko"
+    },
+    {
+      "publisher": "World Bank",
+      "title": "World Development Indicators · Angola",
+      "published": "2026-11-11",
+      "source_url": "https://github.com/oopspark/global_view/blob/main/library/files/b4/b4079e490e0892804401a28945bb1ca3ec92917d94024052e000c1665cf82767.json",
+      "mode": "economy",
+      "pages": null,
+      "language": "en"
+    },
+    {
+      "publisher": "World Factbook",
+      "title": "World Factbook · Angola",
+      "published": null,
+      "source_url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/africa/ao.json",
+      "mode": "both",
+      "pages": null,
+      "language": "en"
+    }
+  ],
+  "COD": [
+    {
+      "publisher": "KIEP",
+      "title": "로비토 회랑 프로젝트로 본 최근 개발금융 동향",
+      "published": "2026-10-27",
+      "source_url": "https://www.kiep.go.kr/galleryDownload.es?bid=0004&list_no=12667&seq=1",
+      "mode": "economy",
+      "pages": 12,
+      "language": "ko"
+    },
+    {
+      "publisher": "World Bank",
+      "title": "World Development Indicators · Congo, Dem. Rep.",
+      "published": "2026-11-11",
+      "source_url": "https://github.com/oopspark/global_view/blob/main/library/files/23/235728c30500512bf3162cbb129a53c852ebf393081cb824ace6ef4a2909c0f4.json",
+      "mode": "economy",
+      "pages": null,
+      "language": "en"
+    },
+    {
+      "publisher": "World Factbook",
+      "title": "World Factbook · Dem. Rep. Congo",
+      "published": null,
+      "source_url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/africa/cg.json",
+      "mode": "both",
+      "pages": null,
+      "language": "en"
+    }
+  ],
+  "ZMB": [
+    {
+      "publisher": "KIEP",
+      "title": "로비토 회랑 프로젝트로 본 최근 개발금융 동향",
+      "published": "2026-10-27",
+      "source_url": "https://www.kiep.go.kr/galleryDownload.es?bid=0004&list_no=12667&seq=1",
+      "mode": "economy",
+      "pages": 12,
+      "language": "ko"
+    },
+    {
+      "publisher": "World Bank",
+      "title": "World Development Indicators · Zambia",
+      "published": "2026-11-11",
+      "source_url": "https://github.com/oopspark/global_view/blob/main/library/files/b5/b55f7513c636d147bf7fb336048b70f7fd0a5880a8ffc8b212103c543fc818cd.json",
+      "mode": "economy",
+      "pages": null,
+      "language": "en"
+    },
+    {
+      "publisher": "World Factbook",
+      "title": "World Factbook · Zambia",
+      "published": null,
+      "source_url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/africa/za.json",
+      "mode": "both",
+      "pages": null,
+      "language": "en"
+    }
+  ],
+  "RUS": [
+    {
+      "publisher": "KIEP",
+      "title": "최근 대러제재 예외 사례와 정책 시사점",
+      "published": "2026-10-21",
+      "source_url": "https://www.kiep.go.kr/galleryDownload.es?bid=0004&list_no=12660&seq=1",
+      "mode": "both",
+      "pages": 13,
+      "language": "ko"
+    },
+    {
+      "publisher": "KIEP",
+      "title": "러시아의 글로벌 사우스 원자력 외교 동향과 시사점",
+      "published": "2026-08-07",
+      "source_url": "https://www.kiep.go.kr/galleryDownload.es?bid=0004&list_no=12548&seq=1",
+      "mode": "politics",
+      "pages": 11,
+      "language": "ko"
+    },
+    {
+      "publisher": "KIEP",
+      "title": "러‧우 전쟁 이후 러시아 운송·물류 전략의 구조적 전환과 시사점",
+      "published": "2026-06-19",
+      "source_url": "https://www.kiep.go.kr/galleryDownload.es?bid=0004&list_no=12483&seq=1",
+      "mode": "both",
+      "pages": 13,
+      "language": "ko"
+    },
+    {
+      "publisher": "KIEP",
+      "title": "이란 전쟁이 러시아 경제에 미치는 영향과 시사점",
+      "published": "2026-05-06",
+      "source_url": "https://www.kiep.go.kr/galleryDownload.es?bid=0004&list_no=12391&seq=1",
+      "mode": "both",
+      "pages": 15,
+      "language": "ko"
+    },
+    {
+      "publisher": "KIEP",
+      "title": "러시아 ‘에너지 전략 2050’의 주요 내용과 시사점",
+      "published": "2025-05-22",
+      "source_url": "https://www.kiep.go.kr/galleryDownload.es?bid=0004&list_no=11852&seq=1",
+      "mode": "economy",
+      "pages": 10,
+      "language": "ko"
+    },
+    {
+      "publisher": "World Bank",
+      "title": "World Development Indicators · Russian Federation",
+      "published": "2026-11-11",
+      "source_url": "https://github.com/oopspark/global_view/blob/main/library/files/25/25709ef701a7fb3b0f70bda14725ef791fba89391998827e60878f6e39d620bf.json",
+      "mode": "economy",
+      "pages": null,
+      "language": "en"
+    },
+    {
+      "publisher": "World Factbook",
+      "title": "World Factbook · Russia",
+      "published": null,
+      "source_url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/central-asia/rs.json",
+      "mode": "both",
+      "pages": null,
+      "language": "en"
+    }
+  ],
+  "CAN": [
+    {
+      "publisher": "KIEP",
+      "title": "캐나다의 수출 다변화 전략 추진 배경과 시사점",
+      "published": "2026-10-14",
+      "source_url": "https://www.kiep.go.kr/galleryDownload.es?bid=0004&list_no=12644&seq=1",
+      "mode": "economy",
+      "pages": 11,
+      "language": "ko"
+    },
+    {
+      "publisher": "KOTRA",
+      "title": "2026 캐나다 진출전략",
+      "published": "2025-12-22",
+      "source_url": "https://dream.kotra.or.kr/kotranews/cms/news/actionKotraBoardDetail.do?CONTENTS_NO=1&MENU_ID=250&SITE_NO=3&bbsSn=252&pNttSn=237861",
+      "mode": "economy",
+      "pages": 92,
+      "language": "ko"
+    },
+    {
+      "publisher": "KIEP",
+      "title": "2025년 캐나다 조기 총선 결과 및 전망",
+      "published": "2025-05-09",
+      "source_url": "https://www.kiep.go.kr/galleryDownload.es?bid=0004&list_no=11829&seq=1",
+      "mode": "politics",
+      "pages": 11,
+      "language": "ko"
+    },
+    {
+      "publisher": "World Bank",
+      "title": "World Development Indicators · Canada",
+      "published": "2026-11-11",
+      "source_url": "https://github.com/oopspark/global_view/blob/main/library/files/f8/f81c6896673246d477c5ed3a2bb32dad34d431b39e49656034455a7f9e80ab22.json",
+      "mode": "economy",
+      "pages": null,
+      "language": "en"
+    },
+    {
+      "publisher": "World Factbook",
+      "title": "World Factbook · Canada",
+      "published": null,
+      "source_url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/north-america/ca.json",
+      "mode": "both",
+      "pages": null,
+      "language": "en"
+    }
+  ],
+  "KAZ": [
+    {
+      "publisher": "KIEP",
+      "title": "제1차 한-중앙아시아 정상회의 성과와 시사점",
+      "published": "2026-09-22",
+      "source_url": "https://www.kiep.go.kr/galleryDownload.es?bid=0004&list_no=12613&seq=1",
+      "mode": "both",
+      "pages": 12,
+      "language": "ko"
+    },
+    {
+      "publisher": "KIEP",
+      "title": "카자흐스탄의 AI 기반 디지털 전환 추진 동향과 협력 시사점",
+      "published": "2026-06-04",
+      "source_url": "https://www.kiep.go.kr/galleryDownload.es?bid=0004&list_no=12444&seq=1",
+      "mode": "economy",
+      "pages": 12,
+      "language": "ko"
+    },
+    {
+      "publisher": "World Bank",
+      "title": "World Development Indicators · Kazakhstan",
+      "published": "2026-11-11",
+      "source_url": "https://github.com/oopspark/global_view/blob/main/library/files/e9/e9b0d90b2610ed4cf072412775918fa7815d7093b543ea38bb9ba7e5e1e1e659.json",
+      "mode": "economy",
+      "pages": null,
+      "language": "en"
+    },
+    {
+      "publisher": "World Factbook",
+      "title": "World Factbook · Kazakhstan",
+      "published": null,
+      "source_url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/central-asia/kz.json",
+      "mode": "both",
+      "pages": null,
+      "language": "en"
+    }
+  ],
+  "KGZ": [
+    {
+      "publisher": "KIEP",
+      "title": "제1차 한-중앙아시아 정상회의 성과와 시사점",
+      "published": "2026-09-22",
+      "source_url": "https://www.kiep.go.kr/galleryDownload.es?bid=0004&list_no=12613&seq=1",
+      "mode": "both",
+      "pages": 12,
+      "language": "ko"
+    },
+    {
+      "publisher": "World Bank",
+      "title": "World Development Indicators · Kyrgyz Republic",
+      "published": "2026-11-11",
+      "source_url": "https://github.com/oopspark/global_view/blob/main/library/files/b7/b7c7eb72e20b80eda61ff5d71366f423102cf71adaeae3a0eacb28e54a166a77.json",
+      "mode": "economy",
+      "pages": null,
+      "language": "en"
+    },
+    {
+      "publisher": "World Factbook",
+      "title": "World Factbook · Kyrgyzstan",
+      "published": null,
+      "source_url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/central-asia/kg.json",
+      "mode": "both",
+      "pages": null,
+      "language": "en"
+    }
+  ],
+  "TJK": [
+    {
+      "publisher": "KIEP",
+      "title": "제1차 한-중앙아시아 정상회의 성과와 시사점",
+      "published": "2026-09-22",
+      "source_url": "https://www.kiep.go.kr/galleryDownload.es?bid=0004&list_no=12613&seq=1",
+      "mode": "both",
+      "pages": 12,
+      "language": "ko"
+    },
+    {
+      "publisher": "World Bank",
+      "title": "World Development Indicators · Tajikistan",
+      "published": "2026-11-11",
+      "source_url": "https://github.com/oopspark/global_view/blob/main/library/files/fe/fe0d551315508aecb57bd3f5c9267fce48a4234c1f75367dc22a8272dabda4e8.json",
+      "mode": "economy",
+      "pages": null,
+      "language": "en"
+    },
+    {
+      "publisher": "World Factbook",
+      "title": "World Factbook · Tajikistan",
+      "published": null,
+      "source_url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/central-asia/ti.json",
+      "mode": "both",
+      "pages": null,
+      "language": "en"
+    }
+  ],
+  "TKM": [
+    {
+      "publisher": "KIEP",
+      "title": "제1차 한-중앙아시아 정상회의 성과와 시사점",
+      "published": "2026-09-22",
+      "source_url": "https://www.kiep.go.kr/galleryDownload.es?bid=0004&list_no=12613&seq=1",
+      "mode": "both",
+      "pages": 12,
+      "language": "ko"
+    },
+    {
+      "publisher": "World Bank",
+      "title": "World Development Indicators · Turkmenistan",
+      "published": "2026-11-11",
+      "source_url": "https://github.com/oopspark/global_view/blob/main/library/files/3f/3fe85771772e9f8d77ec33cd053cbb8eae4951d2671c5fd88139a19e6860f026.json",
+      "mode": "economy",
+      "pages": null,
+      "language": "en"
+    },
+    {
+      "publisher": "World Factbook",
+      "title": "World Factbook · Turkmenistan",
+      "published": null,
+      "source_url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/central-asia/tx.json",
+      "mode": "both",
+      "pages": null,
+      "language": "en"
+    }
+  ],
+  "UZB": [
+    {
+      "publisher": "KIEP",
+      "title": "제1차 한-중앙아시아 정상회의 성과와 시사점",
+      "published": "2026-09-22",
+      "source_url": "https://www.kiep.go.kr/galleryDownload.es?bid=0004&list_no=12613&seq=1",
+      "mode": "both",
+      "pages": 12,
+      "language": "ko"
+    },
+    {
+      "publisher": "World Bank",
+      "title": "World Development Indicators · Uzbekistan",
+      "published": "2026-11-11",
+      "source_url": "https://github.com/oopspark/global_view/blob/main/library/files/ac/ac947f1208adf7fbb627fcde3f42487689f0a0b669f9ba7bfef1c16c82b012e6.json",
+      "mode": "economy",
+      "pages": null,
+      "language": "en"
+    },
+    {
+      "publisher": "World Factbook",
+      "title": "World Factbook · Uzbekistan",
+      "published": null,
+      "source_url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/central-asia/uz.json",
+      "mode": "both",
+      "pages": null,
+      "language": "en"
+    }
+  ],
+  "ARE": [
+    {
+      "publisher": "KIEP",
+      "title": "UAE의 OPEC 탈퇴에 따른 걸프 산유국과의 협력 과제",
+      "published": "2026-09-14",
+      "source_url": "https://www.kiep.go.kr/galleryDownload.es?bid=0004&list_no=12587&seq=1",
+      "mode": "both",
+      "pages": 11,
+      "language": "ko"
+    },
+    {
+      "publisher": "World Bank",
+      "title": "World Development Indicators · United Arab Emirates",
+      "published": "2026-11-11",
+      "source_url": "https://github.com/oopspark/global_view/blob/main/library/files/d0/d0183f5c144075a99769be1b1db6d5338828f99effaa5fe84cbeabb02f1ff4f0.json",
+      "mode": "economy",
+      "pages": null,
+      "language": "en"
+    },
+    {
+      "publisher": "World Factbook",
+      "title": "World Factbook · United Arab Emirates",
+      "published": null,
+      "source_url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/middle-east/ae.json",
+      "mode": "both",
+      "pages": null,
+      "language": "en"
+    }
+  ],
+  "SAU": [
+    {
+      "publisher": "KIEP",
+      "title": "미국-사우디아라비아 원자력 협력 협정 체결의 주요 내용과 시사점",
+      "published": "2026-09-14",
+      "source_url": "https://www.kiep.go.kr/galleryDownload.es?bid=0004&list_no=12588&seq=1",
+      "mode": "both",
+      "pages": 11,
+      "language": "ko"
+    },
+    {
+      "publisher": "World Bank",
+      "title": "World Development Indicators · Saudi Arabia",
+      "published": "2026-11-11",
+      "source_url": "https://github.com/oopspark/global_view/blob/main/library/files/4f/4f8fcc85c55fc78601cfb66aa1795b1f6fb3c2e1f0877bf262d9015acfa9945a.json",
+      "mode": "economy",
+      "pages": null,
+      "language": "en"
+    },
+    {
+      "publisher": "World Factbook",
+      "title": "World Factbook · Saudi Arabia",
+      "published": null,
+      "source_url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/middle-east/sa.json",
+      "mode": "both",
+      "pages": null,
+      "language": "en"
+    }
+  ],
+  "IND": [
+    {
+      "publisher": "KIEP",
+      "title": "인도의 재생에너지 발전설비 확대 특징과 시사점",
+      "published": "2026-09-10",
+      "source_url": "https://www.kiep.go.kr/galleryDownload.es?bid=0004&list_no=12579&seq=1",
+      "mode": "economy",
+      "pages": 11,
+      "language": "ko"
+    },
+    {
+      "publisher": "KIEP",
+      "title": "인도 해상 원유·가스 탐사지원제도(사무드라 만탄)의 주요 내용과 시사점",
+      "published": "2026-08-14",
+      "source_url": "https://www.kiep.go.kr/galleryDownload.es?bid=0004&list_no=12556&seq=1",
+      "mode": "economy",
+      "pages": 11,
+      "language": "ko"
+    },
+    {
+      "publisher": "KIEP",
+      "title": "인도의 제조업 육성 동향: 스마트폰, 반도체, 선박을 중심으로",
+      "published": "2026-08-03",
+      "source_url": "https://www.kiep.go.kr/galleryDownload.es?bid=0004&list_no=12544&seq=1",
+      "mode": "economy",
+      "pages": 14,
+      "language": "ko"
+    },
+    {
+      "publisher": "KIEP",
+      "title": "인도의 핵심광물 공급망 전략 및 시사점",
+      "published": "2026-07-06",
+      "source_url": "https://www.kiep.go.kr/galleryDownload.es?bid=0004&list_no=12506&seq=1",
+      "mode": "economy",
+      "pages": 13,
+      "language": "ko"
+    },
+    {
+      "publisher": "KIEP",
+      "title": "인도 전자부품제조계획(ECMS) 추진 현황과 시사점",
+      "published": "2026-06-17",
+      "source_url": "https://www.kiep.go.kr/galleryDownload.es?bid=0004&list_no=12476&seq=1",
+      "mode": "economy",
+      "pages": 11,
+      "language": "ko"
+    },
+    {
+      "publisher": "KIEP",
+      "title": "인도 산업단지 조성 전략(BHAVYA)과 시사점",
+      "published": "2026-06-08",
+      "source_url": "https://www.kiep.go.kr/galleryDownload.es?bid=0004&list_no=12448&seq=1",
+      "mode": "economy",
+      "pages": 12,
+      "language": "ko"
+    },
+    {
+      "publisher": "KIEP",
+      "title": "2026년 4월 한-인도 정상회담 성과와 시사점",
+      "published": "2026-05-04",
+      "source_url": "https://www.kiep.go.kr/galleryDownload.es?bid=0004&list_no=12390&seq=1",
+      "mode": "both",
+      "pages": 17,
+      "language": "ko"
+    },
+    {
+      "publisher": "KIEP",
+      "title": "인도의 남-남 개발 협력과 시사점",
+      "published": "2026-04-07",
+      "source_url": "https://www.kiep.go.kr/galleryDownload.es?bid=0004&list_no=12346&seq=1",
+      "mode": "both",
+      "pages": 14,
+      "language": "ko"
+    },
+    {
+      "publisher": "KIEP",
+      "title": "인도의 미국 관세 협상 현황 및 시사점",
+      "published": "2026-03-03",
+      "source_url": "https://www.kiep.go.kr/galleryDownload.es?bid=0004&list_no=12255&seq=1",
+      "mode": "economy",
+      "pages": 15,
+      "language": "ko"
+    },
+    {
+      "publisher": "KIEP",
+      "title": "인도 AI Impact Summit 주요 결과와 시사점",
+      "published": "2026-02-26",
+      "source_url": "https://www.kiep.go.kr/galleryDownload.es?bid=0004&list_no=12253&seq=1",
+      "mode": "both",
+      "pages": 12,
+      "language": "ko"
+    },
+    {
+      "publisher": "KIEP",
+      "title": "인도 AI 미션(IndiaAI Mission) 추진 현황 및 시사점",
+      "published": "2026-02-10",
+      "source_url": "https://www.kiep.go.kr/galleryDownload.es?bid=0004&list_no=12223&seq=1",
+      "mode": "economy",
+      "pages": 12,
+      "language": "ko"
+    },
+    {
+      "publisher": "KIEP",
+      "title": "인도 R&D 정책 추진 현황 및 시사점",
+      "published": "2026-02-06",
+      "source_url": "https://www.kiep.go.kr/galleryDownload.es?bid=0004&list_no=12218&seq=1",
+      "mode": "economy",
+      "pages": 14,
+      "language": "ko"
+    },
+    {
+      "publisher": "KIEP",
+      "title": "인도-독일 정상회담 성과와 시사점",
+      "published": "2026-01-27",
+      "source_url": "https://www.kiep.go.kr/galleryDownload.es?bid=0004&list_no=12208&seq=1",
+      "mode": "both",
+      "pages": 21,
+      "language": "ko"
+    },
+    {
+      "publisher": "KIEP",
+      "title": "2026년 인도 정치 지형 재편에 따른 개혁 가속화와 시사점",
+      "published": "2026-01-26",
+      "source_url": "https://www.kiep.go.kr/galleryDownload.es?bid=0004&list_no=12207&seq=1",
+      "mode": "politics",
+      "pages": 10,
+      "language": "ko"
+    },
+    {
+      "publisher": "KOTRA",
+      "title": "2026 인도 진출전략",
+      "published": "2025-12-22",
+      "source_url": "https://dream.kotra.or.kr/kotranews/cms/news/actionKotraBoardDetail.do?CONTENTS_NO=1&MENU_ID=250&SITE_NO=3&bbsSn=252&pNttSn=237789",
+      "mode": "economy",
+      "pages": 83,
+      "language": "ko"
+    },
+    {
+      "publisher": "KIEP",
+      "title": "인도 반도체 정책 추진 성과 및 평가",
+      "published": "2025-09-30",
+      "source_url": "https://www.kiep.go.kr/galleryDownload.es?bid=0004&list_no=12033&seq=1",
+      "mode": "economy",
+      "pages": 13,
+      "language": "ko"
+    },
+    {
+      "publisher": "KIEP",
+      "title": "트럼프 상호관세 이후 인도의 대응과 전망",
+      "published": "2025-09-22",
+      "source_url": "https://www.kiep.go.kr/galleryDownload.es?bid=0004&list_no=12021&seq=1",
+      "mode": "economy",
+      "pages": 12,
+      "language": "ko"
+    },
+    {
+      "publisher": "World Bank",
+      "title": "World Development Indicators · India",
+      "published": "2026-11-11",
+      "source_url": "https://github.com/oopspark/global_view/blob/main/library/files/35/35861f6a77f0837a0e2df5ad9354520d9d38101ef72047ac4483491a85a514a2.json",
+      "mode": "economy",
+      "pages": null,
+      "language": "en"
+    },
+    {
+      "publisher": "World Factbook",
+      "title": "World Factbook · India",
+      "published": null,
+      "source_url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/south-asia/in.json",
+      "mode": "both",
+      "pages": null,
+      "language": "en"
+    }
+  ],
+  "CUB": [
+    {
+      "publisher": "KIEP",
+      "title": "쿠바의 국가 주도 경제개혁 추진과 주요 내용",
+      "published": "2026-08-31",
+      "source_url": "https://www.kiep.go.kr/galleryDownload.es?bid=0004&list_no=12568&seq=1",
+      "mode": "both",
+      "pages": 10,
+      "language": "ko"
+    },
+    {
+      "publisher": "World Bank",
+      "title": "World Development Indicators · Cuba",
+      "published": "2026-11-11",
+      "source_url": "https://github.com/oopspark/global_view/blob/main/library/files/80/80975fdb50d0c81daf118b43dbccf8cec05bf5ae25daec505f2f5b7213f87736.json",
+      "mode": "economy",
+      "pages": null,
+      "language": "en"
+    },
+    {
+      "publisher": "World Factbook",
+      "title": "World Factbook · Cuba",
+      "published": null,
+      "source_url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/central-america-n-caribbean/cu.json",
+      "mode": "both",
+      "pages": null,
+      "language": "en"
+    }
+  ],
+  "GUY": [
+    {
+      "publisher": "KIEP",
+      "title": "가이아나 경제성장의 배경과 시사점: 석유 산업을 중심으로",
+      "published": "2026-08-26",
+      "source_url": "https://www.kiep.go.kr/galleryDownload.es?bid=0004&list_no=12564&seq=1",
+      "mode": "economy",
+      "pages": 11,
+      "language": "ko"
+    },
+    {
+      "publisher": "World Bank",
+      "title": "World Development Indicators · Guyana",
+      "published": "2026-11-11",
+      "source_url": "https://github.com/oopspark/global_view/blob/main/library/files/cd/cd754f6a203c3567e58ab6113906a393b21e7c6450105425697a485621ee6a19.json",
+      "mode": "economy",
+      "pages": null,
+      "language": "en"
+    },
+    {
+      "publisher": "World Factbook",
+      "title": "World Factbook · Guyana",
+      "published": null,
+      "source_url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/south-america/gy.json",
+      "mode": "both",
+      "pages": null,
+      "language": "en"
+    }
+  ],
+  "JPN": [
+    {
+      "publisher": "KIEP",
+      "title": "일본 「배터리·전원산업전략」 개정의 주요 내용 및 시사점",
+      "published": "2026-08-21",
+      "source_url": "https://www.kiep.go.kr/galleryDownload.es?bid=0004&list_no=12562&seq=1",
+      "mode": "economy",
+      "pages": 14,
+      "language": "ko"
+    },
+    {
+      "publisher": "KIEP",
+      "title": "브라질의 무역협정 추진 가속화 배경과 시사점: EU 및 일본을 중심으로",
+      "published": "2026-07-22",
+      "source_url": "https://www.kiep.go.kr/galleryDownload.es?bid=0004&list_no=12528&seq=1",
+      "mode": "economy",
+      "pages": 13,
+      "language": "ko"
+    },
+    {
+      "publisher": "KIEP",
+      "title": "2026년 미-일 정상회담 결과와 시사점",
+      "published": "2026-04-03",
+      "source_url": "https://www.kiep.go.kr/galleryDownload.es?bid=0004&list_no=12332&seq=1",
+      "mode": "both",
+      "pages": 15,
+      "language": "ko"
+    },
+    {
+      "publisher": "KIEP",
+      "title": "다카이치 2기 내각의 주요 정책 전망과 시사점",
+      "published": "2026-02-12",
+      "source_url": "https://www.kiep.go.kr/galleryDownload.es?bid=0004&list_no=12232&seq=1",
+      "mode": "politics",
+      "pages": 16,
+      "language": "ko"
+    },
+    {
+      "publisher": "KOTRA",
+      "title": "2026 일본 진출전략",
+      "published": "2025-12-05",
+      "source_url": "https://dream.kotra.or.kr/kotranews/cms/news/actionKotraBoardDetail.do?CONTENTS_NO=1&MENU_ID=250&SITE_NO=3&bbsSn=252&pNttSn=237337",
+      "mode": "economy",
+      "pages": 96,
+      "language": "ko"
+    },
+    {
+      "publisher": "KIEP",
+      "title": "일본의 총리 교체에 따른 정책 변화 전망 및 시사점",
+      "published": "2025-10-02",
+      "source_url": "https://www.kiep.go.kr/galleryDownload.es?bid=0004&list_no=12045&seq=1",
+      "mode": "politics",
+      "pages": 16,
+      "language": "ko"
+    },
+    {
+      "publisher": "KIEP",
+      "title": "2025 일본 참의원 선거의 주요 쟁점과 전망",
+      "published": "2025-07-18",
+      "source_url": "https://www.kiep.go.kr/galleryDownload.es?bid=0004&list_no=11944&seq=1",
+      "mode": "politics",
+      "pages": 15,
+      "language": "ko"
+    },
+    {
+      "publisher": "KIEP",
+      "title": "트럼프 2기 정부의 관세정책과 일본의 대응",
+      "published": "2025-04-24",
+      "source_url": "https://www.kiep.go.kr/galleryDownload.es?bid=0004&list_no=11812&seq=1",
+      "mode": "economy",
+      "pages": 17,
+      "language": "ko"
+    },
+    {
+      "publisher": "World Bank",
+      "title": "World Development Indicators · Japan",
+      "published": "2026-11-11",
+      "source_url": "https://github.com/oopspark/global_view/blob/main/library/files/39/3967382decbc2d222e330c9db564713ca1a3ed487f627074fcd5f80c1c4b71c1.json",
+      "mode": "economy",
+      "pages": null,
+      "language": "en"
+    },
+    {
+      "publisher": "World Factbook",
+      "title": "World Factbook · Japan",
+      "published": null,
+      "source_url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/east-n-southeast-asia/ja.json",
+      "mode": "both",
+      "pages": null,
+      "language": "en"
+    }
+  ],
+  "ARG": [
+    {
+      "publisher": "KIEP",
+      "title": "남미 3개국 순방의 주요 성과와 시사점",
+      "published": "2026-08-19",
+      "source_url": "https://www.kiep.go.kr/galleryDownload.es?bid=0004&list_no=12560&seq=1",
+      "mode": "both",
+      "pages": 9,
+      "language": "ko"
+    },
+    {
+      "publisher": "World Bank",
+      "title": "World Development Indicators · Argentina",
+      "published": "2026-11-11",
+      "source_url": "https://github.com/oopspark/global_view/blob/main/library/files/79/79540c00265b7c45aff30a2c4d52b4aebf4b28283a51baad02fa3680d9b27d9f.json",
+      "mode": "economy",
+      "pages": null,
+      "language": "en"
+    },
+    {
+      "publisher": "World Factbook",
+      "title": "World Factbook · Argentina",
+      "published": null,
+      "source_url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/south-america/ar.json",
+      "mode": "both",
+      "pages": null,
+      "language": "en"
+    }
+  ],
+  "CHL": [
+    {
+      "publisher": "KIEP",
+      "title": "남미 3개국 순방의 주요 성과와 시사점",
+      "published": "2026-08-19",
+      "source_url": "https://www.kiep.go.kr/galleryDownload.es?bid=0004&list_no=12560&seq=1",
+      "mode": "both",
+      "pages": 9,
+      "language": "ko"
+    },
+    {
+      "publisher": "World Bank",
+      "title": "World Development Indicators · Chile",
+      "published": "2026-11-11",
+      "source_url": "https://github.com/oopspark/global_view/blob/main/library/files/e7/e7b183150c54c72d30b4b368465722054b273e77f32a890318dede2297973a54.json",
+      "mode": "economy",
+      "pages": null,
+      "language": "en"
+    },
+    {
+      "publisher": "World Factbook",
+      "title": "World Factbook · Chile",
+      "published": null,
+      "source_url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/south-america/ci.json",
+      "mode": "both",
+      "pages": null,
+      "language": "en"
+    }
+  ],
+  "MNG": [
+    {
+      "publisher": "KIEP",
+      "title": "한-몽 정상회담 개최 결과와 정책 시사점",
+      "published": "2026-07-23",
+      "source_url": "https://www.kiep.go.kr/galleryDownload.es?bid=0004&list_no=12530&seq=1",
+      "mode": "both",
+      "pages": 15,
+      "language": "ko"
+    },
+    {
+      "publisher": "World Bank",
+      "title": "World Development Indicators · Mongolia",
+      "published": "2026-11-11",
+      "source_url": "https://github.com/oopspark/global_view/blob/main/library/files/cd/cdc1187d0378e36d05a5d605e8751da36b6d5fb74aeb2d5f7c1cca4a6ed3c4d8.json",
+      "mode": "economy",
+      "pages": null,
+      "language": "en"
+    },
+    {
+      "publisher": "World Factbook",
+      "title": "World Factbook · Mongolia",
+      "published": null,
+      "source_url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/east-n-southeast-asia/mg.json",
+      "mode": "both",
+      "pages": null,
+      "language": "en"
+    }
+  ],
+  "MEX": [
+    {
+      "publisher": "KIEP",
+      "title": "멕시코-EU 무역협정의 주요 내용과 시사점",
+      "published": "2026-07-22",
+      "source_url": "https://www.kiep.go.kr/galleryDownload.es?bid=0004&list_no=12529&seq=1",
+      "mode": "economy",
+      "pages": 9,
+      "language": "ko"
+    },
+    {
+      "publisher": "KOTRA",
+      "title": "2026 멕시코 진출전략",
+      "published": "2025-12-22",
+      "source_url": "https://dream.kotra.or.kr/kotranews/cms/news/actionKotraBoardDetail.do?CONTENTS_NO=1&MENU_ID=250&SITE_NO=3&bbsSn=252&pNttSn=237827",
+      "mode": "economy",
+      "pages": 65,
+      "language": "ko"
+    },
+    {
+      "publisher": "KIEP",
+      "title": "멕시코 사법부 개혁 내용과 판사 직선제 결과에 대한 평가 및 시사점",
+      "published": "2025-07-21",
+      "source_url": "https://www.kiep.go.kr/galleryDownload.es?bid=0004&list_no=11946&seq=1",
+      "mode": "politics",
+      "pages": 8,
+      "language": "ko"
+    },
+    {
+      "publisher": "KIEP",
+      "title": "‘플랜 멕시코(Plan México)’로 본 향후 멕시코의 경제 정책 방향",
+      "published": "2025-06-04",
+      "source_url": "https://www.kiep.go.kr/galleryDownload.es?bid=0004&list_no=11871&seq=1",
+      "mode": "economy",
+      "pages": 10,
+      "language": "ko"
+    },
+    {
+      "publisher": "World Bank",
+      "title": "World Development Indicators · Mexico",
+      "published": "2026-11-11",
+      "source_url": "https://github.com/oopspark/global_view/blob/main/library/files/45/459e00965dfd65bfa3ffe83ad9ceae80413130af63cc895056a97491911bed5c.json",
+      "mode": "economy",
+      "pages": null,
+      "language": "en"
+    },
+    {
+      "publisher": "World Factbook",
+      "title": "World Factbook · Mexico",
+      "published": null,
+      "source_url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/north-america/mx.json",
+      "mode": "both",
+      "pages": null,
+      "language": "en"
+    }
+  ],
+  "VNM": [
+    {
+      "publisher": "KIEP",
+      "title": "베트남 FDI 정책 전환의 의미와 시사점: 정치국 결의안 제10호를 중심으로",
+      "published": "2026-07-22",
+      "source_url": "https://www.kiep.go.kr/galleryDownload.es?bid=0004&list_no=12527&seq=1",
+      "mode": "both",
+      "pages": 13,
+      "language": "ko"
+    },
+    {
+      "publisher": "KIEP",
+      "title": "베트남 사회경제개발계획 조정의 의미와 한국-베트남 경제협력에 주는 시사점",
+      "published": "2026-04-21",
+      "source_url": "https://www.kiep.go.kr/galleryDownload.es?bid=0004&list_no=12372&seq=1",
+      "mode": "economy",
+      "pages": 11,
+      "language": "ko"
+    },
+    {
+      "publisher": "KOTRA",
+      "title": "2026 베트남 진출전략",
+      "published": "2025-12-22",
+      "source_url": "https://dream.kotra.or.kr/kotranews/cms/news/actionKotraBoardDetail.do?CONTENTS_NO=1&MENU_ID=250&SITE_NO=3&bbsSn=252&pNttSn=237798",
+      "mode": "economy",
+      "pages": 87,
+      "language": "ko"
+    },
+    {
+      "publisher": "World Bank",
+      "title": "World Development Indicators · Viet Nam",
+      "published": "2026-11-11",
+      "source_url": "https://github.com/oopspark/global_view/blob/main/library/files/ce/ce22355a7c43f61e9319f7702c9ee904797c30e70a881186ccef1110438a92da.json",
+      "mode": "economy",
+      "pages": null,
+      "language": "en"
+    },
+    {
+      "publisher": "World Factbook",
+      "title": "World Factbook · Vietnam",
+      "published": null,
+      "source_url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/east-n-southeast-asia/vm.json",
+      "mode": "both",
+      "pages": null,
+      "language": "en"
+    }
+  ],
+  "CHN": [
+    {
+      "publisher": "KIEP",
+      "title": "중국 「국무원 대외투자 규정」의 주요 내용 및 시사점",
+      "published": "2026-06-22",
+      "source_url": "https://www.kiep.go.kr/galleryDownload.es?bid=0004&list_no=12485&seq=1",
+      "mode": "economy",
+      "pages": 15,
+      "language": "ko"
+    },
+    {
+      "publisher": "KIEP",
+      "title": "미·중 정상회담의 주요 내용과 시사점",
+      "published": "2026-06-18",
+      "source_url": "https://www.kiep.go.kr/galleryDownload.es?bid=0004&list_no=12481&seq=1",
+      "mode": "both",
+      "pages": 20,
+      "language": "ko"
+    },
+    {
+      "publisher": "KIEP",
+      "title": "중국의 공급망 국제화 전략과 시사점",
+      "published": "2026-05-29",
+      "source_url": "https://www.kiep.go.kr/galleryDownload.es?bid=0004&list_no=12438&seq=1",
+      "mode": "economy",
+      "pages": 13,
+      "language": "ko"
+    },
+    {
+      "publisher": "KIEP",
+      "title": "중국 태양광 산업의 구조조정 동향 및 전망",
+      "published": "2026-05-13",
+      "source_url": "https://www.kiep.go.kr/galleryDownload.es?bid=0004&list_no=12406&seq=1",
+      "mode": "economy",
+      "pages": 15,
+      "language": "ko"
+    },
+    {
+      "publisher": "KIEP",
+      "title": "중국 전기차 및 배터리 산업의 구조조정 현황 및 전망",
+      "published": "2026-03-31",
+      "source_url": "https://www.kiep.go.kr/galleryDownload.es?bid=0004&list_no=12317&seq=1",
+      "mode": "economy",
+      "pages": 16,
+      "language": "ko"
+    },
+    {
+      "publisher": "KIEP",
+      "title": "중국의 제조업 AI 전환 정책의 주요 내용과 시사점",
+      "published": "2026-03-30",
+      "source_url": "https://www.kiep.go.kr/galleryDownload.es?bid=0004&list_no=12312&seq=1",
+      "mode": "economy",
+      "pages": 9,
+      "language": "ko"
+    },
+    {
+      "publisher": "KIEP",
+      "title": "미국의 대중국 반도체 수출통제 영향 분석",
+      "published": "2025-12-11",
+      "source_url": "https://www.kiep.go.kr/galleryDownload.es?bid=0004&list_no=12147&seq=1",
+      "mode": "economy",
+      "pages": 18,
+      "language": "ko"
+    },
+    {
+      "publisher": "KOTRA",
+      "title": "2026 중국 진출전략",
+      "published": "2025-12-05",
+      "source_url": "https://dream.kotra.or.kr/kotranews/cms/news/actionKotraBoardDetail.do?CONTENTS_NO=1&MENU_ID=250&SITE_NO=3&bbsSn=252&pNttSn=237332",
+      "mode": "economy",
+      "pages": 196,
+      "language": "ko"
+    },
+    {
+      "publisher": "KIEP",
+      "title": "중국 15차 5개년 규획의 경제정책 방향과 시사점",
+      "published": "2025-11-28",
+      "source_url": "https://www.kiep.go.kr/galleryDownload.es?bid=0004&list_no=12108&seq=1",
+      "mode": "both",
+      "pages": 16,
+      "language": "ko"
+    },
+    {
+      "publisher": "KIEP",
+      "title": "희토류를 둘러싼 미-중 갈등: 전망과 시사점",
+      "published": "2025-11-04",
+      "source_url": "https://www.kiep.go.kr/galleryDownload.es?bid=0004&list_no=12076&seq=1",
+      "mode": "both",
+      "pages": 20,
+      "language": "ko"
+    },
+    {
+      "publisher": "KIEP",
+      "title": "세계인공지능대회(WAIC 2025)를 통해 본 중국 AI 발전 현황 및 시사점",
+      "published": "2025-09-29",
+      "source_url": "https://www.kiep.go.kr/galleryDownload.es?bid=0004&list_no=12024&seq=1",
+      "mode": "economy",
+      "pages": 12,
+      "language": "ko"
+    },
+    {
+      "publisher": "KIEP",
+      "title": "최근 중국의 대한국 투자 증가 배경 및 시사점",
+      "published": "2025-08-07",
+      "source_url": "https://www.kiep.go.kr/galleryDownload.es?bid=0004&list_no=11963&seq=1",
+      "mode": "economy",
+      "pages": 20,
+      "language": "ko"
+    },
+    {
+      "publisher": "World Bank",
+      "title": "World Development Indicators · China",
+      "published": "2026-11-11",
+      "source_url": "https://github.com/oopspark/global_view/blob/main/library/files/e8/e86448665a4cd025414c1776f8497b010ee73d21fffb0ff12e688d88efeda98a.json",
+      "mode": "economy",
+      "pages": null,
+      "language": "en"
+    },
+    {
+      "publisher": "World Factbook",
+      "title": "World Factbook · China",
+      "published": null,
+      "source_url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/east-n-southeast-asia/ch.json",
+      "mode": "both",
+      "pages": null,
+      "language": "en"
+    }
+  ],
+  "HUN": [
+    {
+      "publisher": "KIEP",
+      "title": "신정부 출범 이후 헝가리의 경제정책 변화 전망과 시사점",
+      "published": "2026-06-04",
+      "source_url": "https://www.kiep.go.kr/galleryDownload.es?bid=0004&list_no=12445&seq=1",
+      "mode": "both",
+      "pages": 14,
+      "language": "ko"
+    },
+    {
+      "publisher": "World Bank",
+      "title": "World Development Indicators · Hungary",
+      "published": "2026-11-11",
+      "source_url": "https://github.com/oopspark/global_view/blob/main/library/files/0e/0e86d990d7ddd36e9607cc5f0a57645c2f4e088500d46b2ead57a90ad94b7647.json",
+      "mode": "economy",
+      "pages": null,
+      "language": "en"
+    },
+    {
+      "publisher": "World Factbook",
+      "title": "World Factbook · Hungary",
+      "published": null,
+      "source_url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/europe/hu.json",
+      "mode": "both",
+      "pages": null,
+      "language": "en"
+    }
+  ],
+  "IRN": [
+    {
+      "publisher": "KIEP",
+      "title": "이란 전쟁이 러시아 경제에 미치는 영향과 시사점",
+      "published": "2026-05-06",
+      "source_url": "https://www.kiep.go.kr/galleryDownload.es?bid=0004&list_no=12391&seq=1",
+      "mode": "both",
+      "pages": 15,
+      "language": "ko"
+    },
+    {
+      "publisher": "KIEP",
+      "title": "이란 반정부 시위의 경제적 배경과 전망",
+      "published": "2026-02-13",
+      "source_url": "https://www.kiep.go.kr/galleryDownload.es?bid=0004&list_no=12235&seq=1",
+      "mode": "both",
+      "pages": 10,
+      "language": "ko"
+    },
+    {
+      "publisher": "KIEP",
+      "title": "이스라엘-이란 분쟁 이후 대이스라엘 협력 시사점",
+      "published": "2025-08-04",
+      "source_url": "https://www.kiep.go.kr/galleryDownload.es?bid=0004&list_no=11956&seq=1",
+      "mode": "both",
+      "pages": 11,
+      "language": "ko"
+    },
+    {
+      "publisher": "World Bank",
+      "title": "World Development Indicators · Iran, Islamic Rep.",
+      "published": "2026-11-11",
+      "source_url": "https://github.com/oopspark/global_view/blob/main/library/files/6d/6dc07ee9902ab32c9d75e3977650c4b3e512fdbc294b7bd75f699cffec78846d.json",
+      "mode": "economy",
+      "pages": null,
+      "language": "en"
+    },
+    {
+      "publisher": "World Factbook",
+      "title": "World Factbook · Iran",
+      "published": null,
+      "source_url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/middle-east/ir.json",
+      "mode": "both",
+      "pages": null,
+      "language": "en"
+    }
+  ],
+  "BGD": [
+    {
+      "publisher": "KIEP",
+      "title": "방글라데시 최빈개도국(LDC) 졸업 유예 추진 배경과 시사점",
+      "published": "2026-04-08",
+      "source_url": "https://www.kiep.go.kr/galleryDownload.es?bid=0004&list_no=12352&seq=1",
+      "mode": "economy",
+      "pages": 13,
+      "language": "ko"
+    },
+    {
+      "publisher": "KIEP",
+      "title": "방글라데시 구제금융 패키지와 구조 개혁 현황",
+      "published": "2026-02-26",
+      "source_url": "https://www.kiep.go.kr/galleryDownload.es?bid=0004&list_no=12254&seq=1",
+      "mode": "economy",
+      "pages": 21,
+      "language": "ko"
+    },
+    {
+      "publisher": "World Bank",
+      "title": "World Development Indicators · Bangladesh",
+      "published": "2026-11-11",
+      "source_url": "https://github.com/oopspark/global_view/blob/main/library/files/f7/f713507ef30aedd45639a66e08fa25296bbe474a7b2f5177d3a0f82ecceca452.json",
+      "mode": "economy",
+      "pages": null,
+      "language": "en"
+    },
+    {
+      "publisher": "World Factbook",
+      "title": "World Factbook · Bangladesh",
+      "published": null,
+      "source_url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/south-asia/bg.json",
+      "mode": "both",
+      "pages": null,
+      "language": "en"
+    }
+  ],
+  "SGP": [
+    {
+      "publisher": "KIEP",
+      "title": "싱가포르의 파리협정 제6조 활용 동향",
+      "published": "2026-03-20",
+      "source_url": "https://www.kiep.go.kr/galleryDownload.es?bid=0004&list_no=12297&seq=1",
+      "mode": "economy",
+      "pages": 16,
+      "language": "ko"
+    },
+    {
+      "publisher": "KIEP",
+      "title": "2026년 한-싱가포르, 한-필리핀 정상회담의 성과와 시사점",
+      "published": "2026-03-16",
+      "source_url": "https://www.kiep.go.kr/galleryDownload.es?bid=0004&list_no=12287&seq=1",
+      "mode": "both",
+      "pages": 12,
+      "language": "ko"
+    },
+    {
+      "publisher": "KOTRA",
+      "title": "2026 싱가포르 진출전략",
+      "published": "2025-12-22",
+      "source_url": "https://dream.kotra.or.kr/kotranews/cms/news/actionKotraBoardDetail.do?CONTENTS_NO=1&MENU_ID=250&SITE_NO=3&bbsSn=252&pNttSn=237797",
+      "mode": "economy",
+      "pages": 89,
+      "language": "ko"
+    },
+    {
+      "publisher": "World Bank",
+      "title": "World Development Indicators · Singapore",
+      "published": "2026-11-11",
+      "source_url": "https://github.com/oopspark/global_view/blob/main/library/files/80/8062683d1715780469d142886fca51114be8e59cfa44854645b0a225d893246d.json",
+      "mode": "economy",
+      "pages": null,
+      "language": "en"
+    }
+  ],
+  "PHL": [
+    {
+      "publisher": "KIEP",
+      "title": "2026년 한-싱가포르, 한-필리핀 정상회담의 성과와 시사점",
+      "published": "2026-03-16",
+      "source_url": "https://www.kiep.go.kr/galleryDownload.es?bid=0004&list_no=12287&seq=1",
+      "mode": "both",
+      "pages": 12,
+      "language": "ko"
+    },
+    {
+      "publisher": "KOTRA",
+      "title": "2026 필리핀 진출전략",
+      "published": "2025-12-22",
+      "source_url": "https://dream.kotra.or.kr/kotranews/cms/news/actionKotraBoardDetail.do?CONTENTS_NO=1&MENU_ID=250&SITE_NO=3&bbsSn=252&pNttSn=237794",
+      "mode": "economy",
+      "pages": 55,
+      "language": "ko"
+    },
+    {
+      "publisher": "World Bank",
+      "title": "World Development Indicators · Philippines",
+      "published": "2026-11-11",
+      "source_url": "https://github.com/oopspark/global_view/blob/main/library/files/88/8881ee68569165a9f15f5f6b93209c633e28f1c9feed46aee36683e82f074d1d.json",
+      "mode": "economy",
+      "pages": null,
+      "language": "en"
+    },
+    {
+      "publisher": "World Factbook",
+      "title": "World Factbook · Philippines",
+      "published": null,
+      "source_url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/east-n-southeast-asia/rp.json",
+      "mode": "both",
+      "pages": null,
+      "language": "en"
+    }
+  ],
+  "MMR": [
+    {
+      "publisher": "KIEP",
+      "title": "미얀마 신정부 출범의 경제적 함의와 시사점",
+      "published": "2026-03-10",
+      "source_url": "https://www.kiep.go.kr/galleryDownload.es?bid=0004&list_no=12275&seq=1",
+      "mode": "both",
+      "pages": 16,
+      "language": "ko"
+    },
+    {
+      "publisher": "World Bank",
+      "title": "World Development Indicators · Myanmar",
+      "published": "2026-11-11",
+      "source_url": "https://github.com/oopspark/global_view/blob/main/library/files/da/da19e72b72994d4176884bbff6eaf9b4b7674241f3b8f0b9af5639f292b7572a.json",
+      "mode": "economy",
+      "pages": null,
+      "language": "en"
+    },
+    {
+      "publisher": "World Factbook",
+      "title": "World Factbook · Myanmar",
+      "published": null,
+      "source_url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/east-n-southeast-asia/bm.json",
+      "mode": "both",
+      "pages": null,
+      "language": "en"
+    }
+  ],
+  "AUS": [
+    {
+      "publisher": "KIEP",
+      "title": "호주의 국가 AI 전략 내용과 한-호주 협력에의 시사점",
+      "published": "2026-02-25",
+      "source_url": "https://www.kiep.go.kr/galleryDownload.es?bid=0004&list_no=12248&seq=1",
+      "mode": "economy",
+      "pages": 12,
+      "language": "ko"
+    },
+    {
+      "publisher": "KOTRA",
+      "title": "2026 호주 진출전략",
+      "published": "2025-12-22",
+      "source_url": "https://dream.kotra.or.kr/kotranews/cms/news/actionKotraBoardDetail.do?CONTENTS_NO=1&MENU_ID=250&SITE_NO=3&bbsSn=252&pNttSn=237793",
+      "mode": "economy",
+      "pages": 89,
+      "language": "ko"
+    },
+    {
+      "publisher": "World Bank",
+      "title": "World Development Indicators · Australia",
+      "published": "2026-11-11",
+      "source_url": "https://github.com/oopspark/global_view/blob/main/library/files/2f/2f94448d42a4a1853e5a74a56a3e6a00c002f808cdc7b2e35dc06f825852cb4f.json",
+      "mode": "economy",
+      "pages": null,
+      "language": "en"
+    },
+    {
+      "publisher": "World Factbook",
+      "title": "World Factbook · Australia",
+      "published": null,
+      "source_url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/australia-oceania/as.json",
+      "mode": "both",
+      "pages": null,
+      "language": "en"
+    }
+  ],
+  "PRK": [
+    {
+      "publisher": "KIEP",
+      "title": "2025년 북한의 대외관계 평가와 2026년 전망",
+      "published": "2026-02-13",
+      "source_url": "https://www.kiep.go.kr/galleryDownload.es?bid=0004&list_no=12234&seq=1",
+      "mode": "politics",
+      "pages": 16,
+      "language": "ko"
+    },
+    {
+      "publisher": "World Bank",
+      "title": "World Development Indicators · Korea, Dem. People's Rep.",
+      "published": "2026-11-11",
+      "source_url": "https://github.com/oopspark/global_view/blob/main/library/files/35/350355c3ab650dfa1eb4794d558d21e5a79c07f870119d69c946b9519a1be4a5.json",
+      "mode": "economy",
+      "pages": null,
+      "language": "en"
+    },
+    {
+      "publisher": "World Factbook",
+      "title": "World Factbook · North Korea",
+      "published": null,
+      "source_url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/east-n-southeast-asia/kn.json",
+      "mode": "both",
+      "pages": null,
+      "language": "en"
+    }
+  ],
+  "DEU": [
+    {
+      "publisher": "KIEP",
+      "title": "인도-독일 정상회담 성과와 시사점",
+      "published": "2026-01-27",
+      "source_url": "https://www.kiep.go.kr/galleryDownload.es?bid=0004&list_no=12208&seq=1",
+      "mode": "both",
+      "pages": 21,
+      "language": "ko"
+    },
+    {
+      "publisher": "KOTRA",
+      "title": "2026 독일 진출전략",
+      "published": "2025-12-22",
+      "source_url": "https://dream.kotra.or.kr/kotranews/cms/news/actionKotraBoardDetail.do?CONTENTS_NO=1&MENU_ID=250&SITE_NO=3&bbsSn=252&pNttSn=237859",
+      "mode": "economy",
+      "pages": 119,
+      "language": "ko"
+    },
+    {
+      "publisher": "World Bank",
+      "title": "World Development Indicators · Germany",
+      "published": "2026-11-11",
+      "source_url": "https://github.com/oopspark/global_view/blob/main/library/files/28/2817c6988e5113ef0dc1654e764cb91499fe44c872565784ef24eafc0b01f6a1.json",
+      "mode": "economy",
+      "pages": null,
+      "language": "en"
+    },
+    {
+      "publisher": "World Factbook",
+      "title": "World Factbook · Germany",
+      "published": null,
+      "source_url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/europe/gm.json",
+      "mode": "both",
+      "pages": null,
+      "language": "en"
+    }
+  ],
+  "VEN": [
+    {
+      "publisher": "KIEP",
+      "title": "베네수엘라 사태: 미국 개입과 라틴아메리카의 대외경제에 대한 시사점",
+      "published": "2026-01-21",
+      "source_url": "https://www.kiep.go.kr/galleryDownload.es?bid=0004&list_no=12202&seq=1",
+      "mode": "both",
+      "pages": 10,
+      "language": "ko"
+    },
+    {
+      "publisher": "World Bank",
+      "title": "World Development Indicators · Venezuela, RB",
+      "published": "2026-11-11",
+      "source_url": "https://github.com/oopspark/global_view/blob/main/library/files/c9/c953d79f8b939fe3a4611808bc6845c04055b784dc5ea35b90bb1e036846ab6c.json",
+      "mode": "economy",
+      "pages": null,
+      "language": "en"
+    },
+    {
+      "publisher": "World Factbook",
+      "title": "World Factbook · Venezuela",
+      "published": null,
+      "source_url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/south-america/ve.json",
+      "mode": "both",
+      "pages": null,
+      "language": "en"
+    }
+  ],
+  "IDN": [
+    {
+      "publisher": "KOTRA",
+      "title": "2026 인도네시아 진출전략",
+      "published": "2025-12-22",
+      "source_url": "https://dream.kotra.or.kr/kotranews/cms/news/actionKotraBoardDetail.do?CONTENTS_NO=1&MENU_ID=250&SITE_NO=3&bbsSn=252&pNttSn=237815",
+      "mode": "economy",
+      "pages": 84,
+      "language": "ko"
+    },
+    {
+      "publisher": "World Bank",
+      "title": "World Development Indicators · Indonesia",
+      "published": "2026-11-11",
+      "source_url": "https://github.com/oopspark/global_view/blob/main/library/files/85/85601ce3e165b70339b3a9d0161896140c653959f3926bf88e5cd76e69de1873.json",
+      "mode": "economy",
+      "pages": null,
+      "language": "en"
+    },
+    {
+      "publisher": "World Factbook",
+      "title": "World Factbook · Indonesia",
+      "published": null,
+      "source_url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/east-n-southeast-asia/id.json",
+      "mode": "both",
+      "pages": null,
+      "language": "en"
+    }
+  ],
+  "THA": [
+    {
+      "publisher": "KOTRA",
+      "title": "2026 태국 진출전략",
+      "published": "2025-12-22",
+      "source_url": "https://dream.kotra.or.kr/kotranews/cms/news/actionKotraBoardDetail.do?CONTENTS_NO=1&MENU_ID=250&SITE_NO=3&bbsSn=252&pNttSn=237795",
+      "mode": "economy",
+      "pages": 69,
+      "language": "ko"
+    },
+    {
+      "publisher": "World Bank",
+      "title": "World Development Indicators · Thailand",
+      "published": "2026-11-11",
+      "source_url": "https://github.com/oopspark/global_view/blob/main/library/files/6b/6b35ea53bb582b5b05bf7a097138f766392f3aa692a33ea5ee1cb313b60b1bf5.json",
+      "mode": "economy",
+      "pages": null,
+      "language": "en"
+    },
+    {
+      "publisher": "World Factbook",
+      "title": "World Factbook · Thailand",
+      "published": null,
+      "source_url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/east-n-southeast-asia/th.json",
+      "mode": "both",
+      "pages": null,
+      "language": "en"
+    }
+  ],
+  "NPL": [
+    {
+      "publisher": "KIEP",
+      "title": "2025 반정부 시위 이후 네팔의 향방과 시사점",
+      "published": "2025-10-20",
+      "source_url": "https://www.kiep.go.kr/galleryDownload.es?bid=0004&list_no=12052&seq=1",
+      "mode": "politics",
+      "pages": 14,
+      "language": "ko"
+    },
+    {
+      "publisher": "World Bank",
+      "title": "World Development Indicators · Nepal",
+      "published": "2026-11-11",
+      "source_url": "https://github.com/oopspark/global_view/blob/main/library/files/56/563b67f11910ebd7fff9456d3ee488a6e1f70673aebb1b86704ccd861444b8f0.json",
+      "mode": "economy",
+      "pages": null,
+      "language": "en"
+    },
+    {
+      "publisher": "World Factbook",
+      "title": "World Factbook · Nepal",
+      "published": null,
+      "source_url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/south-asia/np.json",
+      "mode": "both",
+      "pages": null,
+      "language": "en"
+    }
+  ],
+  "ISR": [
+    {
+      "publisher": "KIEP",
+      "title": "이스라엘-이란 분쟁 이후 대이스라엘 협력 시사점",
+      "published": "2025-08-04",
+      "source_url": "https://www.kiep.go.kr/galleryDownload.es?bid=0004&list_no=11956&seq=1",
+      "mode": "both",
+      "pages": 11,
+      "language": "ko"
+    },
+    {
+      "publisher": "World Bank",
+      "title": "World Development Indicators · Israel",
+      "published": "2026-11-11",
+      "source_url": "https://github.com/oopspark/global_view/blob/main/library/files/4c/4c0ad7f80bae2f843ee9032b4d4ee557286f007569b5519aaafe01bb8954651c.json",
+      "mode": "economy",
+      "pages": null,
+      "language": "en"
+    },
+    {
+      "publisher": "World Factbook",
+      "title": "World Factbook · Israel",
+      "published": null,
+      "source_url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/middle-east/is.json",
+      "mode": "both",
+      "pages": null,
+      "language": "en"
+    }
+  ],
+  "GBR": [
+    {
+      "publisher": "KIEP",
+      "title": "미·영 무역합의의 주요 내용과 시사점",
+      "published": "2025-06-11",
+      "source_url": "https://www.kiep.go.kr/galleryDownload.es?bid=0004&list_no=11878&seq=1",
+      "mode": "economy",
+      "pages": 10,
+      "language": "ko"
+    },
+    {
+      "publisher": "World Bank",
+      "title": "World Development Indicators · United Kingdom",
+      "published": "2026-11-11",
+      "source_url": "https://github.com/oopspark/global_view/blob/main/library/files/f3/f3305b54c3e72ef3281ea3836b32fab420b8064d764e92dc7e26f651ce8704b3.json",
+      "mode": "economy",
+      "pages": null,
+      "language": "en"
+    },
+    {
+      "publisher": "World Factbook",
+      "title": "World Factbook · United Kingdom",
+      "published": null,
+      "source_url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/europe/uk.json",
+      "mode": "both",
+      "pages": null,
+      "language": "en"
+    }
+  ],
+  "AFG": [
+    {
+      "publisher": "World Bank",
+      "title": "World Development Indicators · Afghanistan",
+      "published": "2026-11-11",
+      "source_url": "https://github.com/oopspark/global_view/blob/main/library/files/03/03d3f5da0c85d42b22cc4562da9de6c60e627294dccd416e63a6e2c0fc7d2125.json",
+      "mode": "economy",
+      "pages": null,
+      "language": "en"
+    },
+    {
+      "publisher": "World Factbook",
+      "title": "World Factbook · Afghanistan",
+      "published": null,
+      "source_url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/south-asia/af.json",
+      "mode": "both",
+      "pages": null,
+      "language": "en"
+    }
+  ],
+  "ALB": [
+    {
+      "publisher": "World Bank",
+      "title": "World Development Indicators · Albania",
+      "published": "2026-11-11",
+      "source_url": "https://github.com/oopspark/global_view/blob/main/library/files/0c/0c9f0cdddef2af277d5c81e526cb821cef0a5476baff6282b85517f7832755fd.json",
+      "mode": "economy",
+      "pages": null,
+      "language": "en"
+    },
+    {
+      "publisher": "World Factbook",
+      "title": "World Factbook · Albania",
+      "published": null,
+      "source_url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/europe/al.json",
+      "mode": "both",
+      "pages": null,
+      "language": "en"
+    }
+  ],
+  "DZA": [
+    {
+      "publisher": "World Bank",
+      "title": "World Development Indicators · Algeria",
+      "published": "2026-11-11",
+      "source_url": "https://github.com/oopspark/global_view/blob/main/library/files/9c/9cfc0237e9bc9b32371cde13dbf2f67f15d6a9031ff6bbbb173bf6b9b81c5cc6.json",
+      "mode": "economy",
+      "pages": null,
+      "language": "en"
+    },
+    {
+      "publisher": "World Factbook",
+      "title": "World Factbook · Algeria",
+      "published": null,
+      "source_url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/africa/ag.json",
+      "mode": "both",
+      "pages": null,
+      "language": "en"
+    }
+  ],
+  "ARM": [
+    {
+      "publisher": "World Bank",
+      "title": "World Development Indicators · Armenia",
+      "published": "2026-11-11",
+      "source_url": "https://github.com/oopspark/global_view/blob/main/library/files/1c/1cb67d3845efa5c6eecbbaa0af26dbc42f4d10f3e40304a11ada57e71a5fd8be.json",
+      "mode": "economy",
+      "pages": null,
+      "language": "en"
+    },
+    {
+      "publisher": "World Factbook",
+      "title": "World Factbook · Armenia",
+      "published": null,
+      "source_url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/central-asia/am.json",
+      "mode": "both",
+      "pages": null,
+      "language": "en"
+    }
+  ],
+  "AUT": [
+    {
+      "publisher": "World Bank",
+      "title": "World Development Indicators · Austria",
+      "published": "2026-11-11",
+      "source_url": "https://github.com/oopspark/global_view/blob/main/library/files/e4/e46ee96543a8fd58079db682f8cd1784a05348ed96d762e037d0ca9dc7392ad6.json",
+      "mode": "economy",
+      "pages": null,
+      "language": "en"
+    },
+    {
+      "publisher": "World Factbook",
+      "title": "World Factbook · Austria",
+      "published": null,
+      "source_url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/europe/au.json",
+      "mode": "both",
+      "pages": null,
+      "language": "en"
+    }
+  ],
+  "AZE": [
+    {
+      "publisher": "World Bank",
+      "title": "World Development Indicators · Azerbaijan",
+      "published": "2026-11-11",
+      "source_url": "https://github.com/oopspark/global_view/blob/main/library/files/72/72b2aff9f14321865298c2da5dbc4d3235c18f09340532b137383ac6a3f44291.json",
+      "mode": "economy",
+      "pages": null,
+      "language": "en"
+    },
+    {
+      "publisher": "World Factbook",
+      "title": "World Factbook · Azerbaijan",
+      "published": null,
+      "source_url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/central-asia/aj.json",
+      "mode": "both",
+      "pages": null,
+      "language": "en"
+    }
+  ],
+  "BHS": [
+    {
+      "publisher": "World Bank",
+      "title": "World Development Indicators · Bahamas, The",
+      "published": "2026-11-11",
+      "source_url": "https://github.com/oopspark/global_view/blob/main/library/files/1a/1afe85cc8aec8f2058baab27985c812e4effa8cc2bc601442ee59c951a2d2b2c.json",
+      "mode": "economy",
+      "pages": null,
+      "language": "en"
+    },
+    {
+      "publisher": "World Factbook",
+      "title": "World Factbook · Bahamas",
+      "published": null,
+      "source_url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/central-america-n-caribbean/bf.json",
+      "mode": "both",
+      "pages": null,
+      "language": "en"
+    }
+  ],
+  "BLR": [
+    {
+      "publisher": "World Bank",
+      "title": "World Development Indicators · Belarus",
+      "published": "2026-11-11",
+      "source_url": "https://github.com/oopspark/global_view/blob/main/library/files/64/64f10385b1cd2640df503518121a4b5937e0e9e0784960b35c109d134626b41e.json",
+      "mode": "economy",
+      "pages": null,
+      "language": "en"
+    },
+    {
+      "publisher": "World Factbook",
+      "title": "World Factbook · Belarus",
+      "published": null,
+      "source_url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/europe/bo.json",
+      "mode": "both",
+      "pages": null,
+      "language": "en"
+    }
+  ],
+  "BEL": [
+    {
+      "publisher": "World Bank",
+      "title": "World Development Indicators · Belgium",
+      "published": "2026-11-11",
+      "source_url": "https://github.com/oopspark/global_view/blob/main/library/files/08/08f1419b71f95f01536718c2d2c5f0ec4a3722350bdad3455b325bfec5d60cb9.json",
+      "mode": "economy",
+      "pages": null,
+      "language": "en"
+    },
+    {
+      "publisher": "World Factbook",
+      "title": "World Factbook · Belgium",
+      "published": null,
+      "source_url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/europe/be.json",
+      "mode": "both",
+      "pages": null,
+      "language": "en"
+    }
+  ],
+  "BLZ": [
+    {
+      "publisher": "World Bank",
+      "title": "World Development Indicators · Belize",
+      "published": "2026-11-11",
+      "source_url": "https://github.com/oopspark/global_view/blob/main/library/files/11/1116b672d50f440f91b131043281049d2155e06eb3db0428fdedd054bfd5d186.json",
+      "mode": "economy",
+      "pages": null,
+      "language": "en"
+    },
+    {
+      "publisher": "World Factbook",
+      "title": "World Factbook · Belize",
+      "published": null,
+      "source_url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/central-america-n-caribbean/bh.json",
+      "mode": "both",
+      "pages": null,
+      "language": "en"
+    }
+  ],
+  "BEN": [
+    {
+      "publisher": "World Bank",
+      "title": "World Development Indicators · Benin",
+      "published": "2026-11-11",
+      "source_url": "https://github.com/oopspark/global_view/blob/main/library/files/07/07d7d4cfc71ef563e5b9f33c483e8c46bccaec799a1899bec8837092e167d37f.json",
+      "mode": "economy",
+      "pages": null,
+      "language": "en"
+    },
+    {
+      "publisher": "World Factbook",
+      "title": "World Factbook · Benin",
+      "published": null,
+      "source_url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/africa/bn.json",
+      "mode": "both",
+      "pages": null,
+      "language": "en"
+    }
+  ],
+  "BTN": [
+    {
+      "publisher": "World Bank",
+      "title": "World Development Indicators · Bhutan",
+      "published": "2026-11-11",
+      "source_url": "https://github.com/oopspark/global_view/blob/main/library/files/1b/1bc6bda6d87f2493170a4cef845db02a8b7c4ac51caca3e1e1db374e60416dd0.json",
+      "mode": "economy",
+      "pages": null,
+      "language": "en"
+    },
+    {
+      "publisher": "World Factbook",
+      "title": "World Factbook · Bhutan",
+      "published": null,
+      "source_url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/south-asia/bt.json",
+      "mode": "both",
+      "pages": null,
+      "language": "en"
+    }
+  ],
+  "BOL": [
+    {
+      "publisher": "World Bank",
+      "title": "World Development Indicators · Bolivia",
+      "published": "2026-11-11",
+      "source_url": "https://github.com/oopspark/global_view/blob/main/library/files/e9/e9319d81a77782bd761c016c8cdb4f34a05f68283d8b19321f45161527ee3cbf.json",
+      "mode": "economy",
+      "pages": null,
+      "language": "en"
+    },
+    {
+      "publisher": "World Factbook",
+      "title": "World Factbook · Bolivia",
+      "published": null,
+      "source_url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/south-america/bl.json",
+      "mode": "both",
+      "pages": null,
+      "language": "en"
+    }
+  ],
+  "BIH": [
+    {
+      "publisher": "World Bank",
+      "title": "World Development Indicators · Bosnia and Herzegovina",
+      "published": "2026-11-11",
+      "source_url": "https://github.com/oopspark/global_view/blob/main/library/files/5e/5e8555291c1361c7fdf4e62c218ec6c4c0991cbacc748d96c401eb8b5bc1047e.json",
+      "mode": "economy",
+      "pages": null,
+      "language": "en"
+    },
+    {
+      "publisher": "World Factbook",
+      "title": "World Factbook · Bosnia and Herz.",
+      "published": null,
+      "source_url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/europe/bk.json",
+      "mode": "both",
+      "pages": null,
+      "language": "en"
+    }
+  ],
+  "BWA": [
+    {
+      "publisher": "World Bank",
+      "title": "World Development Indicators · Botswana",
+      "published": "2026-11-11",
+      "source_url": "https://github.com/oopspark/global_view/blob/main/library/files/10/106e809c14ad87bc158922fd619be982f6a26cebd3d9655aae1d8023ce3522a3.json",
+      "mode": "economy",
+      "pages": null,
+      "language": "en"
+    },
+    {
+      "publisher": "World Factbook",
+      "title": "World Factbook · Botswana",
+      "published": null,
+      "source_url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/africa/bc.json",
+      "mode": "both",
+      "pages": null,
+      "language": "en"
+    }
+  ],
+  "BRN": [
+    {
+      "publisher": "World Bank",
+      "title": "World Development Indicators · Brunei Darussalam",
+      "published": "2026-11-11",
+      "source_url": "https://github.com/oopspark/global_view/blob/main/library/files/e5/e5a241f7819e2cdb2b56299eb86f917ffe24d9dd94edc1336403b33261943cd0.json",
+      "mode": "economy",
+      "pages": null,
+      "language": "en"
+    },
+    {
+      "publisher": "World Factbook",
+      "title": "World Factbook · Brunei",
+      "published": null,
+      "source_url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/east-n-southeast-asia/bx.json",
+      "mode": "both",
+      "pages": null,
+      "language": "en"
+    }
+  ],
+  "BGR": [
+    {
+      "publisher": "World Bank",
+      "title": "World Development Indicators · Bulgaria",
+      "published": "2026-11-11",
+      "source_url": "https://github.com/oopspark/global_view/blob/main/library/files/c4/c4262cc4a8bc5e13c52fc4ab206da8c074d04bf600df10cd80d0bf0dd44ea193.json",
+      "mode": "economy",
+      "pages": null,
+      "language": "en"
+    },
+    {
+      "publisher": "World Factbook",
+      "title": "World Factbook · Bulgaria",
+      "published": null,
+      "source_url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/europe/bu.json",
+      "mode": "both",
+      "pages": null,
+      "language": "en"
+    }
+  ],
+  "BFA": [
+    {
+      "publisher": "World Bank",
+      "title": "World Development Indicators · Burkina Faso",
+      "published": "2026-11-11",
+      "source_url": "https://github.com/oopspark/global_view/blob/main/library/files/84/840430240d2078684f2f355ee450a7e5b4c08d01366ed19e597434e29d384b78.json",
+      "mode": "economy",
+      "pages": null,
+      "language": "en"
+    },
+    {
+      "publisher": "World Factbook",
+      "title": "World Factbook · Burkina Faso",
+      "published": null,
+      "source_url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/africa/uv.json",
+      "mode": "both",
+      "pages": null,
+      "language": "en"
+    }
+  ],
+  "BDI": [
+    {
+      "publisher": "World Bank",
+      "title": "World Development Indicators · Burundi",
+      "published": "2026-11-11",
+      "source_url": "https://github.com/oopspark/global_view/blob/main/library/files/70/705e181c93ef198a38042cc21e171dad7c9b815bcb0dc9952de26f767ede67d7.json",
+      "mode": "economy",
+      "pages": null,
+      "language": "en"
+    },
+    {
+      "publisher": "World Factbook",
+      "title": "World Factbook · Burundi",
+      "published": null,
+      "source_url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/africa/by.json",
+      "mode": "both",
+      "pages": null,
+      "language": "en"
+    }
+  ],
+  "KHM": [
+    {
+      "publisher": "World Bank",
+      "title": "World Development Indicators · Cambodia",
+      "published": "2026-11-11",
+      "source_url": "https://github.com/oopspark/global_view/blob/main/library/files/17/1710804d8c81c11dfeb5774d9f67659bb7c1b87fc75f980a19992a7ee8c7beda.json",
+      "mode": "economy",
+      "pages": null,
+      "language": "en"
+    },
+    {
+      "publisher": "World Factbook",
+      "title": "World Factbook · Cambodia",
+      "published": null,
+      "source_url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/east-n-southeast-asia/cb.json",
+      "mode": "both",
+      "pages": null,
+      "language": "en"
+    }
+  ],
+  "CMR": [
+    {
+      "publisher": "World Bank",
+      "title": "World Development Indicators · Cameroon",
+      "published": "2026-11-11",
+      "source_url": "https://github.com/oopspark/global_view/blob/main/library/files/3c/3c47ebe90cbb5fb49f8831a863b08c4bbe217fa28d94801df2d848c6975e1d82.json",
+      "mode": "economy",
+      "pages": null,
+      "language": "en"
+    },
+    {
+      "publisher": "World Factbook",
+      "title": "World Factbook · Cameroon",
+      "published": null,
+      "source_url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/africa/cm.json",
+      "mode": "both",
+      "pages": null,
+      "language": "en"
+    }
+  ],
+  "CAF": [
+    {
+      "publisher": "World Bank",
+      "title": "World Development Indicators · Central African Republic",
+      "published": "2026-11-11",
+      "source_url": "https://github.com/oopspark/global_view/blob/main/library/files/53/5358e7b7a87ba72e363dc8d7efd624f5b345755f6111e09c1a947b2f6fe672ba.json",
+      "mode": "economy",
+      "pages": null,
+      "language": "en"
+    },
+    {
+      "publisher": "World Factbook",
+      "title": "World Factbook · Central African Rep.",
+      "published": null,
+      "source_url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/africa/ct.json",
+      "mode": "both",
+      "pages": null,
+      "language": "en"
+    }
+  ],
+  "TCD": [
+    {
+      "publisher": "World Bank",
+      "title": "World Development Indicators · Chad",
+      "published": "2026-11-11",
+      "source_url": "https://github.com/oopspark/global_view/blob/main/library/files/b5/b5a4c284f45416446734a2316ca3fe02f78dde235996a008ae9ec1f0b2a01ed6.json",
+      "mode": "economy",
+      "pages": null,
+      "language": "en"
+    },
+    {
+      "publisher": "World Factbook",
+      "title": "World Factbook · Chad",
+      "published": null,
+      "source_url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/africa/cd.json",
+      "mode": "both",
+      "pages": null,
+      "language": "en"
+    }
+  ],
+  "COL": [
+    {
+      "publisher": "World Bank",
+      "title": "World Development Indicators · Colombia",
+      "published": "2026-11-11",
+      "source_url": "https://github.com/oopspark/global_view/blob/main/library/files/91/910f3dca7e4b07be02829dce6bcf2d6f8193063c4429ee5a8ea45295b09b956f.json",
+      "mode": "economy",
+      "pages": null,
+      "language": "en"
+    },
+    {
+      "publisher": "World Factbook",
+      "title": "World Factbook · Colombia",
+      "published": null,
+      "source_url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/south-america/co.json",
+      "mode": "both",
+      "pages": null,
+      "language": "en"
+    }
+  ],
+  "COG": [
+    {
+      "publisher": "World Bank",
+      "title": "World Development Indicators · Congo, Rep.",
+      "published": "2026-11-11",
+      "source_url": "https://github.com/oopspark/global_view/blob/main/library/files/25/25020066557d2c39be1cbacacdcea0e42b34f4b61edbe388a13123f1c784869d.json",
+      "mode": "economy",
+      "pages": null,
+      "language": "en"
+    },
+    {
+      "publisher": "World Factbook",
+      "title": "World Factbook · Congo",
+      "published": null,
+      "source_url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/africa/cf.json",
+      "mode": "both",
+      "pages": null,
+      "language": "en"
+    }
+  ],
+  "CRI": [
+    {
+      "publisher": "World Bank",
+      "title": "World Development Indicators · Costa Rica",
+      "published": "2026-11-11",
+      "source_url": "https://github.com/oopspark/global_view/blob/main/library/files/d6/d645f2d60a8e47736e8e7867122ea0579237dc9d185171b35490415bcb97851f.json",
+      "mode": "economy",
+      "pages": null,
+      "language": "en"
+    },
+    {
+      "publisher": "World Factbook",
+      "title": "World Factbook · Costa Rica",
+      "published": null,
+      "source_url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/central-america-n-caribbean/cs.json",
+      "mode": "both",
+      "pages": null,
+      "language": "en"
+    }
+  ],
+  "CIV": [
+    {
+      "publisher": "World Bank",
+      "title": "World Development Indicators · Cote d'Ivoire",
+      "published": "2026-11-11",
+      "source_url": "https://github.com/oopspark/global_view/blob/main/library/files/5f/5f692d87aac494624e32e46dfe7d13d2d06fce5a7532186a4d39d1151e0a26b1.json",
+      "mode": "economy",
+      "pages": null,
+      "language": "en"
+    },
+    {
+      "publisher": "World Factbook",
+      "title": "World Factbook · Côte d'Ivoire",
+      "published": null,
+      "source_url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/africa/iv.json",
+      "mode": "both",
+      "pages": null,
+      "language": "en"
+    }
+  ],
+  "HRV": [
+    {
+      "publisher": "World Bank",
+      "title": "World Development Indicators · Croatia",
+      "published": "2026-11-11",
+      "source_url": "https://github.com/oopspark/global_view/blob/main/library/files/12/129eebd6ef276c197d4d094f9a7ad851b49d9514b5c0fb956d032474681fa478.json",
+      "mode": "economy",
+      "pages": null,
+      "language": "en"
+    },
+    {
+      "publisher": "World Factbook",
+      "title": "World Factbook · Croatia",
+      "published": null,
+      "source_url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/europe/hr.json",
+      "mode": "both",
+      "pages": null,
+      "language": "en"
+    }
+  ],
+  "CYP": [
+    {
+      "publisher": "World Bank",
+      "title": "World Development Indicators · Cyprus",
+      "published": "2026-11-11",
+      "source_url": "https://github.com/oopspark/global_view/blob/main/library/files/a2/a2e8006d3671fb107c1b7828a4f1ad2bae19dc59ebd6fd4699cc3e41fb1351fc.json",
+      "mode": "economy",
+      "pages": null,
+      "language": "en"
+    },
+    {
+      "publisher": "World Factbook",
+      "title": "World Factbook · Cyprus",
+      "published": null,
+      "source_url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/europe/cy.json",
+      "mode": "both",
+      "pages": null,
+      "language": "en"
+    }
+  ],
+  "CZE": [
+    {
+      "publisher": "World Bank",
+      "title": "World Development Indicators · Czechia",
+      "published": "2026-11-11",
+      "source_url": "https://github.com/oopspark/global_view/blob/main/library/files/7f/7f18eb8514e81f037fa9bf6bcacdcd9aa63365833a64dacab000fef290f98b1e.json",
+      "mode": "economy",
+      "pages": null,
+      "language": "en"
+    },
+    {
+      "publisher": "World Factbook",
+      "title": "World Factbook · Czechia",
+      "published": null,
+      "source_url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/europe/ez.json",
+      "mode": "both",
+      "pages": null,
+      "language": "en"
+    }
+  ],
+  "DNK": [
+    {
+      "publisher": "World Bank",
+      "title": "World Development Indicators · Denmark",
+      "published": "2026-11-11",
+      "source_url": "https://github.com/oopspark/global_view/blob/main/library/files/a9/a981831a141a26d6e54663320100b50f930a30ca7376dbcd6b046221072a2fa6.json",
+      "mode": "economy",
+      "pages": null,
+      "language": "en"
+    },
+    {
+      "publisher": "World Factbook",
+      "title": "World Factbook · Denmark",
+      "published": null,
+      "source_url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/europe/da.json",
+      "mode": "both",
+      "pages": null,
+      "language": "en"
+    }
+  ],
+  "DJI": [
+    {
+      "publisher": "World Bank",
+      "title": "World Development Indicators · Djibouti",
+      "published": "2026-11-11",
+      "source_url": "https://github.com/oopspark/global_view/blob/main/library/files/bd/bda98158fabf20d8831221fdafce88485a2f37c43dcfd45fd6d7f41461a84772.json",
+      "mode": "economy",
+      "pages": null,
+      "language": "en"
+    },
+    {
+      "publisher": "World Factbook",
+      "title": "World Factbook · Djibouti",
+      "published": null,
+      "source_url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/africa/dj.json",
+      "mode": "both",
+      "pages": null,
+      "language": "en"
+    }
+  ],
+  "DOM": [
+    {
+      "publisher": "World Bank",
+      "title": "World Development Indicators · Dominican Republic",
+      "published": "2026-11-11",
+      "source_url": "https://github.com/oopspark/global_view/blob/main/library/files/64/64700cce00e4181bc4a63e30c7d9e3be8afec31f2829ebe40d5914ca62bcf1d5.json",
+      "mode": "economy",
+      "pages": null,
+      "language": "en"
+    },
+    {
+      "publisher": "World Factbook",
+      "title": "World Factbook · Dominican Rep.",
+      "published": null,
+      "source_url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/central-america-n-caribbean/dr.json",
+      "mode": "both",
+      "pages": null,
+      "language": "en"
+    }
+  ],
+  "ECU": [
+    {
+      "publisher": "World Bank",
+      "title": "World Development Indicators · Ecuador",
+      "published": "2026-11-11",
+      "source_url": "https://github.com/oopspark/global_view/blob/main/library/files/b2/b2100350be35cfd6d6201c285cc9859252d1688e4c8b5e7f84f5219090c421e8.json",
+      "mode": "economy",
+      "pages": null,
+      "language": "en"
+    },
+    {
+      "publisher": "World Factbook",
+      "title": "World Factbook · Ecuador",
+      "published": null,
+      "source_url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/south-america/ec.json",
+      "mode": "both",
+      "pages": null,
+      "language": "en"
+    }
+  ],
+  "EGY": [
+    {
+      "publisher": "World Bank",
+      "title": "World Development Indicators · Egypt, Arab Rep.",
+      "published": "2026-11-11",
+      "source_url": "https://github.com/oopspark/global_view/blob/main/library/files/b7/b7120dab498606f6872d19f7bda276a074f0afbad27a448dbad5e6fca2acd47b.json",
+      "mode": "economy",
+      "pages": null,
+      "language": "en"
+    },
+    {
+      "publisher": "World Factbook",
+      "title": "World Factbook · Egypt",
+      "published": null,
+      "source_url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/africa/eg.json",
+      "mode": "both",
+      "pages": null,
+      "language": "en"
+    }
+  ],
+  "SLV": [
+    {
+      "publisher": "World Bank",
+      "title": "World Development Indicators · El Salvador",
+      "published": "2026-11-11",
+      "source_url": "https://github.com/oopspark/global_view/blob/main/library/files/02/024d95726ff71d6408af89d90e7aa9916eaabe9cb049bdc748255258251c9314.json",
+      "mode": "economy",
+      "pages": null,
+      "language": "en"
+    },
+    {
+      "publisher": "World Factbook",
+      "title": "World Factbook · El Salvador",
+      "published": null,
+      "source_url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/central-america-n-caribbean/es.json",
+      "mode": "both",
+      "pages": null,
+      "language": "en"
+    }
+  ],
+  "GNQ": [
+    {
+      "publisher": "World Bank",
+      "title": "World Development Indicators · Equatorial Guinea",
+      "published": "2026-11-11",
+      "source_url": "https://github.com/oopspark/global_view/blob/main/library/files/f2/f2eaf6cf81b6063be662950a22face6cced550e60629c1b4afb54aef641675bb.json",
+      "mode": "economy",
+      "pages": null,
+      "language": "en"
+    },
+    {
+      "publisher": "World Factbook",
+      "title": "World Factbook · Eq. Guinea",
+      "published": null,
+      "source_url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/africa/ek.json",
+      "mode": "both",
+      "pages": null,
+      "language": "en"
+    }
+  ],
+  "ERI": [
+    {
+      "publisher": "World Bank",
+      "title": "World Development Indicators · Eritrea",
+      "published": "2026-11-11",
+      "source_url": "https://github.com/oopspark/global_view/blob/main/library/files/b8/b88b46c9f257f6e9c34dc9da3f59b9d2d17c03cb033cc098f64d8efc399047bd.json",
+      "mode": "economy",
+      "pages": null,
+      "language": "en"
+    },
+    {
+      "publisher": "World Factbook",
+      "title": "World Factbook · Eritrea",
+      "published": null,
+      "source_url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/africa/er.json",
+      "mode": "both",
+      "pages": null,
+      "language": "en"
+    }
+  ],
+  "EST": [
+    {
+      "publisher": "World Bank",
+      "title": "World Development Indicators · Estonia",
+      "published": "2026-11-11",
+      "source_url": "https://github.com/oopspark/global_view/blob/main/library/files/dc/dce17cd33d3453bbf17922488736a0558befcbdf3e787eee9573775b318f14b2.json",
+      "mode": "economy",
+      "pages": null,
+      "language": "en"
+    },
+    {
+      "publisher": "World Factbook",
+      "title": "World Factbook · Estonia",
+      "published": null,
+      "source_url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/europe/en.json",
+      "mode": "both",
+      "pages": null,
+      "language": "en"
+    }
+  ],
+  "SWZ": [
+    {
+      "publisher": "World Bank",
+      "title": "World Development Indicators · Eswatini",
+      "published": "2026-11-11",
+      "source_url": "https://github.com/oopspark/global_view/blob/main/library/files/d8/d8237821e01d5cd62c42491e67427813b5966689e16e62dd0ccb8baf7bde9aa5.json",
+      "mode": "economy",
+      "pages": null,
+      "language": "en"
+    },
+    {
+      "publisher": "World Factbook",
+      "title": "World Factbook · eSwatini",
+      "published": null,
+      "source_url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/africa/wz.json",
+      "mode": "both",
+      "pages": null,
+      "language": "en"
+    }
+  ],
+  "ETH": [
+    {
+      "publisher": "World Bank",
+      "title": "World Development Indicators · Ethiopia",
+      "published": "2026-11-11",
+      "source_url": "https://github.com/oopspark/global_view/blob/main/library/files/6f/6f8bdfe187406305216308dfd4bfedc11be6f19560ae23690de354260b6a82ab.json",
+      "mode": "economy",
+      "pages": null,
+      "language": "en"
+    },
+    {
+      "publisher": "World Factbook",
+      "title": "World Factbook · Ethiopia",
+      "published": null,
+      "source_url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/africa/et.json",
+      "mode": "both",
+      "pages": null,
+      "language": "en"
+    }
+  ],
+  "FJI": [
+    {
+      "publisher": "World Bank",
+      "title": "World Development Indicators · Fiji",
+      "published": "2026-11-11",
+      "source_url": "https://github.com/oopspark/global_view/blob/main/library/files/37/3785e2a2db44f718b35bef8008e0dbbbe36128a2627bf2721c28a69c1ba9d8dd.json",
+      "mode": "economy",
+      "pages": null,
+      "language": "en"
+    },
+    {
+      "publisher": "World Factbook",
+      "title": "World Factbook · Fiji",
+      "published": null,
+      "source_url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/australia-oceania/fj.json",
+      "mode": "both",
+      "pages": null,
+      "language": "en"
+    }
+  ],
+  "FIN": [
+    {
+      "publisher": "World Bank",
+      "title": "World Development Indicators · Finland",
+      "published": "2026-11-11",
+      "source_url": "https://github.com/oopspark/global_view/blob/main/library/files/62/62cf281df9b321a9bebd6b0e824641a1a7b51acd40858eed55804c314c56a707.json",
+      "mode": "economy",
+      "pages": null,
+      "language": "en"
+    },
+    {
+      "publisher": "World Factbook",
+      "title": "World Factbook · Finland",
+      "published": null,
+      "source_url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/europe/fi.json",
+      "mode": "both",
+      "pages": null,
+      "language": "en"
+    }
+  ],
+  "GAB": [
+    {
+      "publisher": "World Bank",
+      "title": "World Development Indicators · Gabon",
+      "published": "2026-11-11",
+      "source_url": "https://github.com/oopspark/global_view/blob/main/library/files/91/914f8cbbcd4ed956679eb1e282076e54ead504c488d170ca7979338cc13b8532.json",
+      "mode": "economy",
+      "pages": null,
+      "language": "en"
+    },
+    {
+      "publisher": "World Factbook",
+      "title": "World Factbook · Gabon",
+      "published": null,
+      "source_url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/africa/gb.json",
+      "mode": "both",
+      "pages": null,
+      "language": "en"
+    }
+  ],
+  "GMB": [
+    {
+      "publisher": "World Bank",
+      "title": "World Development Indicators · Gambia, The",
+      "published": "2026-11-11",
+      "source_url": "https://github.com/oopspark/global_view/blob/main/library/files/56/56edd8e81f3abdd2bf30b2a5131d302a7a9ce630faa9e86a9f4c31658551448b.json",
+      "mode": "economy",
+      "pages": null,
+      "language": "en"
+    },
+    {
+      "publisher": "World Factbook",
+      "title": "World Factbook · Gambia",
+      "published": null,
+      "source_url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/africa/ga.json",
+      "mode": "both",
+      "pages": null,
+      "language": "en"
+    }
+  ],
+  "GEO": [
+    {
+      "publisher": "World Bank",
+      "title": "World Development Indicators · Georgia",
+      "published": "2026-11-11",
+      "source_url": "https://github.com/oopspark/global_view/blob/main/library/files/22/2271911e595539816cc0adb76fb9722a7568bfb83efd64145a753a4ce26f0c93.json",
+      "mode": "economy",
+      "pages": null,
+      "language": "en"
+    },
+    {
+      "publisher": "World Factbook",
+      "title": "World Factbook · Georgia",
+      "published": null,
+      "source_url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/central-asia/gg.json",
+      "mode": "both",
+      "pages": null,
+      "language": "en"
+    }
+  ],
+  "GHA": [
+    {
+      "publisher": "World Bank",
+      "title": "World Development Indicators · Ghana",
+      "published": "2026-11-11",
+      "source_url": "https://github.com/oopspark/global_view/blob/main/library/files/af/af4f54244bfbfa75a3dc1d5fdbe85d76c5a2b27949c6a5a4eb9d3f5340505c92.json",
+      "mode": "economy",
+      "pages": null,
+      "language": "en"
+    },
+    {
+      "publisher": "World Factbook",
+      "title": "World Factbook · Ghana",
+      "published": null,
+      "source_url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/africa/gh.json",
+      "mode": "both",
+      "pages": null,
+      "language": "en"
+    }
+  ],
+  "GRC": [
+    {
+      "publisher": "World Bank",
+      "title": "World Development Indicators · Greece",
+      "published": "2026-11-11",
+      "source_url": "https://github.com/oopspark/global_view/blob/main/library/files/8a/8a99edd4804f41556e658e4af164c6e8cbba200bbb9fc3271a084c5ea5b8bd1a.json",
+      "mode": "economy",
+      "pages": null,
+      "language": "en"
+    },
+    {
+      "publisher": "World Factbook",
+      "title": "World Factbook · Greece",
+      "published": null,
+      "source_url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/europe/gr.json",
+      "mode": "both",
+      "pages": null,
+      "language": "en"
+    }
+  ],
+  "GRL": [
+    {
+      "publisher": "World Bank",
+      "title": "World Development Indicators · Greenland",
+      "published": "2026-11-11",
+      "source_url": "https://github.com/oopspark/global_view/blob/main/library/files/63/630a4984797387656943889bc4c92a4b63eacadeed04a525d7a247a4522df56a.json",
+      "mode": "economy",
+      "pages": null,
+      "language": "en"
+    },
+    {
+      "publisher": "World Factbook",
+      "title": "World Factbook · Greenland",
+      "published": null,
+      "source_url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/north-america/gl.json",
+      "mode": "both",
+      "pages": null,
+      "language": "en"
+    }
+  ],
+  "GTM": [
+    {
+      "publisher": "World Bank",
+      "title": "World Development Indicators · Guatemala",
+      "published": "2026-11-11",
+      "source_url": "https://github.com/oopspark/global_view/blob/main/library/files/d6/d6947e99e4a7d7a9f2387e6706c69c89ee5d066d7626173f34ec0b4fa07502c2.json",
+      "mode": "economy",
+      "pages": null,
+      "language": "en"
+    },
+    {
+      "publisher": "World Factbook",
+      "title": "World Factbook · Guatemala",
+      "published": null,
+      "source_url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/central-america-n-caribbean/gt.json",
+      "mode": "both",
+      "pages": null,
+      "language": "en"
+    }
+  ],
+  "GIN": [
+    {
+      "publisher": "World Bank",
+      "title": "World Development Indicators · Guinea",
+      "published": "2026-11-11",
+      "source_url": "https://github.com/oopspark/global_view/blob/main/library/files/9d/9d3cd3edc49149fdd86255c28605c496a0a4057a41d761b0a808c09301d4dd98.json",
+      "mode": "economy",
+      "pages": null,
+      "language": "en"
+    },
+    {
+      "publisher": "World Factbook",
+      "title": "World Factbook · Guinea",
+      "published": null,
+      "source_url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/africa/gv.json",
+      "mode": "both",
+      "pages": null,
+      "language": "en"
+    }
+  ],
+  "GNB": [
+    {
+      "publisher": "World Bank",
+      "title": "World Development Indicators · Guinea-Bissau",
+      "published": "2026-11-11",
+      "source_url": "https://github.com/oopspark/global_view/blob/main/library/files/46/46bcb57e882f7e843118a3867dc416d9138d2a62dd1c9979836b31daa621fb6d.json",
+      "mode": "economy",
+      "pages": null,
+      "language": "en"
+    },
+    {
+      "publisher": "World Factbook",
+      "title": "World Factbook · Guinea-Bissau",
+      "published": null,
+      "source_url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/africa/pu.json",
+      "mode": "both",
+      "pages": null,
+      "language": "en"
+    }
+  ],
+  "HTI": [
+    {
+      "publisher": "World Bank",
+      "title": "World Development Indicators · Haiti",
+      "published": "2026-11-11",
+      "source_url": "https://github.com/oopspark/global_view/blob/main/library/files/67/67ce51241a6296757e58010d7be2fcd423d392ddf7c85e39a0ccf032e38ea71d.json",
+      "mode": "economy",
+      "pages": null,
+      "language": "en"
+    },
+    {
+      "publisher": "World Factbook",
+      "title": "World Factbook · Haiti",
+      "published": null,
+      "source_url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/central-america-n-caribbean/ha.json",
+      "mode": "both",
+      "pages": null,
+      "language": "en"
+    }
+  ],
+  "HND": [
+    {
+      "publisher": "World Bank",
+      "title": "World Development Indicators · Honduras",
+      "published": "2026-11-11",
+      "source_url": "https://github.com/oopspark/global_view/blob/main/library/files/a6/a67ebc0952d7c53bb2d3c3a14b0e5a0b141f33ebe81e6bfe1888032fffdeed44.json",
+      "mode": "economy",
+      "pages": null,
+      "language": "en"
+    },
+    {
+      "publisher": "World Factbook",
+      "title": "World Factbook · Honduras",
+      "published": null,
+      "source_url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/central-america-n-caribbean/ho.json",
+      "mode": "both",
+      "pages": null,
+      "language": "en"
+    }
+  ],
+  "ISL": [
+    {
+      "publisher": "World Bank",
+      "title": "World Development Indicators · Iceland",
+      "published": "2026-11-11",
+      "source_url": "https://github.com/oopspark/global_view/blob/main/library/files/ba/baa905a31d8b4d6d5f7b459b17e1a1c8c9abd34a36d7a9473c6a9493f68b4e79.json",
+      "mode": "economy",
+      "pages": null,
+      "language": "en"
+    },
+    {
+      "publisher": "World Factbook",
+      "title": "World Factbook · Iceland",
+      "published": null,
+      "source_url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/europe/ic.json",
+      "mode": "both",
+      "pages": null,
+      "language": "en"
+    }
+  ],
+  "IRQ": [
+    {
+      "publisher": "World Bank",
+      "title": "World Development Indicators · Iraq",
+      "published": "2026-11-11",
+      "source_url": "https://github.com/oopspark/global_view/blob/main/library/files/43/4327bfca5a36cb907e0cc77198c7b44eba8e53b5b71809232b6148399253ada9.json",
+      "mode": "economy",
+      "pages": null,
+      "language": "en"
+    },
+    {
+      "publisher": "World Factbook",
+      "title": "World Factbook · Iraq",
+      "published": null,
+      "source_url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/middle-east/iz.json",
+      "mode": "both",
+      "pages": null,
+      "language": "en"
+    }
+  ],
+  "IRL": [
+    {
+      "publisher": "World Bank",
+      "title": "World Development Indicators · Ireland",
+      "published": "2026-11-11",
+      "source_url": "https://github.com/oopspark/global_view/blob/main/library/files/8a/8a107a47874e629be2b9ac02a748c08600c06f8d64785034eecafed1c1e6a267.json",
+      "mode": "economy",
+      "pages": null,
+      "language": "en"
+    },
+    {
+      "publisher": "World Factbook",
+      "title": "World Factbook · Ireland",
+      "published": null,
+      "source_url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/europe/ei.json",
+      "mode": "both",
+      "pages": null,
+      "language": "en"
+    }
+  ],
+  "ITA": [
+    {
+      "publisher": "World Bank",
+      "title": "World Development Indicators · Italy",
+      "published": "2026-11-11",
+      "source_url": "https://github.com/oopspark/global_view/blob/main/library/files/71/718681574451d1ee757ad2e00246528cb7cca873b7a423a5598b6b1cb0e14b96.json",
+      "mode": "economy",
+      "pages": null,
+      "language": "en"
+    },
+    {
+      "publisher": "World Factbook",
+      "title": "World Factbook · Italy",
+      "published": null,
+      "source_url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/europe/it.json",
+      "mode": "both",
+      "pages": null,
+      "language": "en"
+    }
+  ],
+  "JAM": [
+    {
+      "publisher": "World Bank",
+      "title": "World Development Indicators · Jamaica",
+      "published": "2026-11-11",
+      "source_url": "https://github.com/oopspark/global_view/blob/main/library/files/3c/3c3d0b97ca90feb734601ba349d122351215775bb7eccc00129295ed040364de.json",
+      "mode": "economy",
+      "pages": null,
+      "language": "en"
+    },
+    {
+      "publisher": "World Factbook",
+      "title": "World Factbook · Jamaica",
+      "published": null,
+      "source_url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/central-america-n-caribbean/jm.json",
+      "mode": "both",
+      "pages": null,
+      "language": "en"
+    }
+  ],
+  "JOR": [
+    {
+      "publisher": "World Bank",
+      "title": "World Development Indicators · Jordan",
+      "published": "2026-11-11",
+      "source_url": "https://github.com/oopspark/global_view/blob/main/library/files/cc/cc389b44cf86d85a5d3ce1552f3b87e983506d40b7a9a382002bbbe77c268e4a.json",
+      "mode": "economy",
+      "pages": null,
+      "language": "en"
+    },
+    {
+      "publisher": "World Factbook",
+      "title": "World Factbook · Jordan",
+      "published": null,
+      "source_url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/middle-east/jo.json",
+      "mode": "both",
+      "pages": null,
+      "language": "en"
+    }
+  ],
+  "KEN": [
+    {
+      "publisher": "World Bank",
+      "title": "World Development Indicators · Kenya",
+      "published": "2026-11-11",
+      "source_url": "https://github.com/oopspark/global_view/blob/main/library/files/7a/7a582e968ef0956249eca499051c75d8647fb8ffd68f215e29b22e22d16fec98.json",
+      "mode": "economy",
+      "pages": null,
+      "language": "en"
+    },
+    {
+      "publisher": "World Factbook",
+      "title": "World Factbook · Kenya",
+      "published": null,
+      "source_url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/africa/ke.json",
+      "mode": "both",
+      "pages": null,
+      "language": "en"
+    }
+  ],
+  "KOS": [
+    {
+      "publisher": "World Bank",
+      "title": "World Development Indicators · Kosovo",
+      "published": "2026-11-11",
+      "source_url": "https://github.com/oopspark/global_view/blob/main/library/files/85/85b8da338d7b678b861cc73f5b5cd4efe89914b638052f132ef9f31d0957585e.json",
+      "mode": "economy",
+      "pages": null,
+      "language": "en"
+    },
+    {
+      "publisher": "World Factbook",
+      "title": "World Factbook · Kosovo",
+      "published": null,
+      "source_url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/europe/kv.json",
+      "mode": "both",
+      "pages": null,
+      "language": "en"
+    }
+  ],
+  "KWT": [
+    {
+      "publisher": "World Bank",
+      "title": "World Development Indicators · Kuwait",
+      "published": "2026-11-11",
+      "source_url": "https://github.com/oopspark/global_view/blob/main/library/files/39/39eead9f345b2795549c231785e393889266ea390ebaba60f5bc7a8884cd2e27.json",
+      "mode": "economy",
+      "pages": null,
+      "language": "en"
+    },
+    {
+      "publisher": "World Factbook",
+      "title": "World Factbook · Kuwait",
+      "published": null,
+      "source_url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/middle-east/ku.json",
+      "mode": "both",
+      "pages": null,
+      "language": "en"
+    }
+  ],
+  "LAO": [
+    {
+      "publisher": "World Bank",
+      "title": "World Development Indicators · Lao PDR",
+      "published": "2026-11-11",
+      "source_url": "https://github.com/oopspark/global_view/blob/main/library/files/c5/c5ddcb6e6652b3d78944d84b90901964156282ee488166800399772624a51a41.json",
+      "mode": "economy",
+      "pages": null,
+      "language": "en"
+    },
+    {
+      "publisher": "World Factbook",
+      "title": "World Factbook · Laos",
+      "published": null,
+      "source_url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/east-n-southeast-asia/la.json",
+      "mode": "both",
+      "pages": null,
+      "language": "en"
+    }
+  ],
+  "LVA": [
+    {
+      "publisher": "World Bank",
+      "title": "World Development Indicators · Latvia",
+      "published": "2026-11-11",
+      "source_url": "https://github.com/oopspark/global_view/blob/main/library/files/59/5905d316a7681671dc022c056d7cdd1469438a4ca0cc0b7d4f219d39116f5fe7.json",
+      "mode": "economy",
+      "pages": null,
+      "language": "en"
+    },
+    {
+      "publisher": "World Factbook",
+      "title": "World Factbook · Latvia",
+      "published": null,
+      "source_url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/europe/lg.json",
+      "mode": "both",
+      "pages": null,
+      "language": "en"
+    }
+  ],
+  "LBN": [
+    {
+      "publisher": "World Bank",
+      "title": "World Development Indicators · Lebanon",
+      "published": "2026-11-11",
+      "source_url": "https://github.com/oopspark/global_view/blob/main/library/files/42/429c55f68c403de2f345212e3c114b54ae119d2e7f29a6b8f5386d87301a222e.json",
+      "mode": "economy",
+      "pages": null,
+      "language": "en"
+    },
+    {
+      "publisher": "World Factbook",
+      "title": "World Factbook · Lebanon",
+      "published": null,
+      "source_url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/middle-east/le.json",
+      "mode": "both",
+      "pages": null,
+      "language": "en"
+    }
+  ],
+  "LSO": [
+    {
+      "publisher": "World Bank",
+      "title": "World Development Indicators · Lesotho",
+      "published": "2026-11-11",
+      "source_url": "https://github.com/oopspark/global_view/blob/main/library/files/f4/f47e06a5f406d27500dd6daf413f8560eb2dde1bc7d80924534e579b687fbc67.json",
+      "mode": "economy",
+      "pages": null,
+      "language": "en"
+    },
+    {
+      "publisher": "World Factbook",
+      "title": "World Factbook · Lesotho",
+      "published": null,
+      "source_url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/africa/lt.json",
+      "mode": "both",
+      "pages": null,
+      "language": "en"
+    }
+  ],
+  "LBR": [
+    {
+      "publisher": "World Bank",
+      "title": "World Development Indicators · Liberia",
+      "published": "2026-11-11",
+      "source_url": "https://github.com/oopspark/global_view/blob/main/library/files/a6/a6b221463626ad428dc43ecf6bc1895a99130f84d1abcaf0b1bf8c695efb7882.json",
+      "mode": "economy",
+      "pages": null,
+      "language": "en"
+    },
+    {
+      "publisher": "World Factbook",
+      "title": "World Factbook · Liberia",
+      "published": null,
+      "source_url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/africa/li.json",
+      "mode": "both",
+      "pages": null,
+      "language": "en"
+    }
+  ],
+  "LBY": [
+    {
+      "publisher": "World Bank",
+      "title": "World Development Indicators · Libya",
+      "published": "2026-11-11",
+      "source_url": "https://github.com/oopspark/global_view/blob/main/library/files/df/df5c8c05c25240f50cd306db00dfe3a8682342e3da6339963cf06cb0f2d9d96a.json",
+      "mode": "economy",
+      "pages": null,
+      "language": "en"
+    },
+    {
+      "publisher": "World Factbook",
+      "title": "World Factbook · Libya",
+      "published": null,
+      "source_url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/africa/ly.json",
+      "mode": "both",
+      "pages": null,
+      "language": "en"
+    }
+  ],
+  "LTU": [
+    {
+      "publisher": "World Bank",
+      "title": "World Development Indicators · Lithuania",
+      "published": "2026-11-11",
+      "source_url": "https://github.com/oopspark/global_view/blob/main/library/files/1d/1d149098f068800120bec1735fb7abe5bdb4b315042069f106270960220933fa.json",
+      "mode": "economy",
+      "pages": null,
+      "language": "en"
+    },
+    {
+      "publisher": "World Factbook",
+      "title": "World Factbook · Lithuania",
+      "published": null,
+      "source_url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/europe/lh.json",
+      "mode": "both",
+      "pages": null,
+      "language": "en"
+    }
+  ],
+  "LUX": [
+    {
+      "publisher": "World Bank",
+      "title": "World Development Indicators · Luxembourg",
+      "published": "2026-11-11",
+      "source_url": "https://github.com/oopspark/global_view/blob/main/library/files/db/db7cc5790f30ce7b9a3f733fdb41189c3546fb223b6ab8d7484cec156b3f2134.json",
+      "mode": "economy",
+      "pages": null,
+      "language": "en"
+    },
+    {
+      "publisher": "World Factbook",
+      "title": "World Factbook · Luxembourg",
+      "published": null,
+      "source_url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/europe/lu.json",
+      "mode": "both",
+      "pages": null,
+      "language": "en"
+    }
+  ],
+  "MDG": [
+    {
+      "publisher": "World Bank",
+      "title": "World Development Indicators · Madagascar",
+      "published": "2026-11-11",
+      "source_url": "https://github.com/oopspark/global_view/blob/main/library/files/44/44028dd95f2f57e6e35911a4d0f0a6d39342146324be3d3d4cafcb5357a87806.json",
+      "mode": "economy",
+      "pages": null,
+      "language": "en"
+    },
+    {
+      "publisher": "World Factbook",
+      "title": "World Factbook · Madagascar",
+      "published": null,
+      "source_url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/africa/ma.json",
+      "mode": "both",
+      "pages": null,
+      "language": "en"
+    }
+  ],
+  "MWI": [
+    {
+      "publisher": "World Bank",
+      "title": "World Development Indicators · Malawi",
+      "published": "2026-11-11",
+      "source_url": "https://github.com/oopspark/global_view/blob/main/library/files/e5/e50a80282716c690d7f8d4514af27a4b51d17fbb2c23a615ad68c542b7a9d906.json",
+      "mode": "economy",
+      "pages": null,
+      "language": "en"
+    },
+    {
+      "publisher": "World Factbook",
+      "title": "World Factbook · Malawi",
+      "published": null,
+      "source_url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/africa/mi.json",
+      "mode": "both",
+      "pages": null,
+      "language": "en"
+    }
+  ],
+  "MYS": [
+    {
+      "publisher": "World Bank",
+      "title": "World Development Indicators · Malaysia",
+      "published": "2026-11-11",
+      "source_url": "https://github.com/oopspark/global_view/blob/main/library/files/7a/7a5249f2b39888b029491ff901ea5e1616d92bccf98afc49ea2770d4513e82b7.json",
+      "mode": "economy",
+      "pages": null,
+      "language": "en"
+    },
+    {
+      "publisher": "World Factbook",
+      "title": "World Factbook · Malaysia",
+      "published": null,
+      "source_url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/east-n-southeast-asia/my.json",
+      "mode": "both",
+      "pages": null,
+      "language": "en"
+    }
+  ],
+  "MLI": [
+    {
+      "publisher": "World Bank",
+      "title": "World Development Indicators · Mali",
+      "published": "2026-11-11",
+      "source_url": "https://github.com/oopspark/global_view/blob/main/library/files/7b/7b83c43edace7d4e29f0e815ff82d22ac11e871848c0f9b2c196ec7317f5f49d.json",
+      "mode": "economy",
+      "pages": null,
+      "language": "en"
+    },
+    {
+      "publisher": "World Factbook",
+      "title": "World Factbook · Mali",
+      "published": null,
+      "source_url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/africa/ml.json",
+      "mode": "both",
+      "pages": null,
+      "language": "en"
+    }
+  ],
+  "MRT": [
+    {
+      "publisher": "World Bank",
+      "title": "World Development Indicators · Mauritania",
+      "published": "2026-11-11",
+      "source_url": "https://github.com/oopspark/global_view/blob/main/library/files/5e/5e04309d044f6b7c28b1def8e9c40580252c6da16add2e807c23393e8e44e484.json",
+      "mode": "economy",
+      "pages": null,
+      "language": "en"
+    },
+    {
+      "publisher": "World Factbook",
+      "title": "World Factbook · Mauritania",
+      "published": null,
+      "source_url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/africa/mr.json",
+      "mode": "both",
+      "pages": null,
+      "language": "en"
+    }
+  ],
+  "MDA": [
+    {
+      "publisher": "World Bank",
+      "title": "World Development Indicators · Moldova",
+      "published": "2026-11-11",
+      "source_url": "https://github.com/oopspark/global_view/blob/main/library/files/43/438823024b5f85c9d57e90fcd91a272626c82fb82da47ccfdd8ef2c68decdf38.json",
+      "mode": "economy",
+      "pages": null,
+      "language": "en"
+    },
+    {
+      "publisher": "World Factbook",
+      "title": "World Factbook · Moldova",
+      "published": null,
+      "source_url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/europe/md.json",
+      "mode": "both",
+      "pages": null,
+      "language": "en"
+    }
+  ],
+  "MNE": [
+    {
+      "publisher": "World Bank",
+      "title": "World Development Indicators · Montenegro",
+      "published": "2026-11-11",
+      "source_url": "https://github.com/oopspark/global_view/blob/main/library/files/36/36bdbb5c9745b06b60a9001093d4ead37aee824dd3228510311cc663bba27a76.json",
+      "mode": "economy",
+      "pages": null,
+      "language": "en"
+    },
+    {
+      "publisher": "World Factbook",
+      "title": "World Factbook · Montenegro",
+      "published": null,
+      "source_url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/europe/mj.json",
+      "mode": "both",
+      "pages": null,
+      "language": "en"
+    }
+  ],
+  "MAR": [
+    {
+      "publisher": "World Bank",
+      "title": "World Development Indicators · Morocco",
+      "published": "2026-11-11",
+      "source_url": "https://github.com/oopspark/global_view/blob/main/library/files/c9/c9799ff958ece25492e0cee15d618bfd9f96f0f49c5a2ff0d67331b707167e84.json",
+      "mode": "economy",
+      "pages": null,
+      "language": "en"
+    },
+    {
+      "publisher": "World Factbook",
+      "title": "World Factbook · Morocco",
+      "published": null,
+      "source_url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/africa/mo.json",
+      "mode": "both",
+      "pages": null,
+      "language": "en"
+    }
+  ],
+  "MOZ": [
+    {
+      "publisher": "World Bank",
+      "title": "World Development Indicators · Mozambique",
+      "published": "2026-11-11",
+      "source_url": "https://github.com/oopspark/global_view/blob/main/library/files/1e/1eac5f298ae3ec354b72562fbf06c83a1040c8a58fa463f502212af802bd2f5f.json",
+      "mode": "economy",
+      "pages": null,
+      "language": "en"
+    },
+    {
+      "publisher": "World Factbook",
+      "title": "World Factbook · Mozambique",
+      "published": null,
+      "source_url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/africa/mz.json",
+      "mode": "both",
+      "pages": null,
+      "language": "en"
+    }
+  ],
+  "NAM": [
+    {
+      "publisher": "World Bank",
+      "title": "World Development Indicators · Namibia",
+      "published": "2026-11-11",
+      "source_url": "https://github.com/oopspark/global_view/blob/main/library/files/a6/a63013d78d2d46fe126c9861bff5c2d135cce6c84fa83cea0b344f9a803720e5.json",
+      "mode": "economy",
+      "pages": null,
+      "language": "en"
+    },
+    {
+      "publisher": "World Factbook",
+      "title": "World Factbook · Namibia",
+      "published": null,
+      "source_url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/africa/wa.json",
+      "mode": "both",
+      "pages": null,
+      "language": "en"
+    }
+  ],
+  "NLD": [
+    {
+      "publisher": "World Bank",
+      "title": "World Development Indicators · Netherlands",
+      "published": "2026-11-11",
+      "source_url": "https://github.com/oopspark/global_view/blob/main/library/files/ed/ed8c0b33710c47a5b1cc17af4bb6139670e065f2785f9145033555fcf82f1f08.json",
+      "mode": "economy",
+      "pages": null,
+      "language": "en"
+    },
+    {
+      "publisher": "World Factbook",
+      "title": "World Factbook · Netherlands",
+      "published": null,
+      "source_url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/europe/nl.json",
+      "mode": "both",
+      "pages": null,
+      "language": "en"
+    }
+  ],
+  "NCL": [
+    {
+      "publisher": "World Bank",
+      "title": "World Development Indicators · New Caledonia",
+      "published": "2026-11-11",
+      "source_url": "https://github.com/oopspark/global_view/blob/main/library/files/96/96e32a0064a99960609bd407d7135f86091aa6ec30b608825a74bd67fa56d51a.json",
+      "mode": "economy",
+      "pages": null,
+      "language": "en"
+    },
+    {
+      "publisher": "World Factbook",
+      "title": "World Factbook · New Caledonia",
+      "published": null,
+      "source_url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/australia-oceania/nc.json",
+      "mode": "both",
+      "pages": null,
+      "language": "en"
+    }
+  ],
+  "NZL": [
+    {
+      "publisher": "World Bank",
+      "title": "World Development Indicators · New Zealand",
+      "published": "2026-11-11",
+      "source_url": "https://github.com/oopspark/global_view/blob/main/library/files/2e/2ee66866f67ae144ad8761b87eda56cf789482c6613500df8ebb76d9df83127b.json",
+      "mode": "economy",
+      "pages": null,
+      "language": "en"
+    },
+    {
+      "publisher": "World Factbook",
+      "title": "World Factbook · New Zealand",
+      "published": null,
+      "source_url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/australia-oceania/nz.json",
+      "mode": "both",
+      "pages": null,
+      "language": "en"
+    }
+  ],
+  "NIC": [
+    {
+      "publisher": "World Bank",
+      "title": "World Development Indicators · Nicaragua",
+      "published": "2026-11-11",
+      "source_url": "https://github.com/oopspark/global_view/blob/main/library/files/c8/c8f4c51bc647ba7bae746a5bcbec8d142b60d861ec527d900bd5c35ed63c1f6a.json",
+      "mode": "economy",
+      "pages": null,
+      "language": "en"
+    },
+    {
+      "publisher": "World Factbook",
+      "title": "World Factbook · Nicaragua",
+      "published": null,
+      "source_url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/central-america-n-caribbean/nu.json",
+      "mode": "both",
+      "pages": null,
+      "language": "en"
+    }
+  ],
+  "NER": [
+    {
+      "publisher": "World Bank",
+      "title": "World Development Indicators · Niger",
+      "published": "2026-11-11",
+      "source_url": "https://github.com/oopspark/global_view/blob/main/library/files/09/09bd939468df3c1f608b6a8470e2fd7751bbe49db32d0a746ca4f1b52ae30b9e.json",
+      "mode": "economy",
+      "pages": null,
+      "language": "en"
+    },
+    {
+      "publisher": "World Factbook",
+      "title": "World Factbook · Niger",
+      "published": null,
+      "source_url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/africa/ng.json",
+      "mode": "both",
+      "pages": null,
+      "language": "en"
+    }
+  ],
+  "NGA": [
+    {
+      "publisher": "World Bank",
+      "title": "World Development Indicators · Nigeria",
+      "published": "2026-11-11",
+      "source_url": "https://github.com/oopspark/global_view/blob/main/library/files/ca/ca1653eb89f586d9e96c2e1c240f77f551783a446be6fc272110d0224c3f74a9.json",
+      "mode": "economy",
+      "pages": null,
+      "language": "en"
+    },
+    {
+      "publisher": "World Factbook",
+      "title": "World Factbook · Nigeria",
+      "published": null,
+      "source_url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/africa/ni.json",
+      "mode": "both",
+      "pages": null,
+      "language": "en"
+    }
+  ],
+  "MKD": [
+    {
+      "publisher": "World Bank",
+      "title": "World Development Indicators · North Macedonia",
+      "published": "2026-11-11",
+      "source_url": "https://github.com/oopspark/global_view/blob/main/library/files/38/382c149d7473eaf92095b6d8a11943c2373ea9da2e32135da6463e7038044c0b.json",
+      "mode": "economy",
+      "pages": null,
+      "language": "en"
+    },
+    {
+      "publisher": "World Factbook",
+      "title": "World Factbook · North Macedonia",
+      "published": null,
+      "source_url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/europe/mk.json",
+      "mode": "both",
+      "pages": null,
+      "language": "en"
+    }
+  ],
+  "NOR": [
+    {
+      "publisher": "World Bank",
+      "title": "World Development Indicators · Norway",
+      "published": "2026-11-11",
+      "source_url": "https://github.com/oopspark/global_view/blob/main/library/files/4d/4d3eaa315ada8399d9124118640f495650526ae6dfbcf8eac2bfeebcc36b55b0.json",
+      "mode": "economy",
+      "pages": null,
+      "language": "en"
+    },
+    {
+      "publisher": "World Factbook",
+      "title": "World Factbook · Norway",
+      "published": null,
+      "source_url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/europe/no.json",
+      "mode": "both",
+      "pages": null,
+      "language": "en"
+    }
+  ],
+  "OMN": [
+    {
+      "publisher": "World Bank",
+      "title": "World Development Indicators · Oman",
+      "published": "2026-11-11",
+      "source_url": "https://github.com/oopspark/global_view/blob/main/library/files/6b/6bd3bea86b3f17dd13ba60a75cafc75cc41ba6acb353d4640ac3c34dd6b72c6a.json",
+      "mode": "economy",
+      "pages": null,
+      "language": "en"
+    },
+    {
+      "publisher": "World Factbook",
+      "title": "World Factbook · Oman",
+      "published": null,
+      "source_url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/middle-east/mu.json",
+      "mode": "both",
+      "pages": null,
+      "language": "en"
+    }
+  ],
+  "PAK": [
+    {
+      "publisher": "World Bank",
+      "title": "World Development Indicators · Pakistan",
+      "published": "2026-11-11",
+      "source_url": "https://github.com/oopspark/global_view/blob/main/library/files/c3/c352247c8be8a023cf7df6f9aa88b78cac3c8c1f9493949147444be574e923f5.json",
+      "mode": "economy",
+      "pages": null,
+      "language": "en"
+    },
+    {
+      "publisher": "World Factbook",
+      "title": "World Factbook · Pakistan",
+      "published": null,
+      "source_url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/south-asia/pk.json",
+      "mode": "both",
+      "pages": null,
+      "language": "en"
+    }
+  ],
+  "PAN": [
+    {
+      "publisher": "World Bank",
+      "title": "World Development Indicators · Panama",
+      "published": "2026-11-11",
+      "source_url": "https://github.com/oopspark/global_view/blob/main/library/files/9b/9ba0a260e3ebb8949e40adcb4cc01a3459a6a6c0d464b92dea39447139715d97.json",
+      "mode": "economy",
+      "pages": null,
+      "language": "en"
+    },
+    {
+      "publisher": "World Factbook",
+      "title": "World Factbook · Panama",
+      "published": null,
+      "source_url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/central-america-n-caribbean/pm.json",
+      "mode": "both",
+      "pages": null,
+      "language": "en"
+    }
+  ],
+  "PNG": [
+    {
+      "publisher": "World Bank",
+      "title": "World Development Indicators · Papua New Guinea",
+      "published": "2026-11-11",
+      "source_url": "https://github.com/oopspark/global_view/blob/main/library/files/48/48d361e6fe396250dcb28436954e4af6bd6151a1fc3c90f03ae1d63d852a504e.json",
+      "mode": "economy",
+      "pages": null,
+      "language": "en"
+    },
+    {
+      "publisher": "World Factbook",
+      "title": "World Factbook · Papua New Guinea",
+      "published": null,
+      "source_url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/east-n-southeast-asia/pp.json",
+      "mode": "both",
+      "pages": null,
+      "language": "en"
+    }
+  ],
+  "PRY": [
+    {
+      "publisher": "World Bank",
+      "title": "World Development Indicators · Paraguay",
+      "published": "2026-11-11",
+      "source_url": "https://github.com/oopspark/global_view/blob/main/library/files/f7/f70642c0d8de9350d0c40d6281cf5bebafa9eff9d1973108f46a25e50cfcb3b3.json",
+      "mode": "economy",
+      "pages": null,
+      "language": "en"
+    },
+    {
+      "publisher": "World Factbook",
+      "title": "World Factbook · Paraguay",
+      "published": null,
+      "source_url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/south-america/pa.json",
+      "mode": "both",
+      "pages": null,
+      "language": "en"
+    }
+  ],
+  "PER": [
+    {
+      "publisher": "World Bank",
+      "title": "World Development Indicators · Peru",
+      "published": "2026-11-11",
+      "source_url": "https://github.com/oopspark/global_view/blob/main/library/files/f9/f92786dbd1d665f6028c5d6da2ac203c535c4f4569eaece8242d01a98a9b6347.json",
+      "mode": "economy",
+      "pages": null,
+      "language": "en"
+    },
+    {
+      "publisher": "World Factbook",
+      "title": "World Factbook · Peru",
+      "published": null,
+      "source_url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/south-america/pe.json",
+      "mode": "both",
+      "pages": null,
+      "language": "en"
+    }
+  ],
+  "POL": [
+    {
+      "publisher": "World Bank",
+      "title": "World Development Indicators · Poland",
+      "published": "2026-11-11",
+      "source_url": "https://github.com/oopspark/global_view/blob/main/library/files/0c/0c172a641392f352ae4787dac43c1a84cad616f391082e9f8a3e459093157f97.json",
+      "mode": "economy",
+      "pages": null,
+      "language": "en"
+    },
+    {
+      "publisher": "World Factbook",
+      "title": "World Factbook · Poland",
+      "published": null,
+      "source_url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/europe/pl.json",
+      "mode": "both",
+      "pages": null,
+      "language": "en"
+    }
+  ],
+  "PRT": [
+    {
+      "publisher": "World Bank",
+      "title": "World Development Indicators · Portugal",
+      "published": "2026-11-11",
+      "source_url": "https://github.com/oopspark/global_view/blob/main/library/files/4d/4d036d0c49eb83ec692d3894276b985970442200e657e9709d1528760c10b8f8.json",
+      "mode": "economy",
+      "pages": null,
+      "language": "en"
+    },
+    {
+      "publisher": "World Factbook",
+      "title": "World Factbook · Portugal",
+      "published": null,
+      "source_url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/europe/po.json",
+      "mode": "both",
+      "pages": null,
+      "language": "en"
+    }
+  ],
+  "PRI": [
+    {
+      "publisher": "World Bank",
+      "title": "World Development Indicators · Puerto Rico (US)",
+      "published": "2026-11-11",
+      "source_url": "https://github.com/oopspark/global_view/blob/main/library/files/59/5942ade45bfbb72483dbf8d1652e4b272bee7622ac31d5cc599d50f8d25f461b.json",
+      "mode": "economy",
+      "pages": null,
+      "language": "en"
+    },
+    {
+      "publisher": "World Factbook",
+      "title": "World Factbook · Puerto Rico",
+      "published": null,
+      "source_url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/central-america-n-caribbean/rq.json",
+      "mode": "both",
+      "pages": null,
+      "language": "en"
+    }
+  ],
+  "QAT": [
+    {
+      "publisher": "World Bank",
+      "title": "World Development Indicators · Qatar",
+      "published": "2026-11-11",
+      "source_url": "https://github.com/oopspark/global_view/blob/main/library/files/6c/6ca9e208acd47c14504083462ef05bca0c2ba3ccdf5766089bfccac8cd6a4901.json",
+      "mode": "economy",
+      "pages": null,
+      "language": "en"
+    },
+    {
+      "publisher": "World Factbook",
+      "title": "World Factbook · Qatar",
+      "published": null,
+      "source_url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/middle-east/qa.json",
+      "mode": "both",
+      "pages": null,
+      "language": "en"
+    }
+  ],
+  "ROU": [
+    {
+      "publisher": "World Bank",
+      "title": "World Development Indicators · Romania",
+      "published": "2026-11-11",
+      "source_url": "https://github.com/oopspark/global_view/blob/main/library/files/62/629aa173f66e5859111748ee0724a48146bbedc461f6fd31233efae1d7d43afd.json",
+      "mode": "economy",
+      "pages": null,
+      "language": "en"
+    },
+    {
+      "publisher": "World Factbook",
+      "title": "World Factbook · Romania",
+      "published": null,
+      "source_url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/europe/ro.json",
+      "mode": "both",
+      "pages": null,
+      "language": "en"
+    }
+  ],
+  "RWA": [
+    {
+      "publisher": "World Bank",
+      "title": "World Development Indicators · Rwanda",
+      "published": "2026-11-11",
+      "source_url": "https://github.com/oopspark/global_view/blob/main/library/files/1f/1fe2d06de743624567dae7c8822142a21e471d6b8a0a93fd05dde9b963bad5e6.json",
+      "mode": "economy",
+      "pages": null,
+      "language": "en"
+    },
+    {
+      "publisher": "World Factbook",
+      "title": "World Factbook · Rwanda",
+      "published": null,
+      "source_url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/africa/rw.json",
+      "mode": "both",
+      "pages": null,
+      "language": "en"
+    }
+  ],
+  "SEN": [
+    {
+      "publisher": "World Bank",
+      "title": "World Development Indicators · Senegal",
+      "published": "2026-11-11",
+      "source_url": "https://github.com/oopspark/global_view/blob/main/library/files/98/983ac7b1968a8383ea5baa5942556b7425c1f04d1d7a9db2f9760a6955584e19.json",
+      "mode": "economy",
+      "pages": null,
+      "language": "en"
+    },
+    {
+      "publisher": "World Factbook",
+      "title": "World Factbook · Senegal",
+      "published": null,
+      "source_url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/africa/sg.json",
+      "mode": "both",
+      "pages": null,
+      "language": "en"
+    }
+  ],
+  "SRB": [
+    {
+      "publisher": "World Bank",
+      "title": "World Development Indicators · Serbia",
+      "published": "2026-11-11",
+      "source_url": "https://github.com/oopspark/global_view/blob/main/library/files/b9/b97aa50b09c043abcece3664c193ab496519ea4317c595a65850b2206508b1fc.json",
+      "mode": "economy",
+      "pages": null,
+      "language": "en"
+    },
+    {
+      "publisher": "World Factbook",
+      "title": "World Factbook · Serbia",
+      "published": null,
+      "source_url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/europe/ri.json",
+      "mode": "both",
+      "pages": null,
+      "language": "en"
+    }
+  ],
+  "SLE": [
+    {
+      "publisher": "World Bank",
+      "title": "World Development Indicators · Sierra Leone",
+      "published": "2026-11-11",
+      "source_url": "https://github.com/oopspark/global_view/blob/main/library/files/54/54d6f7cc7df2ce9ce3591a9bbcb006ea9349ef08fa79f656355ec8a790bef727.json",
+      "mode": "economy",
+      "pages": null,
+      "language": "en"
+    },
+    {
+      "publisher": "World Factbook",
+      "title": "World Factbook · Sierra Leone",
+      "published": null,
+      "source_url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/africa/sl.json",
+      "mode": "both",
+      "pages": null,
+      "language": "en"
+    }
+  ],
+  "SVK": [
+    {
+      "publisher": "World Bank",
+      "title": "World Development Indicators · Slovak Republic",
+      "published": "2026-11-11",
+      "source_url": "https://github.com/oopspark/global_view/blob/main/library/files/55/55cd0a56aece35b2c82be9f047a6e0f2dea7ae423ca2269aabbb1d777e083c42.json",
+      "mode": "economy",
+      "pages": null,
+      "language": "en"
+    },
+    {
+      "publisher": "World Factbook",
+      "title": "World Factbook · Slovakia",
+      "published": null,
+      "source_url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/europe/lo.json",
+      "mode": "both",
+      "pages": null,
+      "language": "en"
+    }
+  ],
+  "SVN": [
+    {
+      "publisher": "World Bank",
+      "title": "World Development Indicators · Slovenia",
+      "published": "2026-11-11",
+      "source_url": "https://github.com/oopspark/global_view/blob/main/library/files/fb/fb3b4710632e611adef1b1eb47bcafef7907550b9f045fcdb3b19e391b421d2f.json",
+      "mode": "economy",
+      "pages": null,
+      "language": "en"
+    },
+    {
+      "publisher": "World Factbook",
+      "title": "World Factbook · Slovenia",
+      "published": null,
+      "source_url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/europe/si.json",
+      "mode": "both",
+      "pages": null,
+      "language": "en"
+    }
+  ],
+  "SLB": [
+    {
+      "publisher": "World Bank",
+      "title": "World Development Indicators · Solomon Islands",
+      "published": "2026-11-11",
+      "source_url": "https://github.com/oopspark/global_view/blob/main/library/files/2c/2c3d5d76a2328d74f9d7bf014d4c31aea207b6890557105459d17022a208b376.json",
+      "mode": "economy",
+      "pages": null,
+      "language": "en"
+    },
+    {
+      "publisher": "World Factbook",
+      "title": "World Factbook · Solomon Is.",
+      "published": null,
+      "source_url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/australia-oceania/bp.json",
+      "mode": "both",
+      "pages": null,
+      "language": "en"
+    }
+  ],
+  "SOM": [
+    {
+      "publisher": "World Bank",
+      "title": "World Development Indicators · Somalia, Fed. Rep.",
+      "published": "2026-11-11",
+      "source_url": "https://github.com/oopspark/global_view/blob/main/library/files/fc/fcf33b3808ba32e383202ca155c0d3b09c6068ad3e0b4965a84baae0ee12bf64.json",
+      "mode": "economy",
+      "pages": null,
+      "language": "en"
+    },
+    {
+      "publisher": "World Factbook",
+      "title": "World Factbook · Somalia",
+      "published": null,
+      "source_url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/africa/so.json",
+      "mode": "both",
+      "pages": null,
+      "language": "en"
+    }
+  ],
+  "ZAF": [
+    {
+      "publisher": "World Bank",
+      "title": "World Development Indicators · South Africa",
+      "published": "2026-11-11",
+      "source_url": "https://github.com/oopspark/global_view/blob/main/library/files/93/9341bc37ff8754e2824e64b23dfaa4dd87513dc7ecb3e9091938171bf2517eb1.json",
+      "mode": "economy",
+      "pages": null,
+      "language": "en"
+    },
+    {
+      "publisher": "World Factbook",
+      "title": "World Factbook · South Africa",
+      "published": null,
+      "source_url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/africa/sf.json",
+      "mode": "both",
+      "pages": null,
+      "language": "en"
+    }
+  ],
+  "SDS": [
+    {
+      "publisher": "World Bank",
+      "title": "World Development Indicators · South Sudan",
+      "published": "2026-11-11",
+      "source_url": "https://github.com/oopspark/global_view/blob/main/library/files/5b/5b49019f02a0a2b80d7dd39476f1515b2766ed67930e244de4c9d4081361f7ed.json",
+      "mode": "economy",
+      "pages": null,
+      "language": "en"
+    },
+    {
+      "publisher": "World Factbook",
+      "title": "World Factbook · S. Sudan",
+      "published": null,
+      "source_url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/africa/od.json",
+      "mode": "both",
+      "pages": null,
+      "language": "en"
+    }
+  ],
+  "ESP": [
+    {
+      "publisher": "World Bank",
+      "title": "World Development Indicators · Spain",
+      "published": "2026-11-11",
+      "source_url": "https://github.com/oopspark/global_view/blob/main/library/files/bb/bb609da7c2e9ff644ce9d8026e910c1272277b042f80b1b94908086ee97701cd.json",
+      "mode": "economy",
+      "pages": null,
+      "language": "en"
+    },
+    {
+      "publisher": "World Factbook",
+      "title": "World Factbook · Spain",
+      "published": null,
+      "source_url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/europe/sp.json",
+      "mode": "both",
+      "pages": null,
+      "language": "en"
+    }
+  ],
+  "LKA": [
+    {
+      "publisher": "World Bank",
+      "title": "World Development Indicators · Sri Lanka",
+      "published": "2026-11-11",
+      "source_url": "https://github.com/oopspark/global_view/blob/main/library/files/2e/2e2fc04a1430593b404f22f71a6874e50ff0367adc47bdba44a45c7d88938ab3.json",
+      "mode": "economy",
+      "pages": null,
+      "language": "en"
+    },
+    {
+      "publisher": "World Factbook",
+      "title": "World Factbook · Sri Lanka",
+      "published": null,
+      "source_url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/south-asia/ce.json",
+      "mode": "both",
+      "pages": null,
+      "language": "en"
+    }
+  ],
+  "SDN": [
+    {
+      "publisher": "World Bank",
+      "title": "World Development Indicators · Sudan",
+      "published": "2026-11-11",
+      "source_url": "https://github.com/oopspark/global_view/blob/main/library/files/53/5313488ad32c460cd5938708cdfe0414dba299fd3e46e194712549ad93022064.json",
+      "mode": "economy",
+      "pages": null,
+      "language": "en"
+    },
+    {
+      "publisher": "World Factbook",
+      "title": "World Factbook · Sudan",
+      "published": null,
+      "source_url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/africa/su.json",
+      "mode": "both",
+      "pages": null,
+      "language": "en"
+    }
+  ],
+  "SUR": [
+    {
+      "publisher": "World Bank",
+      "title": "World Development Indicators · Suriname",
+      "published": "2026-11-11",
+      "source_url": "https://github.com/oopspark/global_view/blob/main/library/files/e8/e837b1ef315767b70bd019bc5f45c7f3c321062fc0a5a2f6353c98f94a22681a.json",
+      "mode": "economy",
+      "pages": null,
+      "language": "en"
+    },
+    {
+      "publisher": "World Factbook",
+      "title": "World Factbook · Suriname",
+      "published": null,
+      "source_url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/south-america/ns.json",
+      "mode": "both",
+      "pages": null,
+      "language": "en"
+    }
+  ],
+  "SWE": [
+    {
+      "publisher": "World Bank",
+      "title": "World Development Indicators · Sweden",
+      "published": "2026-11-11",
+      "source_url": "https://github.com/oopspark/global_view/blob/main/library/files/3d/3d3494ebfb098bfffe24508e55a19f06e2acb4ef714f2ebac91f42c5881bdcbf.json",
+      "mode": "economy",
+      "pages": null,
+      "language": "en"
+    },
+    {
+      "publisher": "World Factbook",
+      "title": "World Factbook · Sweden",
+      "published": null,
+      "source_url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/europe/sw.json",
+      "mode": "both",
+      "pages": null,
+      "language": "en"
+    }
+  ],
+  "CHE": [
+    {
+      "publisher": "World Bank",
+      "title": "World Development Indicators · Switzerland",
+      "published": "2026-11-11",
+      "source_url": "https://github.com/oopspark/global_view/blob/main/library/files/f4/f4b1d405f666103c7a37a2015e12fbc551deb74f80f23f7b73cfbe37e426d402.json",
+      "mode": "economy",
+      "pages": null,
+      "language": "en"
+    },
+    {
+      "publisher": "World Factbook",
+      "title": "World Factbook · Switzerland",
+      "published": null,
+      "source_url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/europe/sz.json",
+      "mode": "both",
+      "pages": null,
+      "language": "en"
+    }
+  ],
+  "SYR": [
+    {
+      "publisher": "World Bank",
+      "title": "World Development Indicators · Syrian Arab Republic",
+      "published": "2026-11-11",
+      "source_url": "https://github.com/oopspark/global_view/blob/main/library/files/a0/a08fccec7b441c864384754a5325edd075410eb3da88c18533bf4cb704fbab65.json",
+      "mode": "economy",
+      "pages": null,
+      "language": "en"
+    },
+    {
+      "publisher": "World Factbook",
+      "title": "World Factbook · Syria",
+      "published": null,
+      "source_url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/middle-east/sy.json",
+      "mode": "both",
+      "pages": null,
+      "language": "en"
+    }
+  ],
+  "TZA": [
+    {
+      "publisher": "World Bank",
+      "title": "World Development Indicators · Tanzania",
+      "published": "2026-11-11",
+      "source_url": "https://github.com/oopspark/global_view/blob/main/library/files/77/773ed3c59ac486d82236c8bb474e928c84fe57ee620ce40f1f6c610581f0932c.json",
+      "mode": "economy",
+      "pages": null,
+      "language": "en"
+    },
+    {
+      "publisher": "World Factbook",
+      "title": "World Factbook · Tanzania",
+      "published": null,
+      "source_url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/africa/tz.json",
+      "mode": "both",
+      "pages": null,
+      "language": "en"
+    }
+  ],
+  "TLS": [
+    {
+      "publisher": "World Bank",
+      "title": "World Development Indicators · Timor-Leste",
+      "published": "2026-11-11",
+      "source_url": "https://github.com/oopspark/global_view/blob/main/library/files/cd/cdb9f7cbb83c0ed9c6225733560a254c956bc2bd3a7a808c5be81542f5eab2c2.json",
+      "mode": "economy",
+      "pages": null,
+      "language": "en"
+    },
+    {
+      "publisher": "World Factbook",
+      "title": "World Factbook · Timor-Leste",
+      "published": null,
+      "source_url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/east-n-southeast-asia/tt.json",
+      "mode": "both",
+      "pages": null,
+      "language": "en"
+    }
+  ],
+  "TGO": [
+    {
+      "publisher": "World Bank",
+      "title": "World Development Indicators · Togo",
+      "published": "2026-11-11",
+      "source_url": "https://github.com/oopspark/global_view/blob/main/library/files/92/922c6616c6c0fa754c02293c47a8117586dd24bc09e52baa74016666fb20f44c.json",
+      "mode": "economy",
+      "pages": null,
+      "language": "en"
+    },
+    {
+      "publisher": "World Factbook",
+      "title": "World Factbook · Togo",
+      "published": null,
+      "source_url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/africa/to.json",
+      "mode": "both",
+      "pages": null,
+      "language": "en"
+    }
+  ],
+  "TTO": [
+    {
+      "publisher": "World Bank",
+      "title": "World Development Indicators · Trinidad and Tobago",
+      "published": "2026-11-11",
+      "source_url": "https://github.com/oopspark/global_view/blob/main/library/files/6a/6ab30bb5b3522edd87bc50ec2c02f5d02e44dd2e5e79fc298ed9f67a4e5a86ef.json",
+      "mode": "economy",
+      "pages": null,
+      "language": "en"
+    },
+    {
+      "publisher": "World Factbook",
+      "title": "World Factbook · Trinidad and Tobago",
+      "published": null,
+      "source_url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/central-america-n-caribbean/td.json",
+      "mode": "both",
+      "pages": null,
+      "language": "en"
+    }
+  ],
+  "TUN": [
+    {
+      "publisher": "World Bank",
+      "title": "World Development Indicators · Tunisia",
+      "published": "2026-11-11",
+      "source_url": "https://github.com/oopspark/global_view/blob/main/library/files/1a/1afb89a6a63f1eb2a4ec80f967777f11d25e44b622320c1f547c37f0f7465e87.json",
+      "mode": "economy",
+      "pages": null,
+      "language": "en"
+    },
+    {
+      "publisher": "World Factbook",
+      "title": "World Factbook · Tunisia",
+      "published": null,
+      "source_url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/africa/ts.json",
+      "mode": "both",
+      "pages": null,
+      "language": "en"
+    }
+  ],
+  "TUR": [
+    {
+      "publisher": "World Bank",
+      "title": "World Development Indicators · Turkiye",
+      "published": "2026-11-11",
+      "source_url": "https://github.com/oopspark/global_view/blob/main/library/files/11/111c0bcef006b1eae70f054df79992289b303b9f0a75c686b5b10e8d9a46e936.json",
+      "mode": "economy",
+      "pages": null,
+      "language": "en"
+    },
+    {
+      "publisher": "World Factbook",
+      "title": "World Factbook · Turkey",
+      "published": null,
+      "source_url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/middle-east/tu.json",
+      "mode": "both",
+      "pages": null,
+      "language": "en"
+    }
+  ],
+  "UGA": [
+    {
+      "publisher": "World Bank",
+      "title": "World Development Indicators · Uganda",
+      "published": "2026-11-11",
+      "source_url": "https://github.com/oopspark/global_view/blob/main/library/files/61/61b1ef53c6fc72a5d5081a9aa2937fe3e06644e2d76d627d7cb322e7ee755146.json",
+      "mode": "economy",
+      "pages": null,
+      "language": "en"
+    },
+    {
+      "publisher": "World Factbook",
+      "title": "World Factbook · Uganda",
+      "published": null,
+      "source_url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/africa/ug.json",
+      "mode": "both",
+      "pages": null,
+      "language": "en"
+    }
+  ],
+  "UKR": [
+    {
+      "publisher": "World Bank",
+      "title": "World Development Indicators · Ukraine",
+      "published": "2026-11-11",
+      "source_url": "https://github.com/oopspark/global_view/blob/main/library/files/e4/e47035f2898a38b10b18cc6ea5d9daadf10c79247521a79301eec26d9e0d2629.json",
+      "mode": "economy",
+      "pages": null,
+      "language": "en"
+    },
+    {
+      "publisher": "World Factbook",
+      "title": "World Factbook · Ukraine",
+      "published": null,
+      "source_url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/europe/up.json",
+      "mode": "both",
+      "pages": null,
+      "language": "en"
+    }
+  ],
+  "URY": [
+    {
+      "publisher": "World Bank",
+      "title": "World Development Indicators · Uruguay",
+      "published": "2026-11-11",
+      "source_url": "https://github.com/oopspark/global_view/blob/main/library/files/e6/e67f24a5712784b6cc5a2173b95b3f1bddace90e45b252f08b95ef347704cae6.json",
+      "mode": "economy",
+      "pages": null,
+      "language": "en"
+    },
+    {
+      "publisher": "World Factbook",
+      "title": "World Factbook · Uruguay",
+      "published": null,
+      "source_url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/south-america/uy.json",
+      "mode": "both",
+      "pages": null,
+      "language": "en"
+    }
+  ],
+  "VUT": [
+    {
+      "publisher": "World Bank",
+      "title": "World Development Indicators · Vanuatu",
+      "published": "2026-11-11",
+      "source_url": "https://github.com/oopspark/global_view/blob/main/library/files/5a/5a6efdcd835982bcf71ff5be0327a6a82b9222d5c2d37dee38f17670c746874d.json",
+      "mode": "economy",
+      "pages": null,
+      "language": "en"
+    },
+    {
+      "publisher": "World Factbook",
+      "title": "World Factbook · Vanuatu",
+      "published": null,
+      "source_url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/australia-oceania/nh.json",
+      "mode": "both",
+      "pages": null,
+      "language": "en"
+    }
+  ],
+  "PSX": [
+    {
+      "publisher": "World Bank",
+      "title": "World Development Indicators · West Bank and Gaza",
+      "published": "2026-11-11",
+      "source_url": "https://github.com/oopspark/global_view/blob/main/library/files/54/543135959f6d7de68d29c081ac6c772a737b96ce7b867175a3177c61bd5a1012.json",
+      "mode": "economy",
+      "pages": null,
+      "language": "en"
+    },
+    {
+      "publisher": "World Factbook",
+      "title": "World Factbook · Gaza Strip",
+      "published": null,
+      "source_url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/middle-east/gz.json",
+      "mode": "both",
+      "pages": null,
+      "language": "en"
+    },
+    {
+      "publisher": "World Factbook",
+      "title": "World Factbook · West Bank",
+      "published": null,
+      "source_url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/middle-east/we.json",
+      "mode": "both",
+      "pages": null,
+      "language": "en"
+    }
+  ],
+  "YEM": [
+    {
+      "publisher": "World Bank",
+      "title": "World Development Indicators · Yemen, Rep.",
+      "published": "2026-11-11",
+      "source_url": "https://github.com/oopspark/global_view/blob/main/library/files/7a/7ae7483410b50754faa2223a16b950bc4ba31538213e793cd722fb7946a9dd47.json",
+      "mode": "economy",
+      "pages": null,
+      "language": "en"
+    },
+    {
+      "publisher": "World Factbook",
+      "title": "World Factbook · Yemen",
+      "published": null,
+      "source_url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/middle-east/ym.json",
+      "mode": "both",
+      "pages": null,
+      "language": "en"
+    }
+  ],
+  "ZWE": [
+    {
+      "publisher": "World Bank",
+      "title": "World Development Indicators · Zimbabwe",
+      "published": "2026-11-11",
+      "source_url": "https://github.com/oopspark/global_view/blob/main/library/files/7c/7cf24454fac1260eade21d504362db3ac2fd4cd42c12115622b9e9238d97e907.json",
+      "mode": "economy",
+      "pages": null,
+      "language": "en"
+    },
+    {
+      "publisher": "World Factbook",
+      "title": "World Factbook · Zimbabwe",
+      "published": null,
+      "source_url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/africa/zi.json",
+      "mode": "both",
+      "pages": null,
+      "language": "en"
+    }
+  ],
+  "CYN": [
+    {
+      "publisher": "World Factbook",
+      "title": "World Factbook · Cyprus",
+      "published": null,
+      "source_url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/europe/cy.json",
+      "mode": "both",
+      "pages": null,
+      "language": "en"
+    }
+  ],
+  "FLK": [
+    {
+      "publisher": "World Factbook",
+      "title": "World Factbook · Falkland Is.",
+      "published": null,
+      "source_url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/south-america/fk.json",
+      "mode": "both",
+      "pages": null,
+      "language": "en"
+    }
+  ],
+  "ATF": [
+    {
+      "publisher": "World Factbook",
+      "title": "World Factbook · Fr. S. Antarctic Lands",
+      "published": null,
+      "source_url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/antarctica/fs.json",
+      "mode": "both",
+      "pages": null,
+      "language": "en"
+    }
+  ],
+  "SOL": [
+    {
+      "publisher": "World Factbook",
+      "title": "World Factbook · Somalia",
+      "published": null,
+      "source_url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/africa/so.json",
+      "mode": "both",
+      "pages": null,
+      "language": "en"
+    }
+  ],
+  "TWN": [
+    {
+      "publisher": "World Factbook",
+      "title": "World Factbook · Taiwan",
+      "published": null,
+      "source_url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/east-n-southeast-asia/tw.json",
+      "mode": "both",
+      "pages": null,
+      "language": "en"
+    }
+  ],
+  "SAH": [
+    {
+      "publisher": "World Factbook",
+      "title": "World Factbook · W. Sahara",
+      "published": null,
+      "source_url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/africa/wi.json",
+      "mode": "both",
+      "pages": null,
+      "language": "en"
+    }
+  ]
+}
