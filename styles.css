@@ -212,3 +212,34 @@ html:lang(zh) #country { min-width: 0; }
   html:lang(zh) .issue-tabs { gap: .2rem; }
   html:lang(zh) .issue-tabs button { padding-inline: 0; }
 }
+
+:root[data-mode="economy"] {
+  color-scheme: light;
+  background: #fff;
+  color: #101010;
+  --ink: #fff;
+  --paper: #101010;
+  --panel: #f7f7f7;
+  --line: #969696;
+  --muted: #505050;
+  --hover: #e5e5e5;
+}
+[data-mode="economy"] .stage {
+  background-color: #fff;
+  background-image: linear-gradient(90deg, #eee 1px, transparent 1px), linear-gradient(#eee 1px, transparent 1px);
+}
+.toolbar { display: flex; justify-content: space-between; align-items: stretch; gap: .35rem; }
+.mode-switch { display: flex; }
+.mode-switch button { width: auto; height: auto; padding: .2rem 1rem; font-weight: 650; }
+.mode-switch button + button { border-left: none; }
+.mode-switch [aria-pressed="true"] { color: var(--ink); background: var(--paper); }
+.mode-switch kbd { font: inherit; }
+#issues h3 { margin: 1rem 0 0; padding: .4rem .65rem; background: var(--paper); color: var(--ink); font-size: .9rem; }
+#issues ul { padding: 0; list-style: none; }
+@media (max-width: 540px) {
+  .toolbar button { padding-inline: .4rem; font-size: .8rem; }
+  .language-switch { gap: .2rem; }
+}
+@media (max-width: 400px) {
+  .toolbar button { padding-inline: .25rem; font-size: .75rem; }
+}

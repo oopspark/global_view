@@ -164,6 +164,58 @@ let width;
 let height;
 let drag;
 
+let mode = 'politics';
+try {
+  if (localStorage.getItem('global-view-mode') === 'economy') mode = 'economy';
+} catch { /* Storage disabled */ }
+
+const topics = {
+  elections: ['선거·정당', 'Elections & parties', '选举与政党'],
+  diplomacy: ['외교·국제관계', 'Diplomacy', '外交与国际关系'],
+  security: ['안보·분쟁', 'Security & conflicts', '安全与冲突'],
+  government: ['국정·사회', 'Government & society', '政府与社会'],
+  prices: ['물가·금리·환율', 'Prices, rates & currencies', '物价、利率与汇率'],
+  trade: ['무역·통상', 'Trade', '国际贸易'],
+  growth: ['성장·고용·재정', 'Growth, jobs & public finances', '增长、就业与财政'],
+  markets: ['시장·기업', 'Markets & business', '市场与企业'],
+};
+
+function modeName() {
+  return mode === 'politics' ? t('정치', 'Politics', '政治') : t('경제', 'Economy', '经济');
+}
+
+const modeButtons = document.querySelectorAll('[data-mode-button]');
+function applyTheme() {
+  document.documentElement.dataset.mode = mode;
+  for (const button of modeButtons) {
+    button.setAttribute('aria-pressed', String(button.dataset.modeButton === mode));
+  }
+  render();
+}
+
+function switchMode(next) {
+  mode = next;
+  applyTheme();
+  showIssueTab('articles');
+  issuesContent.scrollTop = 0;
+  updateBriefing();
+  updateWeekly();
+  updateCountryReference();
+  try { localStorage.setItem('global-view-mode', mode); } catch { /* Storage disabled */ }
+}
+
+for (const button of modeButtons) {
+  button.addEventListener('click', () => switchMode(button.dataset.modeButton));
+}
+
+document.addEventListener('keydown', (event) => {
+  if (event.defaultPrevented || event.altKey || event.ctrlKey || event.metaKey || event.isComposing ||
+      event.target.closest?.('input, textarea, [contenteditable]')) return;
+  if (!['<', '>', ',', '.'].includes(event.key)) return;
+  event.preventDefault();
+  if (!event.repeat) switchMode(['<', ','].includes(event.key) ? 'politics' : 'economy');
+});
+
 function paint(shape, fill, stroke) {
   context.beginPath();
   path(shape);
@@ -181,21 +233,22 @@ function render() {
   if (!width || !height) return;
   context.clearRect(0, 0, width, height);
   context.lineWidth = 1;
-  paint(sphere, '#171717', '#b0b0b0');
+  const light = mode === 'economy';
+  paint(sphere, light ? '#fcfcfc' : '#171717', light ? '#555' : '#b0b0b0');
   context.lineWidth = .65;
-  for (const country of countries) paint(country, '#363636', '#858585');
-  paint(grid, null, '#adadad52');
+  for (const country of countries) paint(country, light ? '#d5d5d5' : '#363636', light ? '#666' : '#858585');
+  paint(grid, null, light ? '#33333330' : '#adadad52');
   if (!selected) return;
-  paint(selected, '#ededed', '#ffffff');
+  paint(selected, light ? '#191919' : '#ededed', light ? '#000' : '#fff');
   const center = selected.properties.center;
   const facing = projection.invert(projection.translate());
   if (d3.geoDistance(facing, center) < Math.PI / 2) {
     const [x, y] = projection(center);
     context.beginPath();
     context.arc(x, y, 5, 0, Math.PI * 2);
-    context.fillStyle = '#ffffff';
+    context.fillStyle = light ? '#101010' : '#fff';
     context.fill();
-    context.strokeStyle = '#101010';
+    context.strokeStyle = light ? '#fff' : '#101010';
     context.stroke();
   }
 }
@@ -258,7 +311,7 @@ function updateBriefing() {
   renderText(document.querySelector('#calling-codes'), info?.callingCodes?.join(', ') || noData());
   renderText(document.querySelector('#currencies'), info?.currencies
     ?.split(', ').filter(Boolean).map((code) => `${currencyNames.of(code)} (${code})`).join(', ') || noData());
-  document.querySelector('#news').href = newsUrl(name);
+  document.querySelector('#news').href = newsUrl(`${name} ${modeName()}`);
 
   const summary = document.querySelector('#news-summary');
   const list = document.querySelector('#issues');
@@ -270,18 +323,28 @@ function updateBriefing() {
       `尚未收集到有关${name}的报道。`) : t('기사를 불러오는 중입니다.', 'Loading news…', '正在加载新闻…'));
     return;
   }
-  const articles = info.articles.filter(({ publishedAt }) =>
+  const articles = info.articles.filter(({ publishedAt, mode: category }) => category === mode &&
     Date.parse(publishedAt) >= Date.now() - 7 * 86400000);
   const stamp = dateFormat.format(new Date(info.checkedAt));
   renderText(summary, articles.length
-    ? t(`${name} 관련 영문 기사 · 수집 ${stamp} (한국시간)`,
-      `English coverage of ${name} · Updated ${stamp} KST`,
-      `${name}英文报道 · 采集于韩国时间 ${stamp}`)
-    : t(`${name}의 최근 7일 기사가 없습니다. 마지막 확인 ${stamp} (한국시간)`,
-      `No articles for ${name} in the past 7 days. Last checked ${stamp} KST`,
-      `过去7天没有关于${name}的报道。最后检查时间为韩国时间 ${stamp}`));
+    ? t(`${name} ${modeName()} · 영문 기사 ${articles.length}건 · 수집 ${stamp} (한국시간)`,
+      `${name} · ${modeName()} · ${articles.length} articles in English · Updated ${stamp} KST`,
+      `${name}${modeName()} · ${articles.length}篇英文报道 · 采集于韩国时间 ${stamp}`)
+    : t(`최근 7일간 수집된 ${name} ${modeName()} 기사가 없습니다. 마지막 확인 ${stamp} (한국시간)`,
+      `No articles collected for ${name} · ${modeName()} in the past 7 days. Last checked ${stamp} KST`,
+      `过去7天未收集到${name}${modeName()}报道。最后检查时间为韩国时间 ${stamp}`));
 
+  const groups = new Map();
   for (const article of articles) {
+    if (!groups.has(article.topic)) {
+      const section = document.createElement('li');
+      const heading = document.createElement('h3');
+      renderText(heading, t(...topics[article.topic]));
+      const stories = document.createElement('ul');
+      section.append(heading, stories);
+      list.append(section);
+      groups.set(article.topic, stories);
+    }
     const row = document.createElement('li');
     row.className = 'issue';
     const link = document.createElement('a');
@@ -297,7 +360,7 @@ function updateBriefing() {
     if (article.source) meta.append(`${article.source} · `);
     meta.append(time);
     row.append(link, meta);
-    list.append(row);
+    groups.get(article.topic).append(row);
   }
 }
 
@@ -391,6 +454,7 @@ async function load() {
 
 let savedLanguage;
 try { savedLanguage = localStorage.getItem('global-view-language'); } catch { /* Storage disabled */ }
+applyTheme();
 setLanguage(savedLanguage);
 load().catch(() => {
   globeFailed = true;
@@ -430,7 +494,7 @@ document.addEventListener('keydown', (event) => {
   if (!Object.hasOwn(issueKeys, event.key) || issueTabs.hidden || event.defaultPrevented || event.altKey || event.ctrlKey || event.metaKey || event.shiftKey) return;
   const target = event.target;
   if (target.closest?.('input, select, textarea, [contenteditable]')) return;
-  if (target.closest?.('button') && !issueTabs.contains(target) && !target.closest('[data-lang]')) return;
+  if (target.closest?.('button') && !issueTabs.contains(target) && !target.closest('.toolbar')) return;
 
   event.preventDefault();
   const name = issueKeys[event.key];
@@ -444,14 +508,12 @@ function updateCountryReference() {
   const id = selected?.properties.id;
   const name = selected && countryName(selected.properties);
   const data = countryReference?.countries[id];
-  const hadTabs = !issueTabs.hidden;
   issueTabs.hidden = !data;
   const articles = issueViews.articles[1];
-  renderText(document.querySelector('#issues-title'), data ? t(`${name} 국가 분석`, `${name} overview`, `${name}国家分析`) : t('최근 기사', 'Latest news', '最新报道'));
+  renderText(document.querySelector('#issues-title'), name ? `${name} · ${modeName()}` : modeName());
   if (data) {
     articles.setAttribute('role', 'tabpanel');
     articles.setAttribute('aria-labelledby', 'articles-tab');
-    if (!hadTabs) showIssueTab('description');
   } else {
     const focused = document.activeElement;
     const losesFocus = issueTabs.contains(focused) ||
@@ -506,9 +568,10 @@ function updateCountryReference() {
 }
 
 function updateWeekly() {
-  const item = weekly?.countries[selected?.properties.id];
-  document.querySelector('#weekly').hidden = !item;
-  if (!item) return;
+  const item = weekly?.countries[`${selected?.properties.id}:${mode}`];
+  document.querySelector('#weekly').hidden = !item ||
+    Date.parse(weekly.generatedAt) < Date.now() - 7 * 86400000;
+  if (document.querySelector('#weekly').hidden) return;
 
   renderText(document.querySelector('#weekly-summary'), item[locale] || item.summary);
   const stamp = dateFormat.format(new Date(weekly.generatedAt));

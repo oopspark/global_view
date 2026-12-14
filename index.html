@@ -5,19 +5,25 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>글로벌뷰 | 세계 이슈 탐색</title>
   <meta name="description" content="지구본을 돌려 국가별 주요 이슈와 최신 뉴스를 탐색하세요.">
-  <link rel="stylesheet" href="./styles.css?v=pinyin">
+  <link rel="stylesheet" href="./styles.css?v=modes">
   <script defer src="./assets/d3.min.js"></script>
   <script defer src="./assets/translations.js?v=languages"></script>
   <script defer src="./assets/pinyin-pro.min.js"></script>
-  <script defer src="./app.js?v=pinyin"></script>
+  <script defer src="./app.js?v=modes"></script>
 </head>
 <body>
   <main>
+    <header class="toolbar">
+      <nav class="mode-switch" aria-label="이슈 모드" data-en="Issue mode" data-zh="主题模式">
+        <button type="button" data-mode-button="politics" aria-keyshortcuts="Shift+Comma"><kbd>&lt;</kbd> <span data-en="Politics" data-zh="政治">정치</span></button>
+        <button type="button" data-mode-button="economy" aria-keyshortcuts="Shift+Period"><span data-en="Economy" data-zh="经济">경제</span> <kbd>&gt;</kbd></button>
+      </nav>
     <nav class="language-switch" aria-label="언어 선택" data-en="Language" data-zh="选择语言">
       <button type="button" data-lang="ko" lang="ko" aria-keyshortcuts="K">K 한국어</button>
       <button type="button" data-lang="en" lang="en" aria-keyshortcuts="E">E English</button>
       <button type="button" data-lang="zh" lang="zh-Hans" aria-keyshortcuts="C">C <span id="zh-label">中文</span></button>
     </nav>
+    </header>
     <div class="layout">
       <div class="left-column">
         <section class="map" aria-label="세계 지구본" data-en="World globe" data-zh="世界地球仪">
@@ -60,7 +66,7 @@
         <div id="issue-tabs" class="issue-tabs" role="tablist" aria-label="국가 분석" data-en="Country analysis" data-zh="国家分析" hidden>
           <button type="button" id="description-tab" role="tab" aria-keyshortcuts="1" aria-selected="false" aria-controls="description"><kbd>1</kbd> <span data-en="Overview" data-zh="国家概况">국가 설명</span></button>
           <button type="button" id="risk-tab" role="tab" aria-keyshortcuts="2" aria-selected="false" aria-controls="risk"><kbd>2</kbd> <span data-en="Risk" data-zh="国家风险">국가위험</span></button>
-          <button type="button" id="articles-tab" role="tab" aria-keyshortcuts="3" aria-selected="true" aria-controls="articles"><kbd>3</kbd> <span data-en="Latest news" data-zh="最新报道">최근 기사</span></button>
+          <button type="button" id="articles-tab" role="tab" aria-keyshortcuts="3" aria-selected="true" aria-controls="articles"><kbd>3</kbd> <span data-en="Issues" data-zh="要闻">주요 이슈</span></button>
         </div>
         <div class="issues-content" tabindex="0" role="region" aria-labelledby="issues-title">
           <section id="description" class="analysis-content" role="tabpanel" aria-labelledby="description-tab" hidden>

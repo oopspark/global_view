@@ -1,7 +1,7 @@
 {
   "generatedAt": "2026-12-09T03:13:51.963705+00:00",
   "countries": {
-    "KOR": {
+    "KOR:economy": {
       "summary": "아시아개발은행(ADB)이 AI 수요에 따른 반도체 수출 호조와 설비 투자 확대를 반영해 한국의 2026년 성장률 전망을 3.2%에서 3.8%로 올렸습니다. 2027년 성장률은 3.2%로 전망했습니다.",
       "articles": [
         {
@@ -18,22 +18,29 @@
       "en": "The Asian Development Bank raised its 2026 growth forecast for South Korea from 3.2% to 3.8%, citing AI-driven chip exports and increased capital spending. It forecasts 3.2% growth in 2027.",
       "zh": "亚洲开发银行将韩国2026年经济增长预期从3.2%上调至3.8%，原因是人工智能需求带动半导体出口和设备投资增长。预计2027年增长3.2%。"
     },
-    "USA": {
-      "summary": "미국 의회에서는 연방정부 예산 시한을 앞두고 상·하원 공화당이 서로 다른 방안을 추진하며 셧다운 우려가 나왔습니다. 물가 압력이 남은 가운데 시장은 연준의 12월 금리 결정을 주시하고 있습니다.",
+    "USA:politics": {
       "articles": [
         {
           "title": "미 의회 상·하원, 셧다운 방지를 위한 별도 방안 추진",
           "source": "AP",
           "url": "https://apnews.com/article/516ec15186510b1d87525d4340ddf67c"
-        },
+        }
+      ],
+      "summary": "미국 의회에서는 연방정부 예산 시한을 앞두고 상·하원 공화당이 서로 다른 방안을 추진하며 셧다운 우려가 나왔습니다.",
+      "en": "As the federal funding deadline nears, competing Republican plans in the House and Senate have raised concerns about a shutdown.",
+      "zh": "美国联邦预算期限临近，参众两院共和党人推动不同方案，引发政府停摆担忧。"
+    },
+    "USA:economy": {
+      "articles": [
         {
           "title": "미 연준 회의를 앞두고 금리 인상 전망",
           "source": "Reuters",
           "url": "https://www.investing.com/news/commodities-news/morning-bid-failure-to-launch-5073221"
         }
       ],
-      "en": "As the federal funding deadline nears, competing Republican plans in the House and Senate have raised concerns about a shutdown. Markets are watching the Fed’s December rate decision amid lingering inflation pressure.",
-      "zh": "美国联邦预算期限临近，参众两院共和党人推动不同方案，引发政府停摆担忧。通胀压力犹存，市场关注美联储12月利率决定。"
+      "summary": "물가 압력이 남은 가운데 시장은 연준의 12월 금리 결정을 주시하고 있습니다.",
+      "en": "Markets are watching the Fed’s December rate decision amid lingering inflation pressure.",
+      "zh": "通胀压力犹存，市场关注美联储12月利率决定"
     }
   }
 }

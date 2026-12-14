@@ -5,6 +5,7 @@ from datetime import datetime, timedelta, timezone
 from email.utils import parsedate_to_datetime
 import json
 from pathlib import Path
+import re
 import sqlite3
 from urllib.parse import urlencode, urlsplit
 from urllib.request import Request, urlopen
@@ -19,6 +20,39 @@ POPULATION_URL = (
 NOW = datetime.now(timezone.utc)
 CUTOFF = NOW - timedelta(days=7)
 PROFILE_FIELDS = ('subregion', 'area', 'languages', 'callingCodes')
+
+
+# Rank specific economic signals ahead of mentions of officials in the same title.
+TOPICS = {
+    'prices': r'inflation|deflation|consumer prices?|cost of living|cpi|interest rates?|rate (?:hikes?|cuts?|decision)|central banks?|monetary|fed(?:eral reserve)?|ecb|boj|yields?|currenc\w+|exchange rates?|forex|dollar|yen|yuan|won falls|won rises',
+    'trade': r'trade|tariffs?|exports?|imports?|supply chains?|commerce|customs duties|free trade|trade deals?',
+    'growth': r'econom\w+|gdp|recession|growth forecasts?|jobless\w*|unemployment|labor market|labour market|payrolls?|wages?|fiscal|debt|tax(?:es|ation)?|deficit|retail sales|pmi|imf|world bank',
+    'markets': r'stocks?|stockholders?|bonds?|equities|invest\w+|banking|(?<!west )banks?|shares|ipo|finance|financial|merger\w*|acquisition\w*|earnings|revenues?|profits?|business\w*|manufactur(?:ing|ers?)|share consolidation|dividends?|oil prices?|gas prices?|crude|semiconductors?|chipmakers?|kospi|nasdaq|nikkei|ftse|wall street|markets',
+    'elections': r'elect(?:ed|ion\w*|oral|orate|s)?|ballots?|vot(?:e|es|ed|ing|ers?)|polls?|referendum|opposition|ruling party|coalition|democrats?|republicans?|campaign trail',
+    'diplomacy': r'diploma\w*|summit\w*|envoys?|ambassadors?|embass\w+|foreign (?:policy|affairs|minister)|bilateral|apec|state visits?|foreign aid|meets? (?:the )?(?:\w+ )?pm|treat(?:y|ies)|sanctions?|relations|alliance|negotiations?|peace talks|united nations|nato|geopolit\w*|g20|g7',
+    'security': r'denuclearization|nuclear threat|submarines?|ceasefire|conflict|invasion|military|defen[cs]e|war|troops?|army|missiles?|airstrikes?|border dispute|security council|armed forces|coup|peacekeeping',
+    'government': r'politic\w*|president\w*|ministers?|govt|government\w*|parliament\w*|congress\w*|senat\w*|lawmakers?|legislat\w*|cabinet|supreme court|constitution\w*|impeach\w*|democracy|protests?|human rights|corruption|prosecutors?|resignation|chancellor|white house|national assembly|budget|shutdown|martial law|dictator\w*|prime minister',
+}
+ECONOMY = {'prices', 'trade', 'growth', 'markets'}
+RULES = {topic: re.compile(rf'\b(?:{pattern})\b', re.I) for topic, pattern in TOPICS.items()}
+
+
+def classify(title):
+    if re.search(r'\b(?:world cup|football|soccer|cricket|olympics|nba|fifa|premier league|tennis|baseball|transfer market)\b', title, re.I):
+        return None
+    for topic, rule in RULES.items():
+        if rule.search(title):
+            return ('economy' if topic in ECONOMY else 'politics', topic)
+    return None
+
+
+def select_articles(articles):
+    counts = {'politics': 0, 'economy': 0}
+    for article in sorted(articles, key=lambda row: row[-1], reverse=True):
+        classification = classify(article[0])
+        if classification and counts[classification[0]] < 8:
+            counts[classification[0]] += 1
+            yield article
 
 
 def download(url):
@@ -44,11 +78,11 @@ def collect_articles(country):
             continue
         if source and title.endswith(f' - {source}'):
             title = title[:-(len(source) + 3)]
-        key = ' '.join(title.casefold().split())
+        key = ' '.join(re.sub(r'\s*\[image \d+ of \d+\]$', '', title.casefold()).split())
         article = (title, source, url, published.isoformat())
         if key not in articles or article[-1] > articles[key][-1]:
             articles[key] = article
-    return sorted(articles.values(), key=lambda article: article[-1], reverse=True)[:8]
+    return list(select_articles(articles.values()))
 
 
 def collect_profiles(countries):

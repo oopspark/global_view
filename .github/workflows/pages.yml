@@ -39,8 +39,8 @@ jobs:
         uses: actions/cache/restore@v4
         with:
           path: assets/weekly.json
-          key: global-view-weekly-v2-${{ github.run_id }}-${{ github.run_attempt }}
-          restore-keys: global-view-weekly-v2-
+          key: global-view-weekly-v3-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: global-view-weekly-v3-
       - name: Check weekly summary configuration
         id: weekly
         if: github.event.schedule == '43 0 * * 1' || inputs.refresh_weekly == true
@@ -81,7 +81,7 @@ jobs:
         uses: actions/cache/save@v4
         with:
           path: assets/weekly.json
-          key: global-view-weekly-v2-${{ github.run_id }}-${{ github.run_attempt }}
+          key: global-view-weekly-v3-${{ github.run_id }}-${{ github.run_attempt }}
       - name: Prepare static files
         run: |
           mkdir _site
