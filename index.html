@@ -5,9 +5,9 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>글로벌뷰 | 세계 이슈 탐색</title>
   <meta name="description" content="지구본을 돌려 국가별 주요 이슈와 최신 뉴스를 탐색하세요.">
-  <link rel="stylesheet" href="./styles.css?v=readable-spacing">
+  <link rel="stylesheet" href="./styles.css?v=flags">
   <script defer src="./assets/d3.min.js"></script>
-  <script defer src="./app.js?v=monochrome"></script>
+  <script defer src="./app.js?v=flags"></script>
 </head>
 <body>
   <main>
@@ -31,7 +31,7 @@
         <section class="panel country-profile" tabindex="0" aria-label="선택한 국가 정보">
           <div class="country-heading" aria-live="polite">
             <p id="region"></p>
-            <h2 id="country-name">대한민국</h2>
+            <h2><img class="country-flag" src="./assets/flags/KOR.svg" alt=""><span id="country-name">대한민국</span></h2>
             <p id="english-name">South Korea</p>
           </div>
           <dl class="facts">
@@ -48,7 +48,7 @@
       <aside class="panel issues-panel" aria-labelledby="issues-title">
         <div class="issues-header">
           <h2 id="issues-title" class="issues-title">최근 기사</h2>
-          <label for="country">국가 선택 <select id="country" disabled></select></label>
+          <label for="country">국가 선택 <img class="country-flag" src="./assets/flags/KOR.svg" alt=""><select id="country" disabled></select></label>
         </div>
         <div id="issue-tabs" class="issue-tabs" role="tablist" aria-label="국가 분석" hidden>
           <button type="button" id="description-tab" role="tab" aria-keyshortcuts="1" aria-selected="false" aria-controls="description"><kbd>1</kbd> 국가 설명</button>

@@ -111,6 +111,9 @@ function selectCountry(country) {
   selected = country;
   const { id, center: [lon, lat], name, english, region } = country.properties;
   selector.value = id;
+  for (const flag of document.querySelectorAll(".country-flag")) {
+    flag.src = `./assets/flags/${id}.svg`;
+  }
   projection.rotate([-lon, -lat, 0]);
   document.querySelector('#region').textContent = regions[region] || region;
   document.querySelector('#country-name').textContent = name;

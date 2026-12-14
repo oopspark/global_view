@@ -65,6 +65,7 @@ button { width: 2.45rem; height: 2.45rem; color: var(--paper); border: 1px solid
 button:hover { background: var(--hover); }
 .panel { padding: clamp(.8rem, 2vw, 1.6rem); background: var(--panel); }
 .country-heading { padding-bottom: 1.25rem; border-bottom: 3px double var(--line); }
+.country-flag { width: 1.35em; height: 1em; object-fit: contain; vertical-align: -.1em; margin-right: .35em; }
 .country-heading p { margin: 0; color: var(--muted); }
 #region { color: var(--paper); font-size: .875rem; }
 h2 { margin: .3rem 0; font-size: clamp(2rem, 5vw, 3rem); letter-spacing: -.045em; }
