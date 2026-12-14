@@ -234,9 +234,9 @@ function render() {
   context.clearRect(0, 0, width, height);
   context.lineWidth = 1;
   const light = mode === 'economy';
-  paint(sphere, light ? '#fcfcfc' : '#171717', light ? '#555' : '#b0b0b0');
+  paint(sphere, light ? '#c2c2c2' : '#171717', light ? '#555' : '#b0b0b0');
   context.lineWidth = .65;
-  for (const country of countries) paint(country, light ? '#d5d5d5' : '#363636', light ? '#666' : '#858585');
+  for (const country of countries) paint(country, light ? '#929292' : '#363636', light ? '#484848' : '#858585');
   paint(grid, null, light ? '#33333330' : '#adadad52');
   if (!selected) return;
   paint(selected, light ? '#191919' : '#ededed', light ? '#000' : '#fff');

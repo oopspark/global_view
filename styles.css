@@ -215,18 +215,18 @@ html:lang(zh) #country { min-width: 0; }
 
 :root[data-mode="economy"] {
   color-scheme: light;
-  background: #fff;
+  background: #ababab;
   color: #101010;
-  --ink: #fff;
+  --ink: #cdcdcd;
   --paper: #101010;
-  --panel: #f7f7f7;
-  --line: #969696;
-  --muted: #505050;
-  --hover: #e5e5e5;
+  --panel: #bcbcbc;
+  --line: #606060;
+  --muted: #303030;
+  --hover: #a8a8a8;
 }
 [data-mode="economy"] .stage {
-  background-color: #fff;
-  background-image: linear-gradient(90deg, #eee 1px, transparent 1px), linear-gradient(#eee 1px, transparent 1px);
+  background-color: #b3b3b3;
+  background-image: linear-gradient(90deg, #a6a6a6 1px, transparent 1px), linear-gradient(#a6a6a6 1px, transparent 1px);
 }
 .toolbar { display: flex; justify-content: space-between; align-items: stretch; gap: .35rem; }
 .mode-switch { display: flex; }
