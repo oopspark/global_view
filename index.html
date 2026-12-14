@@ -5,98 +5,104 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>글로벌뷰 | 세계 이슈 탐색</title>
   <meta name="description" content="지구본을 돌려 국가별 주요 이슈와 최신 뉴스를 탐색하세요.">
-  <link rel="stylesheet" href="./styles.css?v=flags">
+  <link rel="stylesheet" href="./styles.css?v=languages">
   <script defer src="./assets/d3.min.js"></script>
-  <script defer src="./app.js?v=flags"></script>
+  <script defer src="./assets/translations.js?v=languages"></script>
+  <script defer src="./app.js?v=languages"></script>
 </head>
 <body>
   <main>
+    <nav class="language-switch" aria-label="언어 선택" data-en="Language" data-zh="选择语言">
+      <button type="button" data-lang="ko" lang="ko" aria-keyshortcuts="K">K 한국어</button>
+      <button type="button" data-lang="en" lang="en" aria-keyshortcuts="E">E English</button>
+      <button type="button" data-lang="zh" lang="zh-Hans" aria-keyshortcuts="C">C 中文</button>
+    </nav>
     <div class="layout">
       <div class="left-column">
-        <section class="map" aria-label="세계 지구본">
+        <section class="map" aria-label="세계 지구본" data-en="World globe" data-zh="世界地球仪">
           <div class="stage" id="stage">
-            <canvas id="globe" tabindex="0" aria-label="인터랙티브 지구본" aria-describedby="controls"></canvas>
+            <canvas id="globe" tabindex="0" aria-label="인터랙티브 지구본" data-en="Interactive globe" data-zh="互动地球仪" aria-describedby="controls"></canvas>
             <p id="status" role="status">지구본을 불러오는 중입니다.</p>
           </div>
           <div class="map-footer">
-            <p id="controls">지구본 클릭 · 드래그 회전 · 방향키로 국가 이동</p>
-            <div class="arrows" role="group" aria-label="국가 이동">
-              <button type="button" data-direction="ArrowLeft" aria-label="왼쪽 국가">←</button>
-              <button type="button" data-direction="ArrowUp" aria-label="위쪽 국가">↑</button>
-              <button type="button" data-direction="ArrowDown" aria-label="아래쪽 국가">↓</button>
-              <button type="button" data-direction="ArrowRight" aria-label="오른쪽 국가">→</button>
+            <p id="controls"><span data-en="Click to select · Drag to rotate · Arrows to navigate" data-zh="点击选择 · 拖动旋转 · 方向键切换国家">지구본 클릭 · 드래그 회전 · 방향키로 국가 이동</span></p>
+            <div class="arrows" role="group" aria-label="국가 이동" data-en="Navigate countries" data-zh="切换国家">
+              <button type="button" data-direction="ArrowLeft" aria-label="왼쪽 국가" data-en="Country to the left" data-zh="左侧国家">←</button>
+              <button type="button" data-direction="ArrowUp" aria-label="위쪽 국가" data-en="Country above" data-zh="上方国家">↑</button>
+              <button type="button" data-direction="ArrowDown" aria-label="아래쪽 국가" data-en="Country below" data-zh="下方国家">↓</button>
+              <button type="button" data-direction="ArrowRight" aria-label="오른쪽 국가" data-en="Country to the right" data-zh="右侧国家">→</button>
             </div>
           </div>
         </section>
-        <section class="panel country-profile" tabindex="0" aria-label="선택한 국가 정보">
+        <section class="panel country-profile" tabindex="0" aria-label="선택한 국가 정보" data-en="Selected country" data-zh="所选国家信息">
           <div class="country-heading" aria-live="polite">
             <p id="region"></p>
             <h2><img class="country-flag" src="./assets/flags/KOR.svg" alt=""><span id="country-name">대한민국</span></h2>
             <p id="english-name">South Korea</p>
           </div>
           <dl class="facts">
-            <div><dt>세부 지역</dt><dd id="subregion">—</dd></div>
-            <div><dt>수도</dt><dd id="capital">—</dd></div>
-            <div><dt>인구</dt><dd id="population">—</dd></div>
-            <div><dt>면적</dt><dd id="area">—</dd></div>
-            <div><dt>사용 언어</dt><dd id="languages">—</dd></div>
-            <div><dt>국제전화</dt><dd id="calling-codes">—</dd></div>
-            <div><dt>통화</dt><dd id="currencies">—</dd></div>
+            <div><dt><span data-en="Subregion" data-zh="分区">세부 지역</span></dt><dd id="subregion">—</dd></div>
+            <div><dt><span data-en="Capital" data-zh="首都">수도</span></dt><dd id="capital">—</dd></div>
+            <div><dt><span data-en="Population" data-zh="人口">인구</span></dt><dd id="population">—</dd></div>
+            <div><dt><span data-en="Area" data-zh="面积">면적</span></dt><dd id="area">—</dd></div>
+            <div><dt><span data-en="Languages" data-zh="语言">사용 언어</span></dt><dd id="languages">—</dd></div>
+            <div><dt><span data-en="Dial code" data-zh="区号">국제전화</span></dt><dd id="calling-codes">—</dd></div>
+            <div><dt><span data-en="Currency" data-zh="货币">통화</span></dt><dd id="currencies">—</dd></div>
           </dl>
         </section>
       </div>
       <aside class="panel issues-panel" aria-labelledby="issues-title">
         <div class="issues-header">
           <h2 id="issues-title" class="issues-title">최근 기사</h2>
-          <label for="country">국가 선택 <img class="country-flag" src="./assets/flags/KOR.svg" alt=""><select id="country" disabled></select></label>
+          <label for="country"><span data-en="Country" data-zh="选择国家">국가 선택</span> <img class="country-flag" src="./assets/flags/KOR.svg" alt=""><select id="country" disabled></select></label>
         </div>
-        <div id="issue-tabs" class="issue-tabs" role="tablist" aria-label="국가 분석" hidden>
-          <button type="button" id="description-tab" role="tab" aria-keyshortcuts="1" aria-selected="false" aria-controls="description"><kbd>1</kbd> 국가 설명</button>
-          <button type="button" id="risk-tab" role="tab" aria-keyshortcuts="2" aria-selected="false" aria-controls="risk"><kbd>2</kbd> 국가위험</button>
-          <button type="button" id="articles-tab" role="tab" aria-keyshortcuts="3" aria-selected="true" aria-controls="articles"><kbd>3</kbd> 최근 기사</button>
+        <div id="issue-tabs" class="issue-tabs" role="tablist" aria-label="국가 분석" data-en="Country analysis" data-zh="国家分析" hidden>
+          <button type="button" id="description-tab" role="tab" aria-keyshortcuts="1" aria-selected="false" aria-controls="description"><kbd>1</kbd> <span data-en="Overview" data-zh="国家概况">국가 설명</span></button>
+          <button type="button" id="risk-tab" role="tab" aria-keyshortcuts="2" aria-selected="false" aria-controls="risk"><kbd>2</kbd> <span data-en="Risk" data-zh="国家风险">국가위험</span></button>
+          <button type="button" id="articles-tab" role="tab" aria-keyshortcuts="3" aria-selected="true" aria-controls="articles"><kbd>3</kbd> <span data-en="Latest news" data-zh="最新报道">최근 기사</span></button>
         </div>
         <div class="issues-content" tabindex="0" role="region" aria-labelledby="issues-title">
           <section id="description" class="analysis-content" role="tabpanel" aria-labelledby="description-tab" hidden>
-            <h3>주요 역사</h3>
+            <h3><span data-en="History" data-zh="主要历史">주요 역사</span></h3>
             <p id="country-history"></p>
-            <h3>정치 제도</h3>
+            <h3><span data-en="Government" data-zh="政治制度">정치 제도</span></h3>
             <p id="country-politics"></p>
-            <h3>경제 제도와 구조</h3>
+            <h3><span data-en="Economic system and structure" data-zh="经济制度与结构">경제 제도와 구조</span></h3>
             <p id="country-economy"></p>
-            <a id="description-source" target="_blank" rel="noopener noreferrer" hidden>CIA World Factbook 아카이브</a>
+            <a id="description-source" target="_blank" rel="noopener noreferrer" hidden><span data-en="CIA World Factbook archive" data-zh="美国中央情报局《世界概况》档案">CIA World Factbook 아카이브</span></a>
           </section>
           <section id="risk" class="analysis-content" role="tabpanel" aria-labelledby="risk-tab" hidden>
-            <h3>OECD 수출신용 국가위험분류</h3>
+            <h3><span data-en="OECD export credit risk classification" data-zh="经合组织出口信用国家风险分类">OECD 수출신용 국가위험분류</span></h3>
             <p id="country-rating" class="risk-rating"></p>
             <p id="risk-note" class="analysis-note"></p>
-            <a id="oecd-source" href="https://www.oecd.org/content/dam/oecd/en/topics/policy-sub-issues/country-risk-classification/cre-crc-current-english.pdf" target="_blank" rel="noopener noreferrer">OECD 분류표</a>
-            <h3>대외결제·물가 지표</h3>
+            <a id="oecd-source" href="https://www.oecd.org/content/dam/oecd/en/topics/policy-sub-issues/country-risk-classification/cre-crc-current-english.pdf" target="_blank" rel="noopener noreferrer"><span data-en="OECD classifications" data-zh="经合组织分类表">OECD 분류표</span></a>
+            <h3><span data-en="External payments and prices" data-zh="对外支付与物价指标">대외결제·물가 지표</span></h3>
             <dl class="risk-indicators">
-              <div><dt><a href="https://data.worldbank.org/indicator/FI.RES.TOTL.MO">총보유액의 수입 충당 기간</a></dt><dd id="risk-reserves"></dd></div>
-              <div><dt><a href="https://data.worldbank.org/indicator/DT.DOD.DECT.GN.ZS">대외채무 / 국민총소득</a></dt><dd id="risk-external-debt"></dd></div>
-              <div><dt><a href="https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG">소비자물가 상승률</a></dt><dd id="risk-inflation"></dd></div>
+              <div><dt><a href="https://data.worldbank.org/indicator/FI.RES.TOTL.MO"><span data-en="Import cover of total reserves" data-zh="总储备可支付的进口月数">총보유액의 수입 충당 기간</span></a></dt><dd id="risk-reserves"></dd></div>
+              <div><dt><a href="https://data.worldbank.org/indicator/DT.DOD.DECT.GN.ZS"><span data-en="External debt / GNI" data-zh="外债 / 国民总收入">대외채무 / 국민총소득</span></a></dt><dd id="risk-external-debt"></dd></div>
+              <div><dt><a href="https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG"><span data-en="Consumer price inflation" data-zh="消费价格涨幅">소비자물가 상승률</span></a></dt><dd id="risk-inflation"></dd></div>
             </dl>
-            <p class="analysis-note">공개 지표는 무역보험 사전 검토용입니다. 거래 전에는 국별 인수방침, 송금·환전 제한, 제재 여부와 수입자 신용을 확인하세요.</p>
+            <p class="analysis-note"><span data-en="These indicators support preliminary trade insurance reviews. Before trading, check country underwriting policies, transfer and exchange restrictions, sanctions and importer credit." data-zh="公开指标仅供贸易保险初审参考。交易前请核实各国承保政策、汇款及换汇限制、制裁情况和进口商信用。">공개 지표는 무역보험 사전 검토용입니다. 거래 전에는 국별 인수방침, 송금·환전 제한, 제재 여부와 수입자 신용을 확인하세요.</span></p>
             <div class="risk-links">
-              <a href="https://ksight.ksure.or.kr/platform/guide" target="_blank" rel="noopener noreferrer">K-Sight 국가·시장 정보 안내</a>
-              <a href="https://www.ksure.or.kr/rh-kr/cntnts/i-113/web.do" target="_blank" rel="noopener noreferrer">K-SURE 국외기업 신용조사</a>
+              <a href="https://ksight.ksure.or.kr/platform/guide" target="_blank" rel="noopener noreferrer"><span data-en="K-Sight country and market guide" data-zh="K-Sight 国家与市场指南">K-Sight 국가·시장 정보 안내</span></a>
+              <a href="https://www.ksure.or.kr/rh-kr/cntnts/i-113/web.do" target="_blank" rel="noopener noreferrer"><span data-en="K-SURE overseas credit checks" data-zh="K-SURE 海外企业信用调查">K-SURE 국외기업 신용조사</span></a>
             </div>
           </section>
           <section id="articles">
             <div id="weekly" class="weekly" hidden>
-              <h3>주간 이슈 요약</h3>
+              <h3><span data-en="Weekly highlights" data-zh="每周要闻">주간 이슈 요약</span></h3>
               <p id="weekly-summary"></p>
               <p id="weekly-date"></p>
               <ul id="weekly-sources"></ul>
             </div>
             <p id="news-summary" aria-live="polite"></p>
             <ul id="issues"></ul>
-            <a id="news" class="news" href="https://news.google.com/" target="_blank" rel="noopener noreferrer">Google 뉴스에서 최신 기사 보기</a>
+            <a id="news" class="news" href="https://news.google.com/" target="_blank" rel="noopener noreferrer"><span data-en="Read more on Google News" data-zh="在 Google 新闻查看更多报道">Google 뉴스에서 최신 기사 보기</span></a>
           </section>
         </div>
       </aside>
     </div>
-    <footer>데이터 <a href="https://www.naturalearthdata.com/">Natural Earth</a> · <a href="https://github.com/mledoze/countries">Countries</a> · <a href="https://data.worldbank.org/indicator/SP.POP.TOTL">세계은행</a> · <a href="https://news.google.com/">Google 뉴스</a></footer>
+    <footer><span data-en="Data" data-zh="数据">데이터</span> <a href="https://www.naturalearthdata.com/">Natural Earth</a> · <a href="https://github.com/mledoze/countries">Countries</a> · <a href="https://data.worldbank.org/indicator/SP.POP.TOTL"><span data-en="World Bank" data-zh="世界银行">세계은행</span></a> · <a href="https://news.google.com/"><span data-en="Google News" data-zh="Google 新闻">Google 뉴스</span></a></footer>
   </main>
 </body>
 </html>

@@ -36,7 +36,7 @@ main {
   margin: 0 auto;
   padding: clamp(.85rem, 2.6vh, 1.5rem) 0;
   display: grid;
-  grid-template-rows: minmax(0, 1fr) auto;
+  grid-template-rows: auto minmax(0, 1fr) auto;
   gap: .85rem;
 }
 label { display: flex; align-items: center; gap: .75rem; color: var(--muted); font-size: .9rem; }
@@ -174,3 +174,12 @@ footer { text-align: right; }
 .risk-indicators div { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .2rem .8rem; }
 .risk-indicators dd { margin: 0; }
 .weekly h3 { margin: 0 0 .4rem; font-size: 1rem; }
+
+.language-switch { display: flex; justify-content: flex-end; gap: .4rem; }
+.language-switch button { width: auto; height: 2rem; padding: 0 .7rem; font-size: .875rem; }
+.language-switch [aria-pressed="true"] { color: var(--ink); background: var(--paper); }
+:lang(en) .facts div { grid-template-columns: 5.25rem minmax(0, 1fr); }
+@media (max-width: 480px) {
+  .language-switch { justify-content: center; }
+  .issue-tabs button { font-size: .76rem; }
+}

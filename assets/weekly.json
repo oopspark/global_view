@@ -14,7 +14,9 @@
           "source": "SBS",
           "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008884521"
         }
-      ]
+      ],
+      "en": "The Asian Development Bank raised its 2026 growth forecast for South Korea from 3.2% to 3.8%, citing AI-driven chip exports and increased capital spending. It forecasts 3.2% growth in 2027.",
+      "zh": "亚洲开发银行将韩国2026年经济增长预期从3.2%上调至3.8%，原因是人工智能需求带动半导体出口和设备投资增长。预计2027年增长3.2%。"
     },
     "USA": {
       "summary": "미국 의회에서는 연방정부 예산 시한을 앞두고 상·하원 공화당이 서로 다른 방안을 추진하며 셧다운 우려가 나왔습니다. 물가 압력이 남은 가운데 시장은 연준의 12월 금리 결정을 주시하고 있습니다.",
@@ -29,7 +31,9 @@
           "source": "Reuters",
           "url": "https://www.investing.com/news/commodities-news/morning-bid-failure-to-launch-5073221"
         }
-      ]
+      ],
+      "en": "As the federal funding deadline nears, competing Republican plans in the House and Senate have raised concerns about a shutdown. Markets are watching the Fed’s December rate decision amid lingering inflation pressure.",
+      "zh": "美国联邦预算期限临近，参众两院共和党人推动不同方案，引发政府停摆担忧。通胀压力犹存，市场关注美联储12月利率决定。"
     }
   }
 }

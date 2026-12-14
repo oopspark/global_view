@@ -1,18 +1,41 @@
 {
   "type": "object",
   "additionalProperties": false,
-  "required": ["countries"],
+  "required": [
+    "countries"
+  ],
   "properties": {
     "countries": {
       "type": "array",
       "items": {
         "type": "object",
         "additionalProperties": false,
-        "required": ["code", "summary", "articleIds"],
+        "required": [
+          "code",
+          "summary",
+          "articleIds",
+          "en",
+          "zh"
+        ],
         "properties": {
-          "code": {"type": "string"},
-          "summary": {"type": "string"},
-          "articleIds": {"type": "array", "items": {"type": "integer"}}
+          "code": {
+            "type": "string"
+          },
+          "summary": {
+            "type": "string"
+          },
+          "articleIds": {
+            "type": "array",
+            "items": {
+              "type": "integer"
+            }
+          },
+          "en": {
+            "type": "string"
+          },
+          "zh": {
+            "type": "string"
+          }
         }
       }
     }

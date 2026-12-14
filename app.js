@@ -4,6 +4,7 @@ const regions = {
   Oceania: '오세아니아', Antarctica: '남극', 'Seven seas (open ocean)': '해외 영토',
 };
 const subregions = {
+  'Central Europe': '중부 유럽', 'Southeast Europe': '동남유럽',
   'Central Asia': '중앙아시아', 'Eastern Asia': '동아시아',
   'South-Eastern Asia': '동남아시아', 'Southern Asia': '남아시아', 'Western Asia': '서아시아',
   'Eastern Europe': '동유럽', 'Northern Europe': '북유럽',
@@ -43,12 +44,91 @@ const issueViews = {
 };
 const issueKeys = { '1': 'description', '2': 'risk', '3': 'articles' };
 let briefingError = false;
-const dateFormat = new Intl.DateTimeFormat('ko-KR', {
-  dateStyle: 'medium', timeStyle: 'short', timeZone: 'Asia/Seoul',
+let locale = 'ko';
+let dateFormat, numberFormat, languageNames, currencyNames;
+let globeFailed = false;
+const languageKeys = { KeyK: 'ko', KeyE: 'en', KeyC: 'zh' };
+const languageButtons = document.querySelectorAll('[data-lang]');
+const labels = document.querySelectorAll('[data-en]');
+for (const label of labels) {
+  label.dataset.ko = label.getAttribute('aria-label') ?? label.textContent;
+}
+
+function t(ko, en, zh) {
+  return { ko, en, zh }[locale];
+}
+
+function countryName({ id, name, english }) {
+  return t(name, english, chineseNames[id] || english);
+}
+
+function regionName(region) {
+  if (!region) return noData();
+  return t(regions[region] || subregions[region] || region, region, chineseRegions[region] || region);
+}
+
+function noData() {
+  return t('자료 없음', 'No data', '暂无数据');
+}
+
+function refreshOptions() {
+  const collator = new Intl.Collator(locale);
+  const names = countries.map(({ properties }) => [countryName(properties), properties.id]);
+  names.sort(([a], [b]) => collator.compare(a, b));
+  selector.replaceChildren(...names.map(([name, id]) => new Option(name, id)));
+  if (selected) selector.value = selected.properties.id;
+}
+
+function updateStatus() {
+  status.textContent = globeFailed
+    ? t('지구본 데이터를 불러오지 못했습니다. 페이지를 새로고침해 주세요.', 'Could not load the globe. Refresh the page.', '无法加载地球仪，请刷新页面。')
+    : t('지구본을 불러오는 중입니다.', 'Loading globe…', '正在加载地球仪…');
+}
+
+function setLanguage(language) {
+  locale = Object.values(languageKeys).includes(language) ? language : 'ko';
+  document.documentElement.lang = t('ko', 'en', 'zh-Hans');
+  document.title = t('글로벌뷰 | 세계 이슈 탐색', 'Global View | Explore world news', '全球视野 | 探索世界要闻');
+  document.querySelector('meta[name="description"]').content = t(
+    '지구본을 돌려 국가별 주요 이슈와 최신 뉴스를 탐색하세요.',
+    'Rotate the globe to explore news and key issues by country.', '转动地球仪，探索各国要闻与最新报道。');
+  for (const label of labels) {
+    if (label.hasAttribute('aria-label')) label.setAttribute('aria-label', label.dataset[locale]);
+    else label.textContent = label.dataset[locale];
+  }
+  for (const button of languageButtons) {
+    button.setAttribute('aria-pressed', String(button.dataset.lang === locale));
+  }
+  dateFormat = new Intl.DateTimeFormat(locale, {
+    dateStyle: 'medium', timeStyle: 'short', timeZone: 'Asia/Seoul',
+  });
+  numberFormat = new Intl.NumberFormat(locale);
+  languageNames = new Intl.DisplayNames(locale, { type: 'language' });
+  currencyNames = new Intl.DisplayNames(locale, { type: 'currency' });
+  updateStatus();
+  refreshOptions();
+  if (selected) refreshProfile();
+  else updateCountryReference();
+}
+
+function switchLanguage(language) {
+  if (language === locale) return;
+  setLanguage(language);
+  try { localStorage.setItem('global-view-language', locale); } catch { /* Storage disabled */ }
+}
+
+for (const button of languageButtons) {
+  button.addEventListener('click', () => switchLanguage(button.dataset.lang));
+}
+
+document.addEventListener('keydown', (event) => {
+  if (event.defaultPrevented || event.altKey || event.ctrlKey || event.metaKey || event.isComposing ||
+      event.target.closest?.('input, textarea, [contenteditable]')) return;
+  const code = event.code || 'Key' + event.key.toUpperCase();
+  if (!Object.hasOwn(languageKeys, code)) return;
+  event.preventDefault();
+  switchLanguage(languageKeys[code]);
 });
-const numberFormat = new Intl.NumberFormat('ko-KR');
-const languageNames = new Intl.DisplayNames('ko-KR', { type: 'language' });
-const currencyNames = new Intl.DisplayNames('ko-KR', { type: 'currency' });
 let width;
 let height;
 let drag;
@@ -103,59 +183,72 @@ function resize() {
 
 function newsUrl(query) {
   const url = new URL('https://news.google.com/search');
-  url.search = new URLSearchParams({ q: query, hl: 'ko', gl: 'KR', ceid: 'KR:ko' });
+  url.search = new URLSearchParams({ q: query, hl: t('ko', 'en', 'zh-CN'), gl: t('KR', 'US', 'CN'), ceid: t('KR:ko', 'US:en', 'CN:zh-Hans') });
   return url.href;
 }
 
 function selectCountry(country) {
   selected = country;
-  const { id, center: [lon, lat], name, english, region } = country.properties;
+  const { id, center: [lon, lat] } = country.properties;
   selector.value = id;
   for (const flag of document.querySelectorAll(".country-flag")) {
     flag.src = `./assets/flags/${id}.svg`;
   }
   projection.rotate([-lon, -lat, 0]);
-  document.querySelector('#region').textContent = regions[region] || region;
-  document.querySelector('#country-name').textContent = name;
-  document.querySelector('#english-name').textContent = english;
-  updateBriefing();
-  updateWeekly();
-  updateCountryReference();
+  refreshProfile();
   issuesContent.scrollTop = 0;
   render();
 }
 
+function refreshProfile() {
+  const name = countryName(selected.properties);
+  const { english, region } = selected.properties;
+  document.querySelector('#region').textContent = regionName(region);
+  document.querySelector('#country-name').textContent = name;
+  document.querySelector('#english-name').textContent = locale === 'en' ? '' : english;
+  updateBriefing();
+  updateWeekly();
+  updateCountryReference();
+}
+
 function updateBriefing() {
   if (!selected) return;
-  const { id, name } = selected.properties;
+  const { id } = selected.properties;
+  const name = countryName(selected.properties);
   const info = briefings?.[id];
-  document.querySelector('#subregion').textContent = subregions[info?.subregion] || info?.subregion || '자료 없음';
-  document.querySelector('#capital').textContent = info?.capital || '자료 없음';
+  document.querySelector('#subregion').textContent = regionName(info?.subregion);
+  document.querySelector('#capital').textContent = capitalNames[info?.capital]?.[locale] || info?.capital || noData();
   document.querySelector('#population').textContent = info?.population != null
-    ? `${numberFormat.format(info.population)}명 (${info.populationYear}년)` : '자료 없음';
+    ? `${numberFormat.format(info.population)}${t('명', '', '人')} (${info.populationYear}${t('년', '', '年')})` : noData();
   document.querySelector('#area').textContent = info?.area != null
-    ? `${numberFormat.format(info.area)} km²` : '자료 없음';
+    ? `${numberFormat.format(info.area)} km²` : noData();
   document.querySelector('#languages').textContent = info?.languages
-    ?.map((code) => languageNames.of(code)).join(', ') || '자료 없음';
-  document.querySelector('#calling-codes').textContent = info?.callingCodes?.join(', ') || '자료 없음';
+    ?.map((code) => languageNames.of(code)).join(', ') || noData();
+  document.querySelector('#calling-codes').textContent = info?.callingCodes?.join(', ') || noData();
   document.querySelector('#currencies').textContent = info?.currencies
-    ?.split(', ').filter(Boolean).map((code) => `${currencyNames.of(code)} (${code})`).join(', ') || '자료 없음';
+    ?.split(', ').filter(Boolean).map((code) => `${currencyNames.of(code)} (${code})`).join(', ') || noData();
   document.querySelector('#news').href = newsUrl(name);
 
   const summary = document.querySelector('#news-summary');
   const list = document.querySelector('#issues');
   list.replaceChildren();
   if (!info?.checkedAt) {
-    summary.textContent = briefingError ? '기사 데이터를 불러오지 못했습니다.'
-      : briefings ? `${name}의 기사 수집 결과가 없습니다.` : '기사를 불러오는 중입니다.';
+    summary.textContent = briefingError ? t('기사 데이터를 불러오지 못했습니다.', 'Could not load news.', '无法加载新闻。')
+      : briefings ? t(`${name}의 기사 수집 결과가 없습니다.`,
+      `No news collected for ${name}.`,
+      `尚未收集到有关${name}的报道。`) : t('기사를 불러오는 중입니다.', 'Loading news…', '正在加载新闻…');
     return;
   }
   const articles = info.articles.filter(({ publishedAt }) =>
     Date.parse(publishedAt) >= Date.now() - 7 * 86400000);
   const stamp = dateFormat.format(new Date(info.checkedAt));
   summary.textContent = articles.length
-    ? `${name} 관련 영문 기사 · 수집 ${stamp} (한국시간)`
-    : `${name}의 최근 7일 기사가 없습니다. 마지막 확인 ${stamp} (한국시간)`;
+    ? t(`${name} 관련 영문 기사 · 수집 ${stamp} (한국시간)`,
+      `English coverage of ${name} · Updated ${stamp} KST`,
+      `${name}英文报道 · 采集于韩国时间 ${stamp}`)
+    : t(`${name}의 최근 7일 기사가 없습니다. 마지막 확인 ${stamp} (한국시간)`,
+      `No articles for ${name} in the past 7 days. Last checked ${stamp} KST`,
+      `过去7天没有关于${name}的报道。最后检查时间为韩国时间 ${stamp}`);
 
   for (const article of articles) {
     const row = document.createElement('li');
@@ -259,15 +352,18 @@ async function load() {
   if (!response.ok) throw new Error(`HTTP ${response.status}`);
   const data = await response.json();
   countries = data.features.filter(({ properties }) => properties.id !== 'ATA');
-  countries.sort((a, b) => a.properties.name.localeCompare(b.properties.name, 'ko'));
-  for (const { properties } of countries) selector.add(new Option(properties.name, properties.id));
+  refreshOptions();
   selector.disabled = false;
   selectCountry(countries.find(({ properties }) => properties.id === 'KOR'));
   status.hidden = true;
 }
 
+let savedLanguage;
+try { savedLanguage = localStorage.getItem('global-view-language'); } catch { /* Storage disabled */ }
+setLanguage(savedLanguage);
 load().catch(() => {
-  status.textContent = '지구본 데이터를 불러오지 못했습니다. 페이지를 새로고침해 주세요.';
+  globeFailed = true;
+  updateStatus();
 });
 
 fetch('./assets/briefings.json')
@@ -303,7 +399,7 @@ document.addEventListener('keydown', (event) => {
   if (!Object.hasOwn(issueKeys, event.key) || issueTabs.hidden || event.defaultPrevented || event.altKey || event.ctrlKey || event.metaKey || event.shiftKey) return;
   const target = event.target;
   if (target.closest?.('input, select, textarea, [contenteditable]')) return;
-  if (target.closest?.('button') && !issueTabs.contains(target)) return;
+  if (target.closest?.('button') && !issueTabs.contains(target) && !target.closest('[data-lang]')) return;
 
   event.preventDefault();
   const name = issueKeys[event.key];
@@ -314,12 +410,13 @@ document.addEventListener('keydown', (event) => {
 });
 
 function updateCountryReference() {
-  const {id, name} = selected?.properties || {};
+  const id = selected?.properties.id;
+  const name = selected && countryName(selected.properties);
   const data = countryReference?.countries[id];
   const hadTabs = !issueTabs.hidden;
   issueTabs.hidden = !data;
   const articles = issueViews.articles[1];
-  document.querySelector('#issues-title').textContent = data ? `${name} 국가 분석` : '최근 기사';
+  document.querySelector('#issues-title').textContent = data ? t(`${name} 국가 분석`, `${name} overview`, `${name}国家分析`) : t('최근 기사', 'Latest news', '最新报道');
   if (data) {
     articles.setAttribute('role', 'tabpanel');
     articles.setAttribute('aria-labelledby', 'articles-tab');
@@ -334,12 +431,13 @@ function updateCountryReference() {
     if (losesFocus) issuesContent.focus();
     return;
   }
-  const description = data?.description;
-  const missing = countryReference === undefined ? '자료를 불러오는 중입니다.' : '자료 없음';
+  const description = data.description;
+  const translated = profiles[id]?.[locale];
+  const missing = countryReference === undefined ? t('자료를 불러오는 중입니다.', 'Loading data…', '正在加载数据…') : noData();
   for (const [field, target] of [['history', '#country-history'], ['politics', '#country-politics'], ['economy', '#country-economy']]) {
     const node = document.querySelector(target);
-    node.textContent = description?.[field] || missing;
-    node.lang = description?.[field] ? description.language : 'ko';
+    node.textContent = translated?.[field] || description?.[field] || missing;
+    node.lang = translated || !description?.[field] ? locale : description.language;
   }
   const source = document.querySelector('#description-source');
   source.hidden = !description;
@@ -350,23 +448,25 @@ function updateCountryReference() {
   const grade = data?.oecd;
   if (grade?.status === 'classified') {
     rating.textContent = `${grade.grade} / 7`;
-    note.textContent = 'OECD 협약상 수출신용 국가위험 등급입니다. 숫자가 클수록 국가위험이 높습니다.';
+    note.textContent = t('OECD 협약상 수출신용 국가위험 등급입니다. 숫자가 클수록 국가위험이 높습니다.', 'Under the OECD export credit arrangement, higher numbers indicate greater country risk.', '根据经合组织出口信用安排，数字越大表示国家风险越高。');
   } else if (grade?.status === 'market') {
-    rating.textContent = '시장 벤치마크 국가';
-    note.textContent = 'OECD 숫자 등급 분류 대상에서 제외되며, 시장 신용등급을 참조하는 별도 최저보험료 규칙이 적용됩니다.';
+    rating.textContent = t('시장 벤치마크 국가', 'Market benchmark country', '市场基准国家');
+    note.textContent = t('OECD 숫자 등급 분류 대상에서 제외되며, 시장 신용등급을 참조하는 별도 최저보험료 규칙이 적용됩니다.', 'No numerical OECD grade applies. Separate minimum premium rules use market credit ratings.', '不适用经合组织数字评级，最低保费另按参考市场信用评级的规则确定。');
   } else {
-    rating.textContent = grade ? '미분류' : missing;
-    note.textContent = grade ? 'OECD 표에 숫자 등급이 없습니다.' : '이 국가·지역에 표시할 OECD 등급이 없습니다.';
+    rating.textContent = grade ? t('미분류', 'Unclassified', '未分类') : missing;
+    note.textContent = grade ? t('OECD 표에 숫자 등급이 없습니다.', 'The OECD table lists no numerical grade.', '经合组织表中没有数字评级。') : t('이 국가·지역에 표시할 OECD 등급이 없습니다.', 'No OECD rating available for this country or territory.', '该国家或地区暂无经合组织评级。');
   }
-  if (countryReference?.oecdDate) note.textContent += ` 기준일 ${countryReference.oecdDate}.`;
+  if (countryReference?.oecdDate) note.textContent += t(` 기준일 ${countryReference.oecdDate}.`,
+      ` As of ${countryReference.oecdDate}.`,
+      ` 截至${countryReference.oecdDate}。`);
 
   for (const [field, target, unit] of [
-    ['reserves', '#risk-reserves', '개월'], ['externalDebt', '#risk-external-debt', '%'],
+    ['reserves', '#risk-reserves', t('개월', ' months', '个月')], ['externalDebt', '#risk-external-debt', '%'],
     ['inflation', '#risk-inflation', '%'],
   ]) {
     const entry = data?.indicators[field];
     document.querySelector(target).textContent = entry
-      ? `${numberFormat.format(entry[0])}${unit} (${entry[1]}년)` : missing;
+      ? `${numberFormat.format(entry[0])}${unit} (${entry[1]}${t('년', '', '年')})` : missing;
   }
 }
 
@@ -375,9 +475,12 @@ function updateWeekly() {
   document.querySelector('#weekly').hidden = !item;
   if (!item) return;
 
-  document.querySelector('#weekly-summary').textContent = item.summary;
+  document.querySelector('#weekly-summary').textContent = item[locale] || item.summary;
+  const stamp = dateFormat.format(new Date(weekly.generatedAt));
   document.querySelector('#weekly-date').textContent =
-    `요약 업데이트 · ${dateFormat.format(new Date(weekly.generatedAt))} (한국시간)`;
+    t(`요약 업데이트 · ${stamp} (한국시간)`,
+      `Updated ${stamp} KST`,
+      `更新于韩国时间 ${stamp}`);
   const list = document.querySelector('#weekly-sources');
   list.replaceChildren();
   for (const article of item.articles) {
