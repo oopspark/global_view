@@ -22,3 +22,24 @@ class ModeTests(unittest.TestCase):
         self.assertEqual(Counter(classify(title)[0] for title, _ in selected),
                          {'politics': 8, 'economy': 8})
         self.assertEqual(min(date for _, date in selected), 2)
+
+    def test_export_includes_classification(self):
+        import json
+        from pathlib import Path
+        import sqlite3
+        import tempfile
+        from scripts.collect import export
+
+        with tempfile.TemporaryDirectory() as directory, sqlite3.connect(':memory:') as db:
+            db.executescript("""
+                CREATE TABLE countries AS SELECT 'KOR' id, '' capital, 1 population,
+                    '2025' population_year, '' currencies;
+                CREATE TABLE profile_details AS SELECT 'KOR' country_id, '{}' details;
+                CREATE TABLE feeds AS SELECT 'KOR' country_id, '2026-12-14' checked_at;
+                CREATE TABLE articles AS SELECT 'KOR' country_id, 'Exports rise' title,
+                    'News' source, '' url, '2026-12-13' published_at;
+            """)
+            snapshot = Path(directory) / 'briefings.json'
+            export(db, snapshot)
+            article = json.loads(snapshot.read_text())['countries']['KOR']['articles'][0]
+            self.assertEqual((article['mode'], article['topic']), ('economy', 'trade'))

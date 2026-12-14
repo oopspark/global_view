@@ -461,7 +461,7 @@ load().catch(() => {
   updateStatus();
 });
 
-fetch('./assets/briefings.json')
+fetch('./assets/briefings.json?v=modes')
   .then((response) => {
     if (!response.ok) throw new Error(`HTTP ${response.status}`);
     return response.json();
@@ -592,7 +592,7 @@ function updateWeekly() {
   }
 }
 
-fetch('./assets/weekly.json')
+fetch('./assets/weekly.json?v=modes')
   .then((response) => response.ok ? response.json() : null)
   .then((data) => {
     weekly = data;

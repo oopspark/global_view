@@ -207,8 +207,12 @@ def export(db, destination):
         SELECT country_id, title, source, url, published_at FROM articles
         ORDER BY published_at DESC, title
     '''):
-        countries[code]['articles'].append(dict(title=title, source=source, url=url,
-                                                publishedAt=published))
+        classification = classify(title)
+        if classification:
+            mode, topic = classification
+            countries[code]['articles'].append(dict(
+                title=title, source=source, url=url, publishedAt=published, mode=mode, topic=topic,
+            ))
     pending = destination.with_suffix('.tmp')
     pending.write_text(json.dumps({'countries': countries}, ensure_ascii=False, separators=(',', ':')),
                        encoding='utf-8')
