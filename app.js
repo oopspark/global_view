@@ -71,18 +71,48 @@ function noData() {
   return t('자료 없음', 'No data', '暂无数据');
 }
 
+// Build ruby nodes from plain text so article titles never become HTML.
+function renderText(element, text) {
+  if (locale !== 'zh' || !/\p{Script=Han}/u.test(text)) {
+    element.textContent = text;
+    return;
+  }
+  const fragment = document.createDocumentFragment();
+  let plain = '';
+  for (const { origin, pinyin } of pinyinPro.pinyin(text, { type: 'all' })) {
+    if (!pinyin || !/\p{Script=Han}/u.test(origin)) {
+      plain += origin;
+      continue;
+    }
+    if (plain) fragment.append(plain);
+    plain = '';
+    const ruby = document.createElement('ruby');
+    const reading = document.createElement('rt');
+    reading.setAttribute('aria-hidden', 'true');
+    reading.textContent = pinyin;
+    ruby.append(origin, reading);
+    fragment.append(ruby);
+  }
+  if (plain) fragment.append(plain);
+  element.replaceChildren(fragment);
+}
+
 function refreshOptions() {
   const collator = new Intl.Collator(locale);
   const names = countries.map(({ properties }) => [countryName(properties), properties.id]);
   names.sort(([a], [b]) => collator.compare(a, b));
-  selector.replaceChildren(...names.map(([name, id]) => new Option(name, id)));
+  // Native select options only support plain text on most browsers.
+  selector.replaceChildren(...names.map(([name, id]) => {
+    const title = locale === 'zh' ? `${name} · ${pinyinPro.pinyin(name)}` : name;
+    return new Option(title, id);
+  }));
   if (selected) selector.value = selected.properties.id;
 }
 
 function updateStatus() {
-  status.textContent = globeFailed
+  renderText(status, globeFailed
     ? t('지구본 데이터를 불러오지 못했습니다. 페이지를 새로고침해 주세요.', 'Could not load the globe. Refresh the page.', '无法加载地球仪，请刷新页面。')
-    : t('지구본을 불러오는 중입니다.', 'Loading globe…', '正在加载地球仪…');
+    : t('지구본을 불러오는 중입니다.', 'Loading globe…', '正在加载地球仪…'));
 }
 
 function setLanguage(language) {
@@ -94,8 +124,9 @@ function setLanguage(language) {
     'Rotate the globe to explore news and key issues by country.', '转动地球仪，探索各国要闻与最新报道。');
   for (const label of labels) {
     if (label.hasAttribute('aria-label')) label.setAttribute('aria-label', label.dataset[locale]);
-    else label.textContent = label.dataset[locale];
+    else renderText(label, label.dataset[locale]);
   }
+  renderText(document.querySelector('#zh-label'), '中文');
   for (const button of languageButtons) {
     button.setAttribute('aria-pressed', String(button.dataset.lang === locale));
   }
@@ -203,9 +234,9 @@ function selectCountry(country) {
 function refreshProfile() {
   const name = countryName(selected.properties);
   const { english, region } = selected.properties;
-  document.querySelector('#region').textContent = regionName(region);
-  document.querySelector('#country-name').textContent = name;
-  document.querySelector('#english-name').textContent = locale === 'en' ? '' : english;
+  renderText(document.querySelector('#region'), regionName(region));
+  renderText(document.querySelector('#country-name'), name);
+  renderText(document.querySelector('#english-name'), locale === 'en' ? '' : english);
   updateBriefing();
   updateWeekly();
   updateCountryReference();
@@ -216,45 +247,45 @@ function updateBriefing() {
   const { id } = selected.properties;
   const name = countryName(selected.properties);
   const info = briefings?.[id];
-  document.querySelector('#subregion').textContent = regionName(info?.subregion);
-  document.querySelector('#capital').textContent = capitalNames[info?.capital]?.[locale] || info?.capital || noData();
-  document.querySelector('#population').textContent = info?.population != null
-    ? `${numberFormat.format(info.population)}${t('명', '', '人')} (${info.populationYear}${t('년', '', '年')})` : noData();
-  document.querySelector('#area').textContent = info?.area != null
-    ? `${numberFormat.format(info.area)} km²` : noData();
-  document.querySelector('#languages').textContent = info?.languages
-    ?.map((code) => languageNames.of(code)).join(', ') || noData();
-  document.querySelector('#calling-codes').textContent = info?.callingCodes?.join(', ') || noData();
-  document.querySelector('#currencies').textContent = info?.currencies
-    ?.split(', ').filter(Boolean).map((code) => `${currencyNames.of(code)} (${code})`).join(', ') || noData();
+  renderText(document.querySelector('#subregion'), regionName(info?.subregion));
+  renderText(document.querySelector('#capital'), capitalNames[info?.capital]?.[locale] || info?.capital || noData());
+  renderText(document.querySelector('#population'), info?.population != null
+    ? `${numberFormat.format(info.population)}${t('명', '', '人')} (${info.populationYear}${t('년', '', '年')})` : noData());
+  renderText(document.querySelector('#area'), info?.area != null
+    ? `${numberFormat.format(info.area)} km²` : noData());
+  renderText(document.querySelector('#languages'), info?.languages
+    ?.map((code) => languageNames.of(code)).join(', ') || noData());
+  renderText(document.querySelector('#calling-codes'), info?.callingCodes?.join(', ') || noData());
+  renderText(document.querySelector('#currencies'), info?.currencies
+    ?.split(', ').filter(Boolean).map((code) => `${currencyNames.of(code)} (${code})`).join(', ') || noData());
   document.querySelector('#news').href = newsUrl(name);
 
   const summary = document.querySelector('#news-summary');
   const list = document.querySelector('#issues');
   list.replaceChildren();
   if (!info?.checkedAt) {
-    summary.textContent = briefingError ? t('기사 데이터를 불러오지 못했습니다.', 'Could not load news.', '无法加载新闻。')
+    renderText(summary, briefingError ? t('기사 데이터를 불러오지 못했습니다.', 'Could not load news.', '无法加载新闻。')
       : briefings ? t(`${name}의 기사 수집 결과가 없습니다.`,
       `No news collected for ${name}.`,
-      `尚未收集到有关${name}的报道。`) : t('기사를 불러오는 중입니다.', 'Loading news…', '正在加载新闻…');
+      `尚未收集到有关${name}的报道。`) : t('기사를 불러오는 중입니다.', 'Loading news…', '正在加载新闻…'));
     return;
   }
   const articles = info.articles.filter(({ publishedAt }) =>
     Date.parse(publishedAt) >= Date.now() - 7 * 86400000);
   const stamp = dateFormat.format(new Date(info.checkedAt));
-  summary.textContent = articles.length
+  renderText(summary, articles.length
     ? t(`${name} 관련 영문 기사 · 수집 ${stamp} (한국시간)`,
       `English coverage of ${name} · Updated ${stamp} KST`,
       `${name}英文报道 · 采集于韩国时间 ${stamp}`)
     : t(`${name}의 최근 7일 기사가 없습니다. 마지막 확인 ${stamp} (한국시간)`,
       `No articles for ${name} in the past 7 days. Last checked ${stamp} KST`,
-      `过去7天没有关于${name}的报道。最后检查时间为韩国时间 ${stamp}`);
+      `过去7天没有关于${name}的报道。最后检查时间为韩国时间 ${stamp}`));
 
   for (const article of articles) {
     const row = document.createElement('li');
     row.className = 'issue';
     const link = document.createElement('a');
-    link.textContent = article.title;
+    renderText(link, article.title);
     link.href = article.url;
     link.target = '_blank';
     link.rel = 'noopener noreferrer';
@@ -262,7 +293,7 @@ function updateBriefing() {
     const meta = document.createElement('p');
     const time = document.createElement('time');
     time.dateTime = article.publishedAt;
-    time.textContent = dateFormat.format(new Date(article.publishedAt));
+    renderText(time, dateFormat.format(new Date(article.publishedAt)));
     if (article.source) meta.append(`${article.source} · `);
     meta.append(time);
     row.append(link, meta);
@@ -416,7 +447,7 @@ function updateCountryReference() {
   const hadTabs = !issueTabs.hidden;
   issueTabs.hidden = !data;
   const articles = issueViews.articles[1];
-  document.querySelector('#issues-title').textContent = data ? t(`${name} 국가 분석`, `${name} overview`, `${name}国家分析`) : t('최근 기사', 'Latest news', '最新报道');
+  renderText(document.querySelector('#issues-title'), data ? t(`${name} 국가 분석`, `${name} overview`, `${name}国家分析`) : t('최근 기사', 'Latest news', '最新报道'));
   if (data) {
     articles.setAttribute('role', 'tabpanel');
     articles.setAttribute('aria-labelledby', 'articles-tab');
@@ -436,7 +467,7 @@ function updateCountryReference() {
   const missing = countryReference === undefined ? t('자료를 불러오는 중입니다.', 'Loading data…', '正在加载数据…') : noData();
   for (const [field, target] of [['history', '#country-history'], ['politics', '#country-politics'], ['economy', '#country-economy']]) {
     const node = document.querySelector(target);
-    node.textContent = translated?.[field] || description?.[field] || missing;
+    renderText(node, translated?.[field] || description?.[field] || missing);
     node.lang = translated || !description?.[field] ? locale : description.language;
   }
   const source = document.querySelector('#description-source');
@@ -447,26 +478,30 @@ function updateCountryReference() {
   const note = document.querySelector('#risk-note');
   const grade = data?.oecd;
   if (grade?.status === 'classified') {
-    rating.textContent = `${grade.grade} / 7`;
-    note.textContent = t('OECD 협약상 수출신용 국가위험 등급입니다. 숫자가 클수록 국가위험이 높습니다.', 'Under the OECD export credit arrangement, higher numbers indicate greater country risk.', '根据经合组织出口信用安排，数字越大表示国家风险越高。');
+    renderText(rating, `${grade.grade} / 7`);
+    renderText(note, t('OECD 협약상 수출신용 국가위험 등급입니다. 숫자가 클수록 국가위험이 높습니다.', 'Under the OECD export credit arrangement, higher numbers indicate greater country risk.', '根据经合组织出口信用安排，数字越大表示国家风险越高。'));
   } else if (grade?.status === 'market') {
-    rating.textContent = t('시장 벤치마크 국가', 'Market benchmark country', '市场基准国家');
-    note.textContent = t('OECD 숫자 등급 분류 대상에서 제외되며, 시장 신용등급을 참조하는 별도 최저보험료 규칙이 적용됩니다.', 'No numerical OECD grade applies. Separate minimum premium rules use market credit ratings.', '不适用经合组织数字评级，最低保费另按参考市场信用评级的规则确定。');
+    renderText(rating, t('시장 벤치마크 국가', 'Market benchmark country', '市场基准国家'));
+    renderText(note, t('OECD 숫자 등급 분류 대상에서 제외되며, 시장 신용등급을 참조하는 별도 최저보험료 규칙이 적용됩니다.', 'No numerical OECD grade applies. Separate minimum premium rules use market credit ratings.', '不适用经合组织数字评级，最低保费另按参考市场信用评级的规则确定。'));
   } else {
-    rating.textContent = grade ? t('미분류', 'Unclassified', '未分类') : missing;
-    note.textContent = grade ? t('OECD 표에 숫자 등급이 없습니다.', 'The OECD table lists no numerical grade.', '经合组织表中没有数字评级。') : t('이 국가·지역에 표시할 OECD 등급이 없습니다.', 'No OECD rating available for this country or territory.', '该国家或地区暂无经合组织评级。');
+    renderText(rating, grade ? t('미분류', 'Unclassified', '未分类') : missing);
+    renderText(note, grade ? t('OECD 표에 숫자 등급이 없습니다.', 'The OECD table lists no numerical grade.', '经合组织表中没有数字评级。') : t('이 국가·지역에 표시할 OECD 등급이 없습니다.', 'No OECD rating available for this country or territory.', '该国家或地区暂无经合组织评级。'));
   }
-  if (countryReference?.oecdDate) note.textContent += t(` 기준일 ${countryReference.oecdDate}.`,
+  if (countryReference?.oecdDate) {
+    const date = document.createElement('span');
+    renderText(date, t(` 기준일 ${countryReference.oecdDate}.`,
       ` As of ${countryReference.oecdDate}.`,
-      ` 截至${countryReference.oecdDate}。`);
+      ` 截至${countryReference.oecdDate}。`));
+    note.append(date);
+  }
 
   for (const [field, target, unit] of [
     ['reserves', '#risk-reserves', t('개월', ' months', '个月')], ['externalDebt', '#risk-external-debt', '%'],
     ['inflation', '#risk-inflation', '%'],
   ]) {
     const entry = data?.indicators[field];
-    document.querySelector(target).textContent = entry
-      ? `${numberFormat.format(entry[0])}${unit} (${entry[1]}${t('년', '', '年')})` : missing;
+    renderText(document.querySelector(target), entry
+      ? `${numberFormat.format(entry[0])}${unit} (${entry[1]}${t('년', '', '年')})` : missing);
   }
 }
 
@@ -475,19 +510,18 @@ function updateWeekly() {
   document.querySelector('#weekly').hidden = !item;
   if (!item) return;
 
-  document.querySelector('#weekly-summary').textContent = item[locale] || item.summary;
+  renderText(document.querySelector('#weekly-summary'), item[locale] || item.summary);
   const stamp = dateFormat.format(new Date(weekly.generatedAt));
-  document.querySelector('#weekly-date').textContent =
-    t(`요약 업데이트 · ${stamp} (한국시간)`,
+  renderText(document.querySelector('#weekly-date'), t(`요약 업데이트 · ${stamp} (한국시간)`,
       `Updated ${stamp} KST`,
-      `更新于韩国时间 ${stamp}`);
+      `更新于韩国时间 ${stamp}`));
   const list = document.querySelector('#weekly-sources');
   list.replaceChildren();
   for (const article of item.articles) {
     const row = document.createElement('li');
     const link = document.createElement('a');
     link.href = article.url;
-    link.textContent = article.source ? `${article.source} · ${article.title}` : article.title;
+    renderText(link, article.source ? `${article.source} · ${article.title}` : article.title);
     link.target = '_blank';
     link.rel = 'noopener noreferrer';
     row.append(link);

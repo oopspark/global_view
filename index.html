@@ -5,17 +5,18 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>글로벌뷰 | 세계 이슈 탐색</title>
   <meta name="description" content="지구본을 돌려 국가별 주요 이슈와 최신 뉴스를 탐색하세요.">
-  <link rel="stylesheet" href="./styles.css?v=languages">
+  <link rel="stylesheet" href="./styles.css?v=pinyin">
   <script defer src="./assets/d3.min.js"></script>
   <script defer src="./assets/translations.js?v=languages"></script>
-  <script defer src="./app.js?v=languages"></script>
+  <script defer src="./assets/pinyin-pro.min.js"></script>
+  <script defer src="./app.js?v=pinyin"></script>
 </head>
 <body>
   <main>
     <nav class="language-switch" aria-label="언어 선택" data-en="Language" data-zh="选择语言">
       <button type="button" data-lang="ko" lang="ko" aria-keyshortcuts="K">K 한국어</button>
       <button type="button" data-lang="en" lang="en" aria-keyshortcuts="E">E English</button>
-      <button type="button" data-lang="zh" lang="zh-Hans" aria-keyshortcuts="C">C 中文</button>
+      <button type="button" data-lang="zh" lang="zh-Hans" aria-keyshortcuts="C">C <span id="zh-label">中文</span></button>
     </nav>
     <div class="layout">
       <div class="left-column">
@@ -25,7 +26,7 @@
             <p id="status" role="status">지구본을 불러오는 중입니다.</p>
           </div>
           <div class="map-footer">
-            <p id="controls"><span data-en="Click to select · Drag to rotate · Arrows to navigate" data-zh="点击选择 · 拖动旋转 · 方向键切换国家">지구본 클릭 · 드래그 회전 · 방향키로 국가 이동</span></p>
+            <p id="controls"><span data-en="Click to select · Drag to rotate · Arrows to navigate" data-zh="点击选国 · 拖动旋转 · 方向键切换">지구본 클릭 · 드래그 회전 · 방향키로 국가 이동</span></p>
             <div class="arrows" role="group" aria-label="국가 이동" data-en="Navigate countries" data-zh="切换国家">
               <button type="button" data-direction="ArrowLeft" aria-label="왼쪽 국가" data-en="Country to the left" data-zh="左侧国家">←</button>
               <button type="button" data-direction="ArrowUp" aria-label="위쪽 국가" data-en="Country above" data-zh="上方国家">↑</button>
